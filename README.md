@@ -11,12 +11,14 @@ cd OpenRailwaySchool/community      # 这里就是 community 分支，改完在�
 
 ## 怎么参与
 
-**用网页编辑器（推荐）**
+**在网站上编辑（推荐，不用装任何东西）**
 
-1. 按主体框架 README 启动 `railway serve`，或者使用别人部署的只读站点。
-2. 切换到「编辑」，修改线路或车站，「预览并保存…」时可以看到逐行 diff。
-3. 本地运行时，文件直接写进 `community/`，在该目录里 `git commit` 即可。只读站点可以「下载」zip，把里面的 `community/...` 覆盖进本分支。
-4. 向 `community` 分支提 PR。CI 会用 `main` 分支的校验器运行 `railway check`。
+1. 打开部署好的网站，切到「编辑」，修改线路或车站。
+2. 点「预览 / 提交 PR…」查看逐行 diff。
+3. 点「在 GitHub 提交 PR…」，按钮会跳到 GitHub 的编辑/新建页面（内容已复制或预填）。
+4. 提交时选「Propose changes」，GitHub 会自动 fork 并向 `community` 分支开 PR。CI 会用 `main` 分支的校验器运行 `railway check`。
+
+**本地运行**：按主体框架 README 启动 `railway serve`，保存的文件直接写进 `community/`，在该目录里 `git commit`、push，然后开 PR。
 
 **直接改 TOML**：一个实体一个文件，文件路径就是 id，格式见主体框架 README。
 
