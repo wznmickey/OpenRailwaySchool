@@ -1,0 +1,24 @@
+# line sur/uj-30 · UJ-30线
+
+name = { zh = "UJ-30线", en = "Line UJ-30" }
+number = "UJ-30"
+org = "sjtu"
+color = "#96213F"
+mode = "metro"
+status = "concept"
+text_color = "#FFFFFF"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/wuyuan",
+  "sjtu-minhang/xiaoyiyuan",
+  "sjtu-minhang/nanti",
+  "sjtu-minhang/beilan",
+  "sjtu-minhang/sancan",
+  "sjtu-minhang/zhihuinengyuan",
+  "sjtu-minhang/nongshengxueyuan",
+  "sjtu-minhang/chuanjianxueyuan",
+  "sjtu-minhang/dongdamen",
+  "ecnu-minhang/lianhuananlumen",
+]
