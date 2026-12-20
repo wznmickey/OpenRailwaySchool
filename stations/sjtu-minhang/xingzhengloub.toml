@@ -1,0 +1,7 @@
+# station sjtu-minhang/xingzhengloub · 行政楼B
+
+name = { zh = "行政楼B" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0288648, lon = 121.4358527 }
+location_source = "osm"

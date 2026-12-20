@@ -1,0 +1,7 @@
+# station ecnu-minhang/yishuxueyuan · 艺术学院
+
+name = { zh = "艺术学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0335816, lon = 121.4484698 }
+location_source = "osm"

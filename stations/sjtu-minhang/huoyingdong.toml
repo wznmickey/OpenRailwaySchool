@@ -1,0 +1,7 @@
+# station sjtu-minhang/huoyingdong · 霍英东
+
+name = { zh = "霍英东" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0286706, lon = 121.4198129 }
+location_source = "osm"

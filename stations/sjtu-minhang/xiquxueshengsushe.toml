@@ -1,0 +1,7 @@
+# station sjtu-minhang/xiquxueshengsushe · 西区学生宿舍
+
+name = { zh = "西区学生宿舍" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0288585, lon = 121.424885 }
+location_source = "osm"

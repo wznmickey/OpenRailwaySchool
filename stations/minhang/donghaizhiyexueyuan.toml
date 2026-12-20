@@ -1,0 +1,5 @@
+# station minhang/donghaizhiyexueyuan · 东海职业学院
+
+name = { zh = "东海职业学院" }
+location = { lat = 31.0317456, lon = 121.4527626 }
+location_source = "osm"

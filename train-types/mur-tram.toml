@@ -1,0 +1,5 @@
+name = { zh = "MUR 校园有轨电车", en = "MUR campus tram" }
+cars = 3
+length_m = 35
+max_speed_kmh = 50
+capacity = 300

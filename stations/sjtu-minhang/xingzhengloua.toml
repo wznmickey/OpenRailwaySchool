@@ -1,0 +1,11 @@
+# station sjtu-minhang/xingzhengloua · 行政楼A
+
+name = { zh = "行政楼A" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0294945, lon = 121.4365146 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/xingzhengloub"
+kind = "virtual"

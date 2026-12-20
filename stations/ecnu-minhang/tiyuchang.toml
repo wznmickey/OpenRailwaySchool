@@ -1,0 +1,7 @@
+# station ecnu-minhang/tiyuchang · 体育场
+
+name = { zh = "体育场" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0348066, lon = 121.4437591 }
+location_source = "osm"

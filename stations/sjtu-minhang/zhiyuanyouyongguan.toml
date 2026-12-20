@@ -1,0 +1,7 @@
+# station sjtu-minhang/zhiyuanyouyongguan · 致院游泳馆
+
+name = { zh = "致院游泳馆" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0222805, lon = 121.4221456 }
+location_source = "osm"

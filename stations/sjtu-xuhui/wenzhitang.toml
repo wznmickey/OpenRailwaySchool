@@ -1,0 +1,7 @@
+# station sjtu-xuhui/wenzhitang · 文治堂
+
+name = { zh = "文治堂" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2003877, lon = 121.4269618 }
+location_source = "osm"

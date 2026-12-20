@@ -1,0 +1,22 @@
+# line sur/u6h · U6H线
+
+name = { zh = "U6H线", en = "Line U6H" }
+number = "U6H"
+org = "ecnu"
+color = "#FF9900"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：华师大 #FF9900 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "ecnu-minhang/benkeshengxiqugongyu",
+  "ecnu-minhang/dongyueting",
+  "ecnu-minhang/benkeshengdongqugongyu",
+  "ecnu-minhang/tiyuyujiankangxueyuan",
+  "ecnu-minhang/dongtiyuchang",
+  "ecnu-minhang/yijiao-erjiao",
+]

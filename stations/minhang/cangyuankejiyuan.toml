@@ -1,0 +1,5 @@
+# station minhang/cangyuankejiyuan · 沧源科技园
+
+name = { zh = "沧源科技园" }
+location = { lat = 31.0258064, lon = 121.4180579 }
+location_source = "osm"

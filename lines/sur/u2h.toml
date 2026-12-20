@@ -1,0 +1,26 @@
+# line sur/u2h · U2H线
+
+name = { zh = "U2H线", en = "Line U2H" }
+number = "U2H"
+org = "ecnu"
+color = "#F5F57A"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：华师大 #F5F57A 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/wujing",
+  "minhang/dalinghaowanyishuzhongxin",
+  "ecnu-minhang/jianchuanlumen",
+  "ecnu-minhang/dongyueting",
+  "ecnu-minhang/dilibowuguan",
+  "ecnu-minhang/huxindaoxi",
+  "ecnu-minhang/tushuguan",
+  "ecnu-minhang/renwenxueyuan",
+  "minhang/donghaizhiyexueyuan",
+  "minhang/zilonglu",
+]

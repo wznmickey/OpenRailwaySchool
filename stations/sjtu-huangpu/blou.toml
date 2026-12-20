@@ -1,0 +1,7 @@
+# station sjtu-huangpu/blou · B楼
+
+name = { zh = "B楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2144071, lon = 121.4684679 }
+location_source = "estimated"

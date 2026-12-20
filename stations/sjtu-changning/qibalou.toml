@@ -1,0 +1,7 @@
+# station sjtu-changning/qibalou · 七八楼
+
+name = { zh = "七八楼" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2083065, lon = 121.4214705 }
+location_source = "estimated"

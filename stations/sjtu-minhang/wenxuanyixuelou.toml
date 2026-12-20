@@ -1,0 +1,11 @@
+# station sjtu-minhang/wenxuanyixuelou · 文选医学楼
+
+name = { zh = "文选医学楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0322312, lon = 121.4368171 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/zhuanhuanyixuelou"
+kind = "virtual"

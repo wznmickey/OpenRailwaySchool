@@ -1,0 +1,7 @@
+# station sjtu-minhang/yifukejilou · 逸夫科技楼
+
+name = { zh = "逸夫科技楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0277795, lon = 121.4306061 }
+location_source = "osm"

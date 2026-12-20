@@ -1,0 +1,7 @@
+# station sjtu-changning/beiloutiyuguan · 北楼体育馆
+
+name = { zh = "北楼体育馆" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2083843, lon = 121.4210651 }
+location_source = "osm-approx"

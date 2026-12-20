@@ -1,0 +1,7 @@
+# station sjtu-xuhui/antaixueyuan · 安泰学院
+
+name = { zh = "安泰学院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2016994, lon = 121.4283944 }
+location_source = "osm"

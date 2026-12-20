@@ -1,0 +1,7 @@
+# station sjtu-minhang/cailiaoxueyuan · 材料学院
+
+name = { zh = "材料学院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0245919, lon = 121.4224206 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-minhang/jingjingtang · 菁菁堂
+
+name = { zh = "菁菁堂" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0199759, lon = 121.4250138 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-minhang/yican · 一餐
+
+name = { zh = "一餐" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0241264, lon = 121.4272847 }
+location_source = "osm"

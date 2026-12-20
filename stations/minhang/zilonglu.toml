@@ -1,0 +1,10 @@
+# station minhang/zilonglu · 紫龙路
+
+name = { zh = "紫龙路" }
+location = { lat = 31.0368239, lon = 121.4646344 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/zilonglu"
+name = "紫龙路"
+role = "platform"

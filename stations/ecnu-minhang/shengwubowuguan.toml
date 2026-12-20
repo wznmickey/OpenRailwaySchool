@@ -1,0 +1,7 @@
+# station ecnu-minhang/shengwubowuguan · 生物博物馆
+
+name = { zh = "生物博物馆" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0354027, lon = 121.4486253 }
+location_source = "estimated"

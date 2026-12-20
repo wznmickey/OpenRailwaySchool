@@ -1,0 +1,7 @@
+# station sjtu-xuhui/wudamen · 五大门
+
+name = { zh = "五大门" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.1993572, lon = 121.430704 }
+location_source = "osm-approx"

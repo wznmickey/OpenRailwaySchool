@@ -1,0 +1,7 @@
+# station sjtu-minhang/nanyangbeiyuan · 南洋北苑
+
+name = { zh = "南洋北苑" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0371318, lon = 121.4320787 }
+location_source = "osm"

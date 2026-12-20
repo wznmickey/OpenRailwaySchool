@@ -1,0 +1,7 @@
+# station sjtu-minhang/diancaodong · 电草东
+
+name = { zh = "电草东" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0280353, lon = 121.4405298 }
+location_source = "osm-approx"

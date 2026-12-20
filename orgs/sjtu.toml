@@ -1,0 +1,32 @@
+# Organisation (school). Stations reference it with `org = "sjtu"` and
+# `campus = "<campus id>"`; `area` is the default stations/<area>/ directory.
+name = { zh = "上海交通大学", en = "Shanghai Jiao Tong University", short = "SJTU" }
+region = "shanghai"
+# 学校代码：用于线路编号（U{n}J），全局唯一，1–3 个大写字母
+code = "J"
+website = "https://www.sjtu.edu.cn"
+
+[[campuses]]
+id = "minhang"
+name = { zh = "闵行校区", en = "Minhang Campus" }
+area = "sjtu-minhang"
+
+[[campuses]]
+id = "xuhui"
+name = { zh = "徐汇校区", en = "Xuhui Campus" }
+area = "sjtu-xuhui"
+
+[[campuses]]
+id = "changning"
+name = { zh = "长宁校区（法华镇路）", en = "Changning Campus" }
+area = "sjtu-changning"
+
+[[campuses]]
+id = "huangpu"
+name = { zh = "黄浦校区（医学院）", en = "School of Medicine" }
+area = "sjtu-huangpu"
+
+[[campuses]]
+id = "ruijin"
+name = { zh = "瑞金医院", en = "Ruijin Hospital" }
+area = "sjtu-ruijin"

@@ -1,0 +1,10 @@
+# station xuhui/jiaotongdaxue · 交通大学
+
+name = { zh = "交通大学", en = "Jiao Tong University" }
+location = { lat = 31.2041503, lon = 121.4306485 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/jiaotongdaxue"
+name = "交通大学"
+role = "platform"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/dongyueting · 冬月厅
+
+name = { zh = "冬月厅" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0368099, lon = 121.446027 }
+location_source = "osm"

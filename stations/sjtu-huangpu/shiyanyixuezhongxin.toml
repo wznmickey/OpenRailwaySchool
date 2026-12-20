@@ -1,0 +1,7 @@
+# station sjtu-huangpu/shiyanyixuezhongxin · 实验医学中心
+
+name = { zh = "实验医学中心" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2152371, lon = 121.4637267 }
+location_source = "estimated"

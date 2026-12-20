@@ -1,0 +1,7 @@
+# station sjtu-xuhui/kaiyuanfaxueyuan · 凯原法学院
+
+name = { zh = "凯原法学院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2010976, lon = 121.4279193 }
+location_source = "osm"

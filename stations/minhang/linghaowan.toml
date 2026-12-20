@@ -1,0 +1,5 @@
+# station minhang/linghaowan · 零号湾
+
+name = { zh = "零号湾" }
+location = { lat = 31.0291721, lon = 121.416436 }
+location_source = "osm-approx"

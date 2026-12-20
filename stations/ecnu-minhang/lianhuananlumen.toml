@@ -1,0 +1,7 @@
+# station ecnu-minhang/lianhuananlumen · 莲花南路门
+
+name = { zh = "莲花南路门" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0300636, lon = 121.4448916 }
+location_source = "osm-approx"

@@ -1,0 +1,7 @@
+# station sjtu-minhang/xueshengchuangxinzhongxin · 学生创新中心
+
+name = { zh = "学生创新中心" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0260539, lon = 121.4231553 }
+location_source = "osm"

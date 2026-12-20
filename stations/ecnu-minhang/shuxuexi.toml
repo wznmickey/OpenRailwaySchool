@@ -1,0 +1,7 @@
+# station ecnu-minhang/shuxuexi · 数学系
+
+name = { zh = "数学系" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0300317, lon = 121.4467425 }
+location_source = "osm"

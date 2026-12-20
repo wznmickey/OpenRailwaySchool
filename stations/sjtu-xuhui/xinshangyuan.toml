@@ -1,0 +1,7 @@
+# station sjtu-xuhui/xinshangyuan · 新上院
+
+name = { zh = "新上院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2016962, lon = 121.429676 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/jianchuanlumen · 剑川路门
+
+name = { zh = "剑川路门" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0389086, lon = 121.4473212 }
+location_source = "osm-approx"

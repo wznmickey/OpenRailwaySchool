@@ -1,0 +1,7 @@
+# Rolling stock type. Lines reference it with `train_type = "mur-a6"`.
+name = { zh = "MUR A型车（6节编组）", en = "MUR Type A, 6 cars" }
+cars = 6
+length_m = 140
+width_m = 3.0
+max_speed_kmh = 80
+capacity = 1860

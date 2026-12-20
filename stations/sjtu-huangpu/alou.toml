@@ -1,0 +1,7 @@
+# station sjtu-huangpu/alou · A楼
+
+name = { zh = "A楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2147873, lon = 121.4688075 }
+location_source = "estimated"

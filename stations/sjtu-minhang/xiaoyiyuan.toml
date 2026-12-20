@@ -1,0 +1,7 @@
+# station sjtu-minhang/xiaoyiyuan · 校医院
+
+name = { zh = "校医院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0207993, lon = 121.4295892 }
+location_source = "osm"

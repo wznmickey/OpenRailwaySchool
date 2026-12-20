@@ -1,0 +1,7 @@
+# station sjtu-minhang/yulanyuan · 玉兰院
+
+name = { zh = "玉兰院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0254393, lon = 121.4267174 }
+location_source = "osm"

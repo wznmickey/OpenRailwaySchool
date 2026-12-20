@@ -1,0 +1,7 @@
+# station ecnu-minhang/huashidongmen · 华师东门
+
+name = { zh = "华师东门" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0353531, lon = 121.453246 }
+location_source = "osm-approx"

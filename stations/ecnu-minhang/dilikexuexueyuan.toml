@@ -1,0 +1,7 @@
+# station ecnu-minhang/dilikexuexueyuan · 地理科学学院
+
+name = { zh = "地理科学学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0338095, lon = 121.4452643 }
+location_source = "osm"

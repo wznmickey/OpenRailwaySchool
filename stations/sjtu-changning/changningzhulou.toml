@@ -1,0 +1,7 @@
+# station sjtu-changning/changningzhulou · 长宁主楼
+
+name = { zh = "长宁主楼" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2077029, lon = 121.4209939 }
+location_source = "osm-approx"

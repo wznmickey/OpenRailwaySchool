@@ -1,0 +1,7 @@
+# station sjtu-minhang/liucan · 六餐
+
+name = { zh = "六餐" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0312057, lon = 121.4400437 }
+location_source = "osm"

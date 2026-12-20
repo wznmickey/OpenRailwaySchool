@@ -1,0 +1,7 @@
+# station sjtu-xuhui/zhongyuan · 中院
+
+name = { zh = "中院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2015865, lon = 121.430526 }
+location_source = "osm"

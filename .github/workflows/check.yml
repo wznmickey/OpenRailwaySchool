@@ -1,0 +1,21 @@
+# Check community data against the framework (base layer + validator).
+# Expects the framework repo to be <owner>/railway.
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/railway
+          path: railway
+      - uses: actions/checkout@v4
+        with:
+          path: railway/community
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: railway
+      - run: cargo run --release -- check
+        working-directory: railway

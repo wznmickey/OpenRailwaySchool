@@ -1,0 +1,7 @@
+# station sjtu-minhang/boshishenggongyu · 博士生公寓
+
+name = { zh = "博士生公寓" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0437178, lon = 121.4301775 }
+location_source = "osm"

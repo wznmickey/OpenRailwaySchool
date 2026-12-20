@@ -1,0 +1,7 @@
+# station sjtu-xuhui/diershitang · 第二食堂
+
+name = { zh = "第二食堂" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2009861, lon = 121.4268132 }
+location_source = "osm-approx"

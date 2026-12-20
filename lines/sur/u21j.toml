@@ -1,0 +1,20 @@
+# line sur/u21j · U21J线
+
+name = { zh = "U21J线", en = "Line U21J" }
+number = "U21J"
+org = "sjtu"
+color = "#00FFEE"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：黄浦 #00FFEE 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-huangpu/xiaobailou",
+  "sjtu-huangpu/dongkebu",
+  "sjtu-huangpu/jiaokelou",
+  "sjtu-huangpu/huangputushuguan",
+]

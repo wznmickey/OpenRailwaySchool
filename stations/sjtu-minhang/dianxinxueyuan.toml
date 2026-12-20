@@ -1,0 +1,7 @@
+# station sjtu-minhang/dianxinxueyuan · 电信学院
+
+name = { zh = "电信学院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.027552, lon = 121.4372319 }
+location_source = "osm"

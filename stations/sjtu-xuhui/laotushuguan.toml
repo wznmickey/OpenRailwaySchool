@@ -1,0 +1,7 @@
+# station sjtu-xuhui/laotushuguan · 老图书馆
+
+name = { zh = "老图书馆" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2007778, lon = 121.4312903 }
+location_source = "osm"

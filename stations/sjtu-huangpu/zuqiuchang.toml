@@ -1,0 +1,7 @@
+# station sjtu-huangpu/zuqiuchang · 足球场
+
+name = { zh = "足球场" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2144973, lon = 121.465431 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-xuhui/nanyangdalou · 南洋大楼
+
+name = { zh = "南洋大楼" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2007828, lon = 121.4247074 }
+location_source = "osm"

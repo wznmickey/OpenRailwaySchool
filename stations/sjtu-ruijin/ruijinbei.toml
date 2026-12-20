@@ -1,0 +1,7 @@
+# station sjtu-ruijin/ruijinbei · 瑞金北
+
+name = { zh = "瑞金北" }
+org = "sjtu"
+campus = "ruijin"
+location = { lat = 31.2151397, lon = 121.4628326 }
+location_source = "estimated"

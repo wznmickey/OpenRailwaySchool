@@ -1,0 +1,7 @@
+# station sjtu-huangpu/laohonglou · 老红楼
+
+name = { zh = "老红楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2135428, lon = 121.4660314 }
+location_source = "estimated"

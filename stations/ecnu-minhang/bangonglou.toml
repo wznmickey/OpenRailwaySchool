@@ -1,0 +1,7 @@
+# station ecnu-minhang/bangonglou · 办公楼
+
+name = { zh = "办公楼" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0280152, lon = 121.4510121 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-huangpu/xiaobailou · 小白楼
+
+name = { zh = "小白楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2151642, lon = 121.464498 }
+location_source = "estimated"

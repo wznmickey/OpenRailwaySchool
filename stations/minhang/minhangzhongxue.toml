@@ -1,0 +1,5 @@
+# station minhang/minhangzhongxue · 闵行中学
+
+name = { zh = "闵行中学" }
+location = { lat = 31.0095316, lon = 121.4211471 }
+location_source = "osm"

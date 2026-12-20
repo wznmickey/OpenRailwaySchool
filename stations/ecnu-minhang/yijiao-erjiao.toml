@@ -1,0 +1,7 @@
+# station ecnu-minhang/yijiao-erjiao · 一教/二教
+
+name = { zh = "一教/二教" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.032365, lon = 121.4497371 }
+location_source = "osm-approx"

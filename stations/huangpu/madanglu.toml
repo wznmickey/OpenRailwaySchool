@@ -1,0 +1,10 @@
+# station huangpu/madanglu · 马当路
+
+name = { zh = "马当路", en = "Madang Road" }
+location = { lat = 31.2112829, lon = 121.4720292 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/madanglu"
+name = "马当路"
+role = "platform"

@@ -1,0 +1,10 @@
+# station minhang/jiaodazizhulu · 交大紫竹路
+
+name = { zh = "交大紫竹路" }
+location = { lat = 31.0216913, lon = 121.4336665 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/jiaodazizhulu"
+name = "交大紫竹路"
+role = "platform"

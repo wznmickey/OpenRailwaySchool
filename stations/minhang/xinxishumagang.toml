@@ -1,0 +1,5 @@
+# station minhang/xinxishumagang · 信息数码港
+
+name = { zh = "信息数码港" }
+location = { lat = 31.0239987, lon = 121.4461462 }
+location_source = "osm-approx"

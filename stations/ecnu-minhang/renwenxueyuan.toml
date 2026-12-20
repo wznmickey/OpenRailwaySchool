@@ -1,0 +1,7 @@
+# station ecnu-minhang/renwenxueyuan · 人文学院
+
+name = { zh = "人文学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0306793, lon = 121.4503816 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/tiyuyujiankangxueyuan · 体育与健康学院
+
+name = { zh = "体育与健康学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0361841, lon = 121.4495889 }
+location_source = "osm-approx"

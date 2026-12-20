@@ -1,0 +1,5 @@
+# station minhang/erfuzhong · 二附中
+
+name = { zh = "二附中" }
+location = { lat = 31.0147637, lon = 121.4322631 }
+location_source = "osm"

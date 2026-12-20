@@ -1,0 +1,7 @@
+# station sjtu-huangpu/beizhaodaisuo · 北招待所
+
+name = { zh = "北招待所" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2154432, lon = 121.4676051 }
+location_source = "estimated"

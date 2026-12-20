@@ -1,0 +1,7 @@
+# station sjtu-changning/lanqiuchang · 篮球场
+
+name = { zh = "篮球场" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2076444, lon = 121.4200229 }
+location_source = "estimated"

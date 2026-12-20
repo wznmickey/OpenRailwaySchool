@@ -1,0 +1,7 @@
+# station sjtu-changning/changningdongmen · 长宁东门
+
+name = { zh = "长宁东门" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.207898, lon = 121.4218917 }
+location_source = "estimated"

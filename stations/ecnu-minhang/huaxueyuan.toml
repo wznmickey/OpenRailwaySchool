@@ -1,0 +1,7 @@
+# station ecnu-minhang/huaxueyuan · 化学院
+
+name = { zh = "化学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0326219, lon = 121.4459016 }
+location_source = "osm"

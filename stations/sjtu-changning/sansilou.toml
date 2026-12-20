@@ -1,0 +1,7 @@
+# station sjtu-changning/sansilou · 三四楼
+
+name = { zh = "三四楼" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2083297, lon = 121.4204096 }
+location_source = "osm-approx"

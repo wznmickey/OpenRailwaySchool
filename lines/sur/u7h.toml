@@ -1,0 +1,22 @@
+# line sur/u7h · U7H线
+
+name = { zh = "U7H线", en = "Line U7H" }
+number = "U7H"
+org = "ecnu"
+color = "#00FFFF"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：华师大 #00FFFF 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "ecnu-minhang/huashidaxiaoyiyuan",
+  "ecnu-minhang/shengmingkexuexueyuan",
+  "ecnu-minhang/huaxueyuan",
+  "ecnu-minhang/shuxuexi",
+  "ecnu-minhang/wulixi",
+  "ecnu-minhang/cailiaokexuexi",
+]

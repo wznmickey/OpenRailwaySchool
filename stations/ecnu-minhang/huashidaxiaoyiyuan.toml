@@ -1,0 +1,7 @@
+# station ecnu-minhang/huashidaxiaoyiyuan · 华师大校医院
+
+name = { zh = "华师大校医院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0356265, lon = 121.4449613 }
+location_source = "osm"

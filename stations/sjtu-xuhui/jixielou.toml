@@ -1,0 +1,7 @@
+# station sjtu-xuhui/jixielou · 机械楼
+
+name = { zh = "机械楼" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2025032, lon = 121.4283268 }
+location_source = "osm"

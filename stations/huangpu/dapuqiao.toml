@@ -1,0 +1,10 @@
+# station huangpu/dapuqiao · 打浦桥
+
+name = { zh = "打浦桥", en = "Dapuqiao" }
+location = { lat = 31.2082336, lon = 121.4640097 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/dapuqiao"
+name = "打浦桥"
+role = "platform"

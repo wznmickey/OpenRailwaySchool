@@ -1,0 +1,15 @@
+# station sjtu-minhang/lizhengdaotushuguan · 李政道图书馆
+
+name = { zh = "李政道图书馆" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0272971, lon = 121.4217188 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/sican"
+kind = "virtual"
+
+[[transfers]]
+to = "sjtu-minhang/xueshengchuangxinzhongxin"
+kind = "virtual"

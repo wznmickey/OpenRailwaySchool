@@ -1,0 +1,7 @@
+# station sjtu-minhang/xinxuefu · 新学服
+
+name = { zh = "新学服" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0268702, lon = 121.4292679 }
+location_source = "osm"

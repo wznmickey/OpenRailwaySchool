@@ -1,0 +1,7 @@
+# station ecnu-minhang/xiayuting · 夏雨厅
+
+name = { zh = "夏雨厅" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0343629, lon = 121.4508374 }
+location_source = "osm"

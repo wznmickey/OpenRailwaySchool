@@ -1,0 +1,11 @@
+# station sjtu-minhang/sican · 四餐
+
+name = { zh = "四餐" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0271964, lon = 121.4226594 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/xueshengchuangxinzhongxin"
+kind = "virtual"

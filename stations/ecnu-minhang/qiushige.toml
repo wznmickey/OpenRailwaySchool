@@ -1,0 +1,7 @@
+# station ecnu-minhang/qiushige · 秋实阁
+
+name = { zh = "秋实阁" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.029406, lon = 121.4457795 }
+location_source = "osm"

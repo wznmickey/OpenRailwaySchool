@@ -1,0 +1,5 @@
+name = { zh = "MUR 校际快线动车组", en = "MUR inter-campus EMU" }
+cars = 8
+length_m = 200
+max_speed_kmh = 160
+capacity = 1200

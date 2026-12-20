@@ -1,0 +1,7 @@
+# station sjtu-huangpu/cdlou · CD楼
+
+name = { zh = "CD楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2143526, lon = 121.4688839 }
+location_source = "estimated"

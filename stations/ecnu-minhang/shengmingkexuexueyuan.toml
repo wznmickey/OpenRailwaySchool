@@ -1,0 +1,7 @@
+# station ecnu-minhang/shengmingkexuexueyuan · 生命科学学院
+
+name = { zh = "生命科学学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0333849, lon = 121.4458022 }
+location_source = "osm"

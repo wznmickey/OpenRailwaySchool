@@ -1,0 +1,7 @@
+# station sjtu-minhang/zhihuinengyuan · 智慧能源
+
+name = { zh = "智慧能源" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0322249, lon = 121.4308113 }
+location_source = "osm"

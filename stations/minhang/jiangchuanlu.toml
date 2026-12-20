@@ -1,0 +1,10 @@
+# station minhang/jiangchuanlu · 江川路
+
+name = { zh = "江川路", en = "Jiangchuan Road" }
+location = { lat = 31.0074377, lon = 121.4187782 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/jiangchuanlu"
+name = "江川路"
+role = "platform"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/sanjiao-sijiao · 三教/四教
+
+name = { zh = "三教/四教" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0311383, lon = 121.4459256 }
+location_source = "osm-approx"

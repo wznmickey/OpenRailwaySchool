@@ -1,0 +1,7 @@
+# station sjtu-xuhui/yinshuisiyuanbei · 饮水思源碑
+
+name = { zh = "饮水思源碑" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2016262, lon = 121.4271624 }
+location_source = "osm"

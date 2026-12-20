@@ -1,0 +1,11 @@
+# station sjtu-minhang/dongzhongyuan · 东中院
+
+name = { zh = "东中院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0249958, lon = 121.4329042 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/ercan"
+kind = "virtual"

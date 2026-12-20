@@ -1,0 +1,7 @@
+# station sjtu-xuhui/xidalou · 西大楼
+
+name = { zh = "西大楼" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2002221, lon = 121.4263691 }
+location_source = "estimated"

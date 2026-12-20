@@ -1,0 +1,7 @@
+# station sjtu-xuhui/haiyanggongchengxueyuan · 海洋工程学院
+
+name = { zh = "海洋工程学院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2019137, lon = 121.4311858 }
+location_source = "osm-approx"

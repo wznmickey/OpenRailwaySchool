@@ -1,0 +1,7 @@
+# station sjtu-xuhui/tiyuguan · 体育馆
+
+name = { zh = "体育馆" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2007815, lon = 121.4289664 }
+location_source = "osm"

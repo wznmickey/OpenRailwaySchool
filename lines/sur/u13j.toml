@@ -1,0 +1,23 @@
+# line sur/u13j · U13J线
+
+name = { zh = "U13J线", en = "Line U13J" }
+number = "U13J"
+org = "sjtu"
+color = "#3584E4"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：徐汇 #3584E4 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-xuhui/taoliyuan",
+  "sjtu-xuhui/xidalou",
+  "sjtu-xuhui/diershitang",
+  "sjtu-xuhui/yinshuisiyuanbei",
+  "sjtu-xuhui/jixielou",
+  "sjtu-xuhui/beiqusushe",
+  "sjtu-xuhui/qianxuesentushuguan",
+]

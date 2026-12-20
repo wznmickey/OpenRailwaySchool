@@ -1,0 +1,5 @@
+# station minhang/fuzhongminhang · 附中闵行
+
+name = { zh = "附中闵行" }
+location = { lat = 31.0131056, lon = 121.4228313 }
+location_source = "osm"

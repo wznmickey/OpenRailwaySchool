@@ -1,0 +1,7 @@
+# station ecnu-minhang/benkeshengdongqugongyu · 本科生东区公寓
+
+name = { zh = "本科生东区公寓" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.037579, lon = 121.4481794 }
+location_source = "osm-approx"

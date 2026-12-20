@@ -1,0 +1,7 @@
+# station sjtu-minhang/zhiwuyuan · 植物园
+
+name = { zh = "植物园" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0296704, lon = 121.4318247 }
+location_source = "osm"

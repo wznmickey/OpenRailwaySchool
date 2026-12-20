@@ -1,0 +1,7 @@
+# station sjtu-minhang/bangleiqiuchang · 棒垒球场
+
+name = { zh = "棒垒球场" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0226195, lon = 121.4309416 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-huangpu/huangpudongmen · 黄埔东门
+
+name = { zh = "黄埔东门" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2139471, lon = 121.4669658 }
+location_source = "osm-approx"

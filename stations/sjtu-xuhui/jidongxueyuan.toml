@@ -1,0 +1,7 @@
+# station sjtu-xuhui/jidongxueyuan · 机动学院
+
+name = { zh = "机动学院" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.1994894, lon = 121.4283788 }
+location_source = "estimated"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/wulixi · 物理系
+
+name = { zh = "物理系" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.028574, lon = 121.4472698 }
+location_source = "osm"

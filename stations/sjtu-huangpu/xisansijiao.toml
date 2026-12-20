@@ -1,0 +1,7 @@
+# station sjtu-huangpu/xisansijiao · 西三四教
+
+name = { zh = "西三四教" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.21484, lon = 121.4653968 }
+location_source = "estimated"

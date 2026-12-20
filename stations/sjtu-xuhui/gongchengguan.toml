@@ -1,0 +1,7 @@
+# station sjtu-xuhui/gongchengguan · 工程馆
+
+name = { zh = "工程馆" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.202384, lon = 121.429214 }
+location_source = "osm"

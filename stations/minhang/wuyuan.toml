@@ -1,0 +1,5 @@
+# station minhang/wuyuan · 五院
+
+name = { zh = "五院" }
+location = { lat = 31.0075171, lon = 121.4022301 }
+location_source = "osm"

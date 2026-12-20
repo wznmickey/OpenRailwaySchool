@@ -1,0 +1,10 @@
+# station minhang/jinpinglu · 金平路
+
+name = { zh = "金平路", en = "Jinping Road" }
+location = { lat = 31.0132016, lon = 121.4054914 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/jinpinglu"
+name = "金平路"
+role = "platform"

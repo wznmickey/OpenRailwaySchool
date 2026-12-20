@@ -1,0 +1,5 @@
+# station minhang/shiyanxiaoxue · 实验小学
+
+name = { zh = "实验小学" }
+location = { lat = 31.0159986, lon = 121.4301529 }
+location_source = "osm"

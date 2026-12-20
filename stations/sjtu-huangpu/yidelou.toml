@@ -1,0 +1,7 @@
+# station sjtu-huangpu/yidelou · 懿德楼
+
+name = { zh = "懿德楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2144831, lon = 121.4677886 }
+location_source = "estimated"

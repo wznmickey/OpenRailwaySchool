@@ -1,0 +1,5 @@
+# station minhang/minhangyoueryuan · 闵行幼儿园
+
+name = { zh = "闵行幼儿园" }
+location = { lat = 31.0210373, lon = 121.4209344 }
+location_source = "osm"

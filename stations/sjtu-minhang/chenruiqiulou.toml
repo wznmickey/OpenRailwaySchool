@@ -1,0 +1,15 @@
+# station sjtu-minhang/chenruiqiulou · 陈瑞球楼
+
+name = { zh = "陈瑞球楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0266449, lon = 121.4337809 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/dongxiayuan"
+kind = "virtual"
+
+[[transfers]]
+to = "sjtu-minhang/tushuxinxilou"
+kind = "virtual"

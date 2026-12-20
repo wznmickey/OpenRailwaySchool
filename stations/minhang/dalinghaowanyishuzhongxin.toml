@@ -1,0 +1,5 @@
+# station minhang/dalinghaowanyishuzhongxin · 大零号湾艺术中心
+
+name = { zh = "大零号湾艺术中心" }
+location = { lat = 31.0390383, lon = 121.4506852 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/dilibowuguan · 地理博物馆
+
+name = { zh = "地理博物馆" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0346102, lon = 121.4461852 }
+location_source = "estimated"

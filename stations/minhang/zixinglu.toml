@@ -1,0 +1,5 @@
+# station minhang/zixinglu · 紫星路
+
+name = { zh = "紫星路" }
+location = { lat = 31.0231538, lon = 121.4531745 }
+location_source = "osm-approx"

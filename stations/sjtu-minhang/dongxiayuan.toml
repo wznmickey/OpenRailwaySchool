@@ -1,0 +1,7 @@
+# station sjtu-minhang/dongxiayuan · 东下院
+
+name = { zh = "东下院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.026238, lon = 121.4324495 }
+location_source = "osm"

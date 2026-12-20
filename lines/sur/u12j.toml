@@ -1,0 +1,23 @@
+# line sur/u12j · U12J线
+
+name = { zh = "U12J线", en = "Line U12J" }
+number = "U12J"
+org = "sjtu"
+color = "#9141AC"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：徐汇 #9141AC 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "xuhui/hongqiaolu",
+  "sjtu-xuhui/xidalou",
+  "sjtu-xuhui/wenzhitang",
+  "sjtu-xuhui/kaiyuanfaxueyuan",
+  "sjtu-xuhui/antaixueyuan",
+  "sjtu-xuhui/gongchengguan",
+  "xuhui/jiaotongdaxue",
+]

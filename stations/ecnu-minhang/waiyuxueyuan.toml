@@ -1,0 +1,7 @@
+# station ecnu-minhang/waiyuxueyuan · 外语学院
+
+name = { zh = "外语学院" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0291936, lon = 121.4506804 }
+location_source = "osm"

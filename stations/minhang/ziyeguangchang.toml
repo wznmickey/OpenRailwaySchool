@@ -1,0 +1,5 @@
+# station minhang/ziyeguangchang · 紫叶广场
+
+name = { zh = "紫叶广场" }
+location = { lat = 31.0230498, lon = 121.4593675 }
+location_source = "osm"

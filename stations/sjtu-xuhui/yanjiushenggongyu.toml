@@ -1,0 +1,7 @@
+# station sjtu-xuhui/yanjiushenggongyu · 研究生公寓
+
+name = { zh = "研究生公寓" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2015848, lon = 121.4253571 }
+location_source = "osm"

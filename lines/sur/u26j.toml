@@ -1,0 +1,20 @@
+# line sur/u26j · U26J线
+
+name = { zh = "U26J线", en = "Line U26J" }
+number = "U26J"
+org = "sjtu"
+color = "#C0C0C0"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：黄浦 #C0C0C0 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-huangpu/beizhaodaisuo",
+  "sjtu-huangpu/huangpushitang",
+  "sjtu-huangpu/huangputiyuguan",
+  "sjtu-huangpu/alou",
+]

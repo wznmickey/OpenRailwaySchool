@@ -1,0 +1,7 @@
+# station sjtu-minhang/beilan · 北篮
+
+name = { zh = "北篮" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0263696, lon = 121.4276936 }
+location_source = "osm"

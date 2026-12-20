@@ -1,0 +1,5 @@
+# station minhang/jiangchuanluxiaoxuebei · 江川路小学北
+
+name = { zh = "江川路小学北" }
+location = { lat = 31.0188145, lon = 121.411361 }
+location_source = "osm"

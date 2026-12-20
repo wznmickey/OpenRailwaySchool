@@ -1,0 +1,7 @@
+# station ecnu-minhang/cailiaokexuexi · 材料科学系
+
+name = { zh = "材料科学系" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0279365, lon = 121.4478905 }
+location_source = "estimated"

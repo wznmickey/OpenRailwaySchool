@@ -1,0 +1,7 @@
+# station sjtu-changning/changningdiyishitang · 长宁第一食堂
+
+name = { zh = "长宁第一食堂" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2086058, lon = 121.4205491 }
+location_source = "estimated"

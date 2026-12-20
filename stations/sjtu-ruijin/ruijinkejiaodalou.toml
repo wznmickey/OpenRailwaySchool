@@ -1,0 +1,7 @@
+# station sjtu-ruijin/ruijinkejiaodalou · 瑞金科教大楼
+
+name = { zh = "瑞金科教大楼" }
+org = "sjtu"
+campus = "ruijin"
+location = { lat = 31.2124373, lon = 121.4649254 }
+location_source = "estimated"

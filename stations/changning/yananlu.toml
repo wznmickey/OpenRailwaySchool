@@ -1,0 +1,10 @@
+# station changning/yananlu · 延安路
+
+name = { zh = "延安路", en = "West Yan'an Road" }
+location = { lat = 31.21142, lon = 121.4124439 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/yananxilu"
+name = "延安西路"
+role = "platform"

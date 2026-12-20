@@ -1,0 +1,7 @@
+# station sjtu-minhang/hufaguang · 胡法光
+
+name = { zh = "胡法光" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0211367, lon = 121.4236116 }
+location_source = "osm"

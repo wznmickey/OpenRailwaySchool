@@ -1,0 +1,7 @@
+# station sjtu-minhang/shengkexueyuan · 生科学院
+
+name = { zh = "生科学院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0319227, lon = 121.4390166 }
+location_source = "osm"

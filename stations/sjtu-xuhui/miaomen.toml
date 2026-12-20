@@ -1,0 +1,7 @@
+# station sjtu-xuhui/miaomen · 庙门
+
+name = { zh = "庙门" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.200591, lon = 121.4318734 }
+location_source = "osm"

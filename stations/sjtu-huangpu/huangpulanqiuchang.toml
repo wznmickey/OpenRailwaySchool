@@ -1,0 +1,7 @@
+# station sjtu-huangpu/huangpulanqiuchang · 黄埔篮球场
+
+name = { zh = "黄埔篮球场" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2150915, lon = 121.4678311 }
+location_source = "estimated"

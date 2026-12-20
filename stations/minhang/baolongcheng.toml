@@ -1,0 +1,5 @@
+# station minhang/baolongcheng · 宝龙城
+
+name = { zh = "宝龙城" }
+location = { lat = 31.0399407, lon = 121.4465974 }
+location_source = "osm"

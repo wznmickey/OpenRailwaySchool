@@ -1,0 +1,7 @@
+# station sjtu-minhang/dongdamen · 东大门
+
+name = { zh = "东大门" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.030723, lon = 121.4436379 }
+location_source = "osm"

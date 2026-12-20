@@ -1,0 +1,7 @@
+# station sjtu-minhang/chuanjianxueyuan · 船建学院
+
+name = { zh = "船建学院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0328847, lon = 121.4412791 }
+location_source = "osm"

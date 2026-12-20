@@ -1,0 +1,10 @@
+# station huangpu/xintiandi · 新天地
+
+name = { zh = "新天地", en = "Site of the First CPC National Congress·Xintiandi" }
+location = { lat = 31.2179361, lon = 121.469819 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/yidahuizhi-xintiandi"
+name = "一大会址·新天地"
+role = "platform"

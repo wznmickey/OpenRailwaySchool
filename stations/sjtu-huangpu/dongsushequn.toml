@@ -1,0 +1,7 @@
+# station sjtu-huangpu/dongsushequn · 东宿舍群
+
+name = { zh = "东宿舍群" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2154717, lon = 121.4688499 }
+location_source = "estimated"

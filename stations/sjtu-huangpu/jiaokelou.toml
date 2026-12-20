@@ -1,0 +1,7 @@
+# station sjtu-huangpu/jiaokelou · 教科楼
+
+name = { zh = "教科楼" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.213459, lon = 121.4651076 }
+location_source = "estimated"

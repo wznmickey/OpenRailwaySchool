@@ -1,0 +1,7 @@
+# station sjtu-minhang/tushuxinxilou · 图书信息楼
+
+name = { zh = "图书信息楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0281448, lon = 121.4324213 }
+location_source = "osm"

@@ -1,0 +1,26 @@
+# line sur/u8j · U8J线
+
+name = { zh = "U8J线", en = "Line U8J" }
+number = "U8J"
+org = "sjtu"
+color = "#98D1C0"
+mode = "metro"
+status = "concept"
+train_type = "mur-a6"
+text_color = "#000000"
+note = "上游原图：16号线（上海配色 sh16）"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/yongdelu",
+  "sjtu-minhang/nongshengxueyuan",
+  "sjtu-minhang/shengkexueyuan",
+  "sjtu-minhang/wenxuanyixuelou",
+  "sjtu-minhang/xingzhengloua",
+  "sjtu-minhang/zhiwuyuan",
+  "sjtu-minhang/tushuxinxilou",
+  "sjtu-minhang/dongzhongyuan",
+  "sjtu-minhang/dongshangyuan",
+  "minhang/jiaodazizhulu",
+]

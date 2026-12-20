@@ -1,0 +1,7 @@
+# station sjtu-minhang/zhuanhuanyixuelou · 转换医学楼
+
+name = { zh = "转换医学楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0309815, lon = 121.4368189 }
+location_source = "osm"

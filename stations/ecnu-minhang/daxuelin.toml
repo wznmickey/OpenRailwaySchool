@@ -1,0 +1,7 @@
+# station ecnu-minhang/daxuelin · 大学林
+
+name = { zh = "大学林" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0281736, lon = 121.4491434 }
+location_source = "estimated"

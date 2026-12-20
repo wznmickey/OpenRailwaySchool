@@ -1,0 +1,7 @@
+# station sjtu-huangpu/huangpuxiaoyiyuan · 黄埔校医院
+
+name = { zh = "黄埔校医院" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2139508, lon = 121.4673217 }
+location_source = "estimated"

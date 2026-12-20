@@ -1,0 +1,5 @@
+# station minhang/lanxianghu · 兰香湖
+
+name = { zh = "兰香湖" }
+location = { lat = 31.0246123, lon = 121.4695254 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-xuhui/qianxuesentushuguan · 钱学森图书馆
+
+name = { zh = "钱学森图书馆" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.2030276, lon = 121.4307404 }
+location_source = "osm"

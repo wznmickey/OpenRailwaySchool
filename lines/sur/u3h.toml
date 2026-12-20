@@ -1,0 +1,26 @@
+# line sur/u3h · U3H线
+
+name = { zh = "U3H线", en = "Line U3H" }
+number = "U3H"
+org = "ecnu"
+color = "#9C4F4F"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：华师大 #9C4F4F 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "ecnu-minhang/tiyuchang",
+  "ecnu-minhang/shengmingkexuexueyuan",
+  "ecnu-minhang/dilibowuguan",
+  "ecnu-minhang/huxindao",
+  "ecnu-minhang/yijiao-erjiao",
+  "ecnu-minhang/renwenxueyuan",
+  "ecnu-minhang/waiyuxueyuan",
+  "ecnu-minhang/bangonglou",
+  "ecnu-minhang/dongchuanlumen",
+  "minhang/zixinglu",
+]

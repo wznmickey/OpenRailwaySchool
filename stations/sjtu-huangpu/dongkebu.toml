@@ -1,0 +1,7 @@
+# station sjtu-huangpu/dongkebu · 动科部
+
+name = { zh = "动科部" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2144616, lon = 121.4646566 }
+location_source = "estimated"

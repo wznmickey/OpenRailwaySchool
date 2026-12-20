@@ -1,0 +1,7 @@
+# station sjtu-minhang/nongshengxueyuan · 农生学院
+
+name = { zh = "农生学院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0342004, lon = 121.4376598 }
+location_source = "osm"

@@ -1,0 +1,7 @@
+# station sjtu-huangpu/huangputushuguan · 黄埔图书馆
+
+name = { zh = "黄埔图书馆" }
+org = "sjtu"
+campus = "huangpu"
+location = { lat = 31.2130024, lon = 121.4660314 }
+location_source = "estimated"

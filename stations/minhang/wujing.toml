@@ -1,0 +1,10 @@
+# station minhang/wujing · 吴泾
+
+name = { zh = "吴泾" }
+location = { lat = 31.0496148, lon = 121.4621415 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/wujing"
+name = "吴泾"
+role = "platform"

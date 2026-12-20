@@ -1,0 +1,7 @@
+# station sjtu-xuhui/taoliyuan · 桃李苑
+
+name = { zh = "桃李苑" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.19958, lon = 121.425725 }
+location_source = "osm"

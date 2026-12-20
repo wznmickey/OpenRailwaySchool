@@ -1,0 +1,21 @@
+# line sur/u25j · U25J线
+
+name = { zh = "U25J线", en = "Line U25J" }
+number = "U25J"
+org = "sjtu"
+color = "#8577EE"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦 #8577EE 线"
+
+[[routes]]
+id = "main"
+loop = true
+stops = [
+  "sjtu-huangpu/blou",
+  "sjtu-huangpu/alou",
+  "sjtu-huangpu/elou",
+  "sjtu-huangpu/cdlou",
+]

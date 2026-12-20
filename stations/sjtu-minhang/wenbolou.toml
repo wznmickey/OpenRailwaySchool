@@ -1,0 +1,7 @@
+# station sjtu-minhang/wenbolou · 文博楼
+
+name = { zh = "文博楼" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.029485, lon = 121.4437213 }
+location_source = "osm"

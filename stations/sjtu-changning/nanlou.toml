@@ -1,0 +1,7 @@
+# station sjtu-changning/nanlou · 南楼
+
+name = { zh = "南楼" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.2071515, lon = 121.4203058 }
+location_source = "osm"

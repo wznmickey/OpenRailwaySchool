@@ -1,0 +1,5 @@
+# station minhang/jiaodaxincun · 交大新村
+
+name = { zh = "交大新村" }
+location = { lat = 31.018706, lon = 121.4193843 }
+location_source = "estimated"

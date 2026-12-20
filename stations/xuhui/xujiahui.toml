@@ -1,0 +1,10 @@
+# station xuhui/xujiahui · 徐家汇
+
+name = { zh = "徐家汇", en = "Xujiahui" }
+location = { lat = 31.1963162, lon = 121.4313608 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/xujiahui"
+name = "徐家汇"
+role = "platform"

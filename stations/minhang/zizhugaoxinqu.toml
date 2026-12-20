@@ -1,0 +1,10 @@
+# station minhang/zizhugaoxinqu · 紫竹高新区
+
+name = { zh = "紫竹高新区", en = "Zizhu Hi-tech Park" }
+location = { lat = 31.025917, lon = 121.4462399 }
+location_source = "osm"
+
+[[bindings]]
+target = "station:shmetro/zizhugaoxinqu"
+name = "紫竹高新区"
+role = "platform"

@@ -1,0 +1,7 @@
+# station ecnu-minhang/huxindao · 湖心岛
+
+name = { zh = "湖心岛" }
+org = "ecnu"
+campus = "minhang"
+location = { lat = 31.0328072, lon = 121.4478801 }
+location_source = "osm-approx"

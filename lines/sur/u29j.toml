@@ -1,0 +1,18 @@
+# line sur/u29j · U29J线
+
+name = { zh = "U29J线", en = "Line U29J" }
+number = "U29J"
+org = "sjtu"
+color = "#77767B"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：徐汇 #77767B 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-xuhui/xinshangyuan",
+  "sjtu-xuhui/zhongyuan",
+]

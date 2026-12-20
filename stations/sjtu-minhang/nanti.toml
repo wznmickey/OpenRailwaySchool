@@ -1,0 +1,7 @@
+# station sjtu-minhang/nanti · 南体
+
+name = { zh = "南体" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0235748, lon = 121.4288339 }
+location_source = "osm"

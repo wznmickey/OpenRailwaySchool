@@ -1,0 +1,7 @@
+# station sjtu-xuhui/jiaoxuesanlou · 教学三楼
+
+name = { zh = "教学三楼" }
+org = "sjtu"
+campus = "xuhui"
+location = { lat = 31.1994858, lon = 121.4295358 }
+location_source = "estimated"

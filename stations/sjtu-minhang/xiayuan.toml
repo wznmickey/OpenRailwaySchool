@@ -1,0 +1,11 @@
+# station sjtu-minhang/xiayuan · 下院
+
+name = { zh = "下院" }
+org = "sjtu"
+campus = "minhang"
+location = { lat = 31.0230983, lon = 121.4263964 }
+location_source = "osm"
+
+[[transfers]]
+to = "sjtu-minhang/zhongyuan"
+kind = "virtual"

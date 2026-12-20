@@ -1,0 +1,7 @@
+# station sjtu-changning/diershitang · 第二食堂
+
+name = { zh = "第二食堂" }
+org = "sjtu"
+campus = "changning"
+location = { lat = 31.208217, lon = 121.4198408 }
+location_source = "estimated"
