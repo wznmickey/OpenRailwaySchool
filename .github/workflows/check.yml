@@ -1,14 +1,18 @@
-# Check community data against the framework (base layer + validator).
-# Expects the framework repo to be <owner>/railway.
+# Community data lives on the `community` branch of this repository; the
+# framework (validator + base layer) is the `main` branch of the same repo.
 name: check
-on: [push, pull_request]
+on:
+  push:
+    branches: [community]
+  pull_request:
+    branches: [community]
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/railway
+          ref: main
           path: railway
       - uses: actions/checkout@v4
         with:

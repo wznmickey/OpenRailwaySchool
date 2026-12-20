@@ -1,8 +1,13 @@
 # 上海高校铁路 · 社区数据
 
-这里是「上海高校铁路」（SUR）的社区共创数据：学校、虚构线路、车站和车型。欢迎所有人提交 PR。
+这里是「上海高校铁路」（SUR）的社区共创数据：学校、虚构线路、车站和车型。欢迎所有人向 **`community` 分支**提交 PR。
 
-本仓库作为 git submodule 挂在主体框架仓库 [railway](../railway) 的 `community/` 目录下使用。主体框架里有网页编辑器、校验工具和真实上海地铁数据。
+本分支以 git submodule 的形式挂在同一仓库 [`main` 分支](https://github.com/wznmickey/OpenRailwaySchool/tree/main)（主体框架）的 `community/` 目录下。主体框架里有网页编辑器、校验工具和真实上海地铁数据：
+
+```sh
+git clone --recursive https://github.com/wznmickey/OpenRailwaySchool.git
+cd OpenRailwaySchool/community      # 这里就是 community 分支，改完在这里 commit / push
+```
 
 ## 怎么参与
 
@@ -10,8 +15,8 @@
 
 1. 按主体框架 README 启动 `railway serve`，或者使用别人部署的只读站点。
 2. 切换到「编辑」，修改线路或车站，「预览并保存…」时可以看到逐行 diff。
-3. 本地运行时，文件直接写进 `community/`，`git commit` 即可。只读站点可以「下载」zip，把里面的 `community/...` 覆盖进本仓库。
-4. 提 PR。CI 会运行 `railway check`。
+3. 本地运行时，文件直接写进 `community/`，在该目录里 `git commit` 即可。只读站点可以「下载」zip，把里面的 `community/...` 覆盖进本分支。
+4. 向 `community` 分支提 PR。CI 会用 `main` 分支的校验器运行 `railway check`。
 
 **直接改 TOML**：一个实体一个文件，文件路径就是 id，格式见主体框架 README。
 
