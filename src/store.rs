@@ -271,11 +271,13 @@ impl Store {
             origins.insert(kind.name, BTreeMap::new());
         }
         for layer in &self.layers {
-            if !layer.root.is_dir() {
+            // An uninitialised git submodule is an empty directory.
+            let empty = std::fs::read_dir(&layer.root).map(|mut d| d.next().is_none()).unwrap_or(true);
+            if !layer.root.is_dir() || empty {
                 load_errors.push(LoadError {
                     path: layer.path.clone(),
                     message: format!(
-                        "layer `{}` directory is missing (git submodule not checked out? try `git submodule update --init`)",
+                        "layer `{}` directory is missing or empty (git submodule not checked out? try `git submodule update --init`)",
                         layer.id
                     ),
                 });
