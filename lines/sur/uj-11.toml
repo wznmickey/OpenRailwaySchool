@@ -1,0 +1,24 @@
+# line sur/uj-11 · UJ-11线
+
+name = { zh = "UJ-11线", en = "Line UJ-11" }
+number = "UJ-11"
+org = "sjtu"
+color = "#00FF00"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：长宁 #00FF00 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-changning/qibalou",
+  "sjtu-changning/beiloutiyuguan",
+  "sjtu-changning/sansilou",
+  "sjtu-changning/diershitang",
+  "sjtu-changning/wuliulou",
+  "sjtu-changning/lanqiuchang",
+  "sjtu-changning/nanlou",
+  "sjtu-changning/changningnanmen",
+]

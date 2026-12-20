@@ -1,0 +1,20 @@
+# line sur/uj-24 · UJ-24线
+
+name = { zh = "UJ-24线", en = "Line UJ-24" }
+number = "UJ-24"
+org = "sjtu"
+color = "#037703"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦 #037703 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-huangpu/beizhaodaisuo",
+  "sjtu-huangpu/huangpulanqiuchang",
+  "sjtu-huangpu/yidelou",
+  "sjtu-huangpu/blou",
+]

@@ -1,0 +1,21 @@
+# line sur/uj-20 · UJ-20线
+
+name = { zh = "UJ-20线", en = "Line UJ-20" }
+number = "UJ-20"
+org = "sjtu"
+color = "#980000"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：长宁 #980000 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-changning/changningdiyishitang",
+  "sjtu-changning/beiloutiyuguan",
+  "sjtu-changning/changningzhulou",
+  "sjtu-changning/baomingdalou",
+  "sjtu-changning/changningnanmen",
+]

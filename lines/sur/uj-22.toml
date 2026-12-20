@@ -1,0 +1,20 @@
+# line sur/uj-22 · UJ-22线
+
+name = { zh = "UJ-22线", en = "Line UJ-22" }
+number = "UJ-22"
+org = "sjtu"
+color = "#800057"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦 #800057 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-huangpu/xisansijiao",
+  "sjtu-huangpu/zuqiuchang",
+  "sjtu-huangpu/laohonglou",
+  "sjtu-huangpu/huangputushuguan",
+]

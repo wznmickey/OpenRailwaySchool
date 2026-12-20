@@ -1,0 +1,24 @@
+# line sur/uh-5 · UH-5线
+
+name = { zh = "UH-5线", en = "Line UH-5" }
+number = "UH-5"
+org = "ecnu"
+color = "#99FF00"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：华师大 #99FF00 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "ecnu-minhang/sanjiao-sijiao",
+  "ecnu-minhang/huaxueyuan",
+  "ecnu-minhang/huxindaoxi",
+  "ecnu-minhang/huxindao",
+  "ecnu-minhang/yishuxueyuan",
+  "ecnu-minhang/xiayuting",
+  "ecnu-minhang/huashidongmen",
+  "ecnu-minhang/huashiyanjiushenggongyu",
+]

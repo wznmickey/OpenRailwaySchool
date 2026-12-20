@@ -1,0 +1,20 @@
+# line sur/uj-23 · UJ-23线
+
+name = { zh = "UJ-23线", en = "Line UJ-23" }
+number = "UJ-23"
+org = "sjtu"
+color = "#00FFFF"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：长宁 #00FFFF 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-changning/diershitang",
+  "sjtu-changning/yierlou",
+  "sjtu-changning/changningzhulou",
+  "sjtu-changning/changningdongmen",
+]

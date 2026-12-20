@@ -1,0 +1,21 @@
+# line sur/uj-18 · UJ-18线
+
+name = { zh = "UJ-18线", en = "Line UJ-18" }
+number = "UJ-18"
+org = "sjtu"
+color = "#F9F06B"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：徐汇 #F9F06B 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-xuhui/qianxuesentushuguan",
+  "sjtu-xuhui/haiyanggongchengxueyuan",
+  "sjtu-xuhui/zhongyuan",
+  "sjtu-xuhui/laotushuguan",
+  "sjtu-xuhui/wudamen",
+]

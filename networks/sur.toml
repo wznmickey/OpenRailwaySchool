@@ -2,8 +2,9 @@
 name = { zh = "上海高校铁路", en = "Shanghai University Railway", short = "SUR" }
 region = "shanghai"
 fictional = true
-# 线路编号：U + 序号 + 学校代码（orgs/*.toml 的 code，交大 J、华师大 H）。
-# 序号在同一学校内按线路规模（站数）由大到小分配；新线取下一个未用序号。
-number_format = "U{n}{org}"
-# 未显式写 code 的站码显示格式：{line} = 线路编号，{seq} = 交路上的序号
+# 线路编号：U + 学校代码 + "-" + 序号，例如 UJ-1（线路名「UJ-1线」）。
+# 学校代码见 orgs/*.toml 的 code（交大 J、华师大 H）；序号在同一学校内按
+# 线路规模（站数）由大到小分配，新线取下一个未用序号。
+number_format = "U{org}-{n}"
+# 未显式写 code 的站码显示格式：{line} = 线路编号，{seq} = 交路上的序号（如 UJ-1-03）
 code_format = "{line}-{seq:02}"

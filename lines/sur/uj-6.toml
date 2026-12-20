@@ -1,0 +1,27 @@
+# line sur/uj-6 · UJ-6线
+
+name = { zh = "UJ-6线", en = "Line UJ-6" }
+number = "UJ-6"
+org = "sjtu"
+color = "#FF00FF"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦 #FF00FF 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-ruijin/ruijinbei",
+  "sjtu-huangpu/shiyanyixuezhongxin",
+  "sjtu-huangpu/xiaobailou",
+  "sjtu-huangpu/xisansijiao",
+  "sjtu-huangpu/huangpuximen",
+  "sjtu-huangpu/huangpudongmen",
+  "sjtu-huangpu/xisushequn",
+  "sjtu-huangpu/huangpulanqiuchang",
+  "sjtu-huangpu/huangpushitang",
+  "sjtu-huangpu/dongsushequn",
+  "huangpu/xintiandi",
+]

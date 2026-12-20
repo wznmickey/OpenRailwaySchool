@@ -1,0 +1,29 @@
+# line sur/uj-17 · UJ-17线
+
+name = { zh = "UJ-17线", en = "Line UJ-17" }
+number = "UJ-17"
+org = "sjtu"
+color = "#000000"
+mode = "suburban"
+status = "concept"
+style = "rail"
+train_type = "mur-intercity"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦市域线（国铁样式）"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-ruijin/ruijinxi",
+  "sjtu-ruijin/ruijinbei",
+  "sjtu-ruijin/ruijinkejiaodalou",
+  "sjtu-ruijin/ruijinnan",
+  "huangpu/dapuqiao",
+]
+
+[[routes]]
+id = "branch-1"
+stops = [
+  "sjtu-ruijin/ruijinxi",
+  "sjtu-ruijin/ruijinnan",
+]

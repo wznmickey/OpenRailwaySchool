@@ -2,7 +2,7 @@
 # `campus = "<campus id>"`; `area` is the default stations/<area>/ directory.
 name = { zh = "上海交通大学", en = "Shanghai Jiao Tong University", short = "SJTU" }
 region = "shanghai"
-# 学校代码：用于线路编号（U{n}J），全局唯一，1–3 个大写字母
+# 学校代码：用于线路编号（UJ-1、UJ-2…），全局唯一，1–3 个大写字母
 code = "J"
 website = "https://www.sjtu.edu.cn"
 

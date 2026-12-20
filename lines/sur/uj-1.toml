@@ -1,0 +1,36 @@
+# line sur/uj-1 · UJ-1线
+
+name = { zh = "UJ-1线", en = "Line UJ-1" }
+number = "UJ-1"
+org = "sjtu"
+color = "#82BF25"
+mode = "metro"
+status = "concept"
+train_type = "mur-a6"
+text_color = "#000000"
+note = "上游原图：2号线（上海配色 sh2）"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/wuyuan",
+  "minhang/jinpinglu",
+  "minhang/jiangchuanluxiaoxuebei",
+  "minhang/dongchuanlu",
+  "minhang/minhangyoueryuan",
+  "sjtu-minhang/zhiyuanyouyongguan",
+  "sjtu-minhang/cailiaoxueyuan",
+  "sjtu-minhang/baoyugangtushuguan",
+  "sjtu-minhang/xiayuan",
+  "sjtu-minhang/nanti",
+  "sjtu-minhang/xinxuefu",
+  "sjtu-minhang/dongxiayuan",
+  "sjtu-minhang/dianxinxueyuan",
+  "sjtu-minhang/xingzhengloub",
+  "sjtu-minhang/zhuanhuanyixuelou",
+  "sjtu-minhang/liucan",
+  "sjtu-minhang/dongdamen",
+  "sjtu-minhang/wenbolou",
+  "minhang/zizhugaoxinqu",
+  "minhang/xinxishumagang",
+]

@@ -1,0 +1,18 @@
+# line sur/uj-28 · UJ-28线
+
+name = { zh = "UJ-28线", en = "Line UJ-28" }
+number = "UJ-28"
+org = "sjtu"
+color = "#A569A5"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：黄浦 #A569A5 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-huangpu/cdlou",
+  "huangpu/madanglu",
+]

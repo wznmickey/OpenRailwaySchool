@@ -1,0 +1,19 @@
+# line sur/uj-27 · UJ-27线
+
+name = { zh = "UJ-27线", en = "Line UJ-27" }
+number = "UJ-27"
+org = "sjtu"
+color = "#E999C0"
+mode = "metro"
+status = "concept"
+train_type = "mur-a6"
+text_color = "#000000"
+note = "上游原图：13号线（上海配色 sh13）"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-minhang/beilan",
+  "sjtu-minhang/yifukejilou",
+  "sjtu-minhang/chenruiqiulou",
+]

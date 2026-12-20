@@ -1,0 +1,30 @@
+# line sur/uj-9 · UJ-9线
+
+name = { zh = "UJ-9线", en = "Line UJ-9" }
+number = "UJ-9"
+org = "sjtu"
+color = "#C6AFD4"
+mode = "metro"
+status = "concept"
+train_type = "mur-a6"
+text_color = "#000000"
+note = "上游原图：10号线（上海配色 sh10）"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-minhang/chenruiqiulou",
+  "sjtu-minhang/dianxinxueyuan",
+  "sjtu-minhang/diancaodong",
+  "sjtu-minhang/jidongxueyuan",
+  "sjtu-minhang/wenbolou",
+  "ecnu-minhang/lianhuananlumen",
+]
+
+[[routes]]
+id = "branch-1"
+stops = [
+  "sjtu-minhang/beilan",
+  "sjtu-minhang/yican",
+  "sjtu-minhang/zhongyuan",
+]

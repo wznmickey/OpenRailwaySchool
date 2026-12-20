@@ -1,0 +1,22 @@
+# line sur/uj-16 · UJ-16线
+
+name = { zh = "UJ-16线", en = "Line UJ-16" }
+number = "UJ-16"
+org = "sjtu"
+color = "#000000"
+mode = "suburban"
+status = "concept"
+style = "rail"
+train_type = "mur-intercity"
+text_color = "#FFFFFF"
+note = "上游原图：紫竹市域线（国铁样式）"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/jiaodazizhulu",
+  "minhang/xinxishumagang",
+  "minhang/zixinglu",
+  "minhang/ziyeguangchang",
+  "minhang/lanxianghu",
+]

@@ -1,0 +1,24 @@
+# line sur/uh-4 · UH-4线
+
+name = { zh = "UH-4线", en = "Line UH-4" }
+number = "UH-4"
+org = "ecnu"
+color = "#862357"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#FFFFFF"
+note = "上游原图：华师大 #862357 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "minhang/baolongcheng",
+  "ecnu-minhang/jianchuanlumen",
+  "ecnu-minhang/benkeshengdongqugongyu",
+  "ecnu-minhang/shengwubowuguan",
+  "ecnu-minhang/yishuxueyuan",
+  "ecnu-minhang/yijiao-erjiao",
+  "ecnu-minhang/tushuguan",
+  "ecnu-minhang/lianhuananlumen",
+]

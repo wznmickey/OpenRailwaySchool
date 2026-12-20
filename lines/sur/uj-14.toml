@@ -1,0 +1,22 @@
+# line sur/uj-14 · UJ-14线
+
+name = { zh = "UJ-14线", en = "Line UJ-14" }
+number = "UJ-14"
+org = "sjtu"
+color = "#FFA348"
+mode = "metro"
+status = "concept"
+train_type = "mur-tram"
+text_color = "#000000"
+note = "上游原图：徐汇 #FFA348 线"
+
+[[routes]]
+id = "main"
+stops = [
+  "sjtu-xuhui/nanyangdalou",
+  "sjtu-xuhui/diershitang",
+  "sjtu-xuhui/kaiyuanfaxueyuan",
+  "sjtu-xuhui/tiyuguan",
+  "sjtu-xuhui/laotushuguan",
+  "sjtu-xuhui/miaomen",
+]
