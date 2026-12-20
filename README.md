@@ -28,11 +28,11 @@ base/                        主体框架（只读）
   lines/shmetro/*.toml       21 条线路：1–18 号线、浦江线、磁浮、在建 23 号线（闵行段）
   stations/shmetro/*.toml    417 个车站
 community/                   社区共创（独立仓库，可写，新建内容默认写到这里）
-  networks/sur.toml          上海高校铁路：编号格式 U{n}{org}
+  networks/sur.toml          上海高校铁路：编号格式 U{org}-{n}（如 UJ-1）
   orgs/sjtu.toml (J), orgs/ecnu.toml (H)
   train-types/*.toml
   stations/<目录>/<标识>.toml  例如 sjtu-minhang/xiayuan，minhang/dongchuanlu
-  lines/sur/<标识>.toml       例如 u1j
+  lines/sur/<标识>.toml       例如 uj-1.toml（UJ-1线）
 ```
 
 - 编辑器里，主体框架的实体是只读的：保存会被后端拒绝，预览照常可用。社区成员可以「在此新建虚拟站台」，绑定到真实车站。
@@ -41,15 +41,15 @@ community/                   社区共创（独立仓库，可写，新建内容
 
 ## 线路编号
 
-`community/networks/sur.toml` 规定 `number_format = "U{n}{org}"`：
+线路编号形如 **`UJ-1`**，线路名为「UJ-1线」，文件为 `lines/sur/uj-1.toml`。`community/networks/sur.toml` 中的写法是 `number_format = "U{org}-{n}"`：
 
 - `U`：固定前缀。
 - `{org}`：学校代码，在 `orgs/*.toml` 的 `code` 里定义（交大 `J`，华师大 `H`；新学校自行申请一个未被占用的大写字母）。
-- `{n}`：序号。同一学校内按线路规模（站数）从大到小分配，导入时 U1J 是交大最大的线路。之后新建的线路取该校下一个未用序号，编辑器会自动填写。已分配的编号不会因为线路变长变短而改变，避免大范围改名。
+- `{n}`：序号。同一学校内按线路规模（站数）从大到小分配，导入时 UJ-1 是交大最大的线路。之后新建的线路取该校下一个未用序号，编辑器会自动填写。已分配的编号不会因为线路变长变短而改变，避免大范围改名。
 
 `railway check` 会检查编号是否符合格式、学校代码是否对得上、同一网络内是否重复。
 
-现有编号与上游原图的对应关系写在每个线路文件的 `note` 里，例如 `U3J` 对应「上游原图：1号线（上海配色 sh1）」。
+现有编号与上游原图的对应关系写在每个线路文件的 `note` 里，例如 `UJ-3` 对应「上游原图：1号线（上海配色 sh1）」。
 
 ## 真实上海地铁与虚拟站台
 
@@ -112,8 +112,8 @@ role = "platform"
 ### 线路
 
 ```toml
-name = { zh = "U10J线", en = "Line U10J" }
-number = "U10J"
+name = { zh = "UJ-10线", en = "Line UJ-10" }
+number = "UJ-10"
 org = "sjtu"                 # 所属学校，决定编号里的学校代码
 color = "#461D84"
 mode = "metro"               # metro | light-rail | tram | monorail | maglev | suburban | intercity | …
@@ -126,7 +126,7 @@ id = "main"
 loop = true
 stops = [                    # 每站一行；插入一站 = diff 里多一行
   "sjtu-minhang/lizhengdaotushuguan",
-  { station = "sjtu-minhang/sancan", code = "U10J-03" },   # 需要时写显式站码
+  { station = "sjtu-minhang/sancan", code = "UJ-10-03" },  # 需要时写显式站码
 ]
 
 [[segments]]                 # 区间走向（可选）：真实地图上的途经点
@@ -172,7 +172,7 @@ via = [
 | 虚拟站台 | 选中真实车站 →「＋ 在此新建虚拟站台」；或在社区车站上「＋ 点选真实车站」 |
 | 线路加站 | 选中线路 →「＋ 点选车站添加」→ 依次点击车站（▸ 设定插入位置，Esc 结束） |
 | 区间走向 | 选中线路后点它的某个区间，再点加途经点；拖动调整；右键或双击删除 |
-| 新建线路 | 「＋ 新建线路」，选学校后自动给出下一个 `U{n}{代码}` |
+| 新建线路 | 「＋ 新建线路」，选学校后自动给出下一个编号（如 `UJ-30`） |
 | 保存/下载 | 「预览并保存…」先看 diff；「下载」得到按仓库路径组织的 zip（`community/...`） |
 
 浏览器控制台里可以用 `railway.S.ents` 访问全部数据，方便写脚本。

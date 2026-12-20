@@ -422,7 +422,7 @@ function linePanel(id, title, body, edit) {
   }
 
   // ---- edit form
-  body.append(field('标识', h('code', id)), ...nameFields(l), field('编号', textIn(l, 'number', { placeholder: nextLineNumber(networkOf(id), l.org) || '如 U3J' })));
+  body.append(field('标识', h('code', id)), ...nameFields(l), field('编号', textIn(l, 'number', { placeholder: nextLineNumber(networkOf(id), l.org) || '如 UJ-3' })));
   body.append(field('学校', selectIn(l, 'org', Object.fromEntries(Object.entries(S.ents.org || {}).map(([k, o]) => [k, `${zh(o.name, k)}${o.code ? ` (${o.code})` : ''}`])), { empty: '（无）' })));
   const color = h('input', { type: 'color', value: /^#[0-9a-f]{6}$/i.test(l.color || '') ? l.color : '#888888' });
   const colorTxt = textIn(l, 'color', { after: () => (color.value = l.color || '#888888') });
@@ -712,7 +712,7 @@ ctl.newLine = async () => {
   fill();
   const fmt = () => S.ents.network[net.value]?.number_format;
   const body = h('div', field('所属网络', net), field('学校', org), field('编号', num), field('标识', slug), field('名称', nzh), field('颜色', col),
-    h('p.hint', `编号格式 ${fmt() || '自由'}：U + 序号 + 学校代码（交大 J、华师大 H）。自动填入该校下一个未用序号；线路 id = 网络/标识，即文件 lines/网络/标识.toml。`));
+    h('p.hint', `编号格式 ${fmt() || '自由'}：U + 学校代码 + 序号，如 UJ-1（交大 J、华师大 H）。自动填入该校下一个未用序号；线路 id = 网络/标识，即文件 lines/网络/标识.toml。`));
   const v = await modal({
     title: '新建线路', body,
     actions: [{ label: '取消', value: null }, {

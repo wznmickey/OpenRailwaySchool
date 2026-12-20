@@ -209,7 +209,7 @@ export function campusName(org, campus) {
   return c ? c.name?.zh || campus : campus;
 }
 
-/** Next free line number `U{n}{code}` for a school in a network. */
+/** Next free line number (e.g. `UJ-3`) for a school, following the network's number_format. */
 export function nextLineNumber(network, org) {
   const fmt = S.ents.network?.[network]?.number_format;
   const code = S.ents.org?.[org]?.code || '';

@@ -8,9 +8,9 @@ separate geocoding file (see README, "导入上游数据").
         --map tools/rmp-map.json --out /tmp/import.json
     railway import --layer community /tmp/import.json
 
-Line numbers follow the community network's `U{n}{org}`: n is assigned by
-line size (most stations first) per school, org is the school code from
-community/orgs/*.toml (交大 J, 华师大 H). Stations that are real metro stations
+Line numbers follow the community network's `U{org}-{n}` (e.g. UJ-1, line
+name 「UJ-1线」): org is the school code from community/orgs/*.toml (交大 J,
+华师大 H), n is assigned by line size (most stations first) per school. Stations that are real metro stations
 are bound (`role = "platform"`, i.e. a virtual platform) to the real station
 entity in base/stations/shmetro/.
 
@@ -407,7 +407,7 @@ def main():
             drafts.append({"key": f"{gkey}@{cl}", "ent": ent, "label": label, "org": org,
                            "size": (len(uniq), length)})
 
-    # Numbering: U{n}{org code}, n by size (most stations, then longest) per
+    # Numbering: U{org code}-{n}, n by size (most stations, then longest) per
     # school. Ids are pinned in the map file, so later imports never renumber.
     lines = {}
     taken = set(idmap["lines"].values())
@@ -416,22 +416,22 @@ def main():
         by_org[dr["org"]].append(dr)
     for org, ds in sorted(by_org.items()):
         code = org_code.get(org) or org[0].upper()
-        used_n = {int(m.group(1)) for lid in taken if (m := re.fullmatch(rf"{a.network}/u(\d+){code.lower()}", lid))}
+        used_n = {int(m.group(1)) for lid in taken if (m := re.fullmatch(rf"{a.network}/u{code.lower()}-(\d+)", lid))}
         ds.sort(key=lambda d: (-d["size"][0], -d["size"][1], d["key"]))
         n = 0
         for dr in ds:
             lid = idmap["lines"].get(dr["key"])
             if lid:
-                num = int(re.fullmatch(rf"{a.network}/u(\d+){code.lower()}", lid).group(1))
+                num = int(re.fullmatch(rf"{a.network}/u{code.lower()}-(\d+)", lid).group(1))
             else:
                 n += 1
                 while n in used_n:
                     n += 1
                 num = n
-                lid = f"{a.network}/u{num}{code.lower()}"
+                lid = f"{a.network}/u{code.lower()}-{num}"
                 idmap["lines"][dr["key"]] = lid
                 used_n.add(num)
-            number = f"U{num}{code}"
+            number = f"U{code}-{num}"
             ent = {"name": {"zh": f"{number}线", "en": f"Line {number}"}, "number": number, "org": org}
             ent.update(dr["ent"])
             ent["note"] = f"上游原图：{dr['label']}"

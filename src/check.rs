@@ -148,7 +148,7 @@ fn check_bindings(c: &mut Ctx, kind: &str, id: &str, v: &J) {
     }
 }
 
-/// Does a line number follow a format like `U{n}{org}`? `{n}` = digits,
+/// Does a line number follow a format like `U{org}-{n}`? `{n}` = digits,
 /// `{org}` = the owning school's code (any uppercase letters if unknown).
 pub fn number_matches(fmt: &str, num: &str, org_code: Option<&str>) -> bool {
     let mut rest = num;
@@ -432,12 +432,15 @@ mod tests {
 
     #[test]
     fn number_format() {
-        assert!(number_matches("U{n}{org}", "U1J", Some("J")));
-        assert!(number_matches("U{n}{org}", "U12H", Some("H")));
-        assert!(!number_matches("U{n}{org}", "U1H", Some("J")));
-        assert!(!number_matches("U{n}{org}", "U01J", Some("J")));
-        assert!(!number_matches("U{n}{org}", "UJ", Some("J")));
-        assert!(!number_matches("U{n}{org}", "U1Jx", Some("J")));
+        assert!(number_matches("U{org}-{n}", "UJ-1", Some("J")));
+        assert!(number_matches("U{org}-{n}", "UH-12", Some("H")));
+        assert!(number_matches("U{org}-{n}", "UFD-3", None)); // org code unknown: any capitals
+        assert!(!number_matches("U{org}-{n}", "UH-1", Some("J")));
+        assert!(!number_matches("U{org}-{n}", "UJ-01", Some("J")));
+        assert!(!number_matches("U{org}-{n}", "UJ1", Some("J")));
+        assert!(!number_matches("U{org}-{n}", "UJ-", Some("J")));
+        assert!(!number_matches("U{org}-{n}", "UJ-1x", Some("J")));
+        assert!(!number_matches("U{org}-{n}", "U1J", Some("J")));
         assert!(number_matches("{n}", "15", None));
     }
 }
