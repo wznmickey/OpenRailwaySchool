@@ -50,7 +50,7 @@ if ! command -v cargo >/dev/null 2>&1; then
 fi
 log "cargo build --release"
 cargo build --release --locked
-BIN=./target/release/railway
+BIN="${CARGO_TARGET_DIR:-target}/release/railway"
 
 # ---------------------------------------------------------------- 3. OSM
 if [ "${SKIP_OSM:-0}" != "1" ]; then
