@@ -7,6 +7,7 @@ import { renderInspector } from './inspector.js';
 import { ctl } from './ctl.js';
 import { $, $$, h, toast, zh, modal, downloadBlob, contrastText, debounce } from './util.js';
 import { renderDiff, diffLines, diffStats } from './diff.js';
+import { openPrHelper, prTarget } from './pr.js';
 
 const STATUS_ZH = {
   concept: '构想',
@@ -308,7 +309,7 @@ async function previewAll(items) {
     if (it.state === 'deleted') {
       old = await S.api.raw(pathOf(it.kind, it.id)).catch(() => '');
     } else {
-      const r = await S.api.put(it.kind, it.id, S.ents[it.kind][it.id], true);
+      const r = await S.api.preview(it.kind, it.id, S.ents[it.kind][it.id], pathOf(it.kind, it.id));
       old = r.old || '';
       neu = r.new;
     }
@@ -319,7 +320,7 @@ async function previewAll(items) {
 
 ctl.saveItems = async (items) => {
   if (!items.length) return toast('没有需要保存的修改');
-  if (!S.api.canPreview) return toast('静态部署为只读，无法生成文件');
+  if (!S.api.canPreview) return toast('此部署未包含编辑引擎（wasm），无法生成文件');
   let parts;
   try {
     parts = await previewAll(items);
@@ -334,8 +335,11 @@ ctl.saveItems = async (items) => {
   }
   const actions = [{ label: '取消', value: null }];
   if (S.api.canWrite) actions.push({ label: `写入 ${parts.length} 个文件`, value: 'save', primary: true });
-  actions.push({ label: '仅下载这些文件', value: 'download' });
-  const v = await modal({ title: '保存预览（只会改动下列行）', body, actions, wide: true });
+  const canPr = parts.some((p) => prTarget(p.kind, p.id));
+  if (canPr) actions.push({ label: '在 GitHub 提交 PR…', value: 'pr', primary: !S.api.canWrite });
+  actions.push({ label: '下载这些文件', value: 'download' });
+  const v = await modal({ title: S.api.canWrite ? '保存预览（只会改动下列行）' : '修改预览（只会改动下列行）', body, actions, wide: true });
+  if (v === 'pr') return openPrHelper(parts);
   if (v === 'save') {
     let ok = 0;
     for (const it of items) {
@@ -378,13 +382,20 @@ async function refreshDiagnostics() {
 ctl.refreshDiagnostics = refreshDiagnostics;
 
 async function onDownload() {
-  if (S.api.static) {
-    return modal({
-      title: '下载',
-      body: h('p', '这是静态只读部署。单个配置文件可以在右侧详情里点「源文件」查看；完整数据请到 Git 仓库获取。'),
-    });
-  }
   const dirty = dirtyList();
+  if (S.api.static) {
+    if (!dirty.length || !S.api.canPreview) {
+      return modal({
+        title: '下载',
+        body: h('p', '这是静态部署：在「编辑」模式修改后，可以在这里下载修改过的文件或直接去 GitHub 提交 PR。完整数据请到 Git 仓库获取；单个文件可在右侧详情里「查看源文件」。'),
+      });
+    }
+    try {
+      return downloadZip(await previewAll(dirty));
+    } catch (e) {
+      return toast('下载失败：' + e.message, 5000);
+    }
+  }
   const body = h(
     'div',
     h('p', '配置文件按「一实体一文件」组织，解压后覆盖到仓库的 data/ 目录即可提交合并请求。'),
@@ -457,7 +468,7 @@ function readHash() {
 // ---------------------------------------------------------------- boot
 
 function setMode(mode) {
-  if (mode === 'edit' && S.api.static) return toast('静态部署为只读');
+  if (mode === 'edit' && !S.api.canPreview) return toast('此部署未包含编辑引擎，只能浏览');
   S.mode = mode;
   document.body.classList.toggle('editing', mode === 'edit');
   $$('#mode-switch button').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
@@ -465,7 +476,7 @@ function setMode(mode) {
     S.segEdit = null;
     if (S.pick) endPick();
   }
-  if (mode === 'edit' && !S.api.canWrite) toast('服务器为只读模式：可以编辑并下载文件，但不能直接写入', 4500);
+  if (mode === 'edit' && !S.api.canWrite) toast('在线编辑：修改后「预览」，再在 GitHub 提交 PR 或下载文件', 5000);
   renderAll();
 }
 
@@ -547,7 +558,7 @@ async function boot() {
   // Console handle for scripting / debugging: railway.S.ents.station[…]
   window.railway = { S, ctl, map: M.map, hooks, renderAll };
   readHash();
-  if (S.api.static) {
+  if (!S.api.canPreview) {
     $('#mode-switch').hidden = true;
     $('#btn-changes').hidden = true;
   }

@@ -149,7 +149,7 @@ function entityActions(kind, id, { onDelete } = {}) {
   return h(
     'div.row',
     { style: { marginTop: '14px' } },
-    h('button.btn.primary', { disabled: !dirty, onclick: () => ctl.saveItems(dirtyList().filter((x) => x.kind === kind && x.id === id)) }, dirty ? '预览并保存…' : '无修改'),
+    h('button.btn.primary', { disabled: !dirty, onclick: () => ctl.saveItems(dirtyList().filter((x) => x.kind === kind && x.id === id)) }, !dirty ? '无修改' : S.api.canWrite ? '预览并保存…' : '预览 / 提交 PR…'),
     dirty && S.base[key(kind, id)] !== undefined
       ? h('button.btn', { onclick: () => { revert(kind, id); structural(); } }, '撤销修改')
       : null,
@@ -748,7 +748,7 @@ function changesPanel(title, body) {
   const label = { new: '新建', modified: '修改', deleted: '删除' };
   if (!items.length) body.append(h('p.muted', '没有未保存的修改。'));
   else {
-    body.append(h('div.row', h('button.btn.primary', { onclick: () => ctl.saveItems(items) }, `预览并保存全部（${items.length}）`)));
+    body.append(h('div.row', h('button.btn.primary', { onclick: () => ctl.saveItems(items) }, `${S.api.canWrite ? '预览并保存' : '预览 / 提交 PR'}全部（${items.length}）`)));
     for (const it of items) {
       const ent = S.ents[it.kind]?.[it.id] || S._deletedCopies?.[key(it.kind, it.id)];
       body.append(h('div.item',

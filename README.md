@@ -201,9 +201,41 @@ HTTP API：
 | `POST /api/export` | 打包下载 zip |
 | `GET /api/osm/<region>/<metro\|rail>` | OSM 图层 |
 
+## 在线编辑与提交 PR
+
+部署出去的站点（GitHub Pages / Vercel / 自己的服务器）都可以直接编辑：
+
+1. 切到「编辑」，修改线路或车站。
+2. 点「预览 / 提交 PR…」，逐行 diff 会显示将要改动的内容。
+3. 点「在 GitHub 提交 PR…」，每个文件对应一个按钮，会跳到 GitHub 自带的页面：
+
+   | 文件 | 跳转 |
+   |---|---|
+   | 修改 | 新内容先复制到剪贴板，再打开编辑页，在编辑框里全选粘贴 |
+   | 新建 | 打开新建页，文件名和内容都已填好 |
+   | 删除 | 打开删除页 |
+   | 多个文件 | 「下载 zip 并打开上传页」，把解压出的文件夹拖进去，一次提交 |
+
+4. 在 GitHub 上提交时选「Propose changes」或「Create a new branch … and start a pull request」。没有写权限的人，GitHub 会自动 fork 后再开 PR。
+
+整个过程不调用 GitHub API，不需要 token 或登录本站。按钮旁会显示「✓ 与 GitHub 一致」：网页上的文件与 `community` 分支的最新版相同才能放心粘贴；如果显示已被修改，先刷新页面再改。
+
+几点实现说明：
+
+- 静态站点没有后端，生成文件靠浏览器里的 WebAssembly（`wasm/`，与服务器用的是同一份 `src/tomlmerge.rs`），生成结果与 `railway serve` 写入的逐字节相同。
+- 跳转的目标在 `railway.toml` 里配置，写在社区层上：`github = { repo = "wznmickey/OpenRailwaySchool", branch = "community" }`。
+
 ## 部署（在线访问）
 
-三种方式共用同一个构建脚本 `scripts/build-site.sh`。它先确保社区数据在位，再编译 `railway`、刷新 OSM 缓存（Overpass 不可用时跳过，真实线路退化为直线），最后执行 `check` 和 `export-static`，生成只读静态站点 `dist/`。
+三种方式共用同一个构建脚本 `scripts/build-site.sh`。它依次：
+
+1. 确保社区数据在位；
+2. 编译 `railway`；
+3. 刷新 OSM 缓存（Overpass 不可用时跳过，真实线路退化为直线）；
+4. 执行 `check` 和 `export-static`；
+5. 编译浏览器编辑引擎（wasm32）。
+
+结果是静态站点 `dist/`，可浏览，可编辑后提交 PR。NixOS 本地构建用 `nix-shell -p gcc lld`；仓库里的 `shell.nix` 已包含 lld。
 
 ### GitHub Pages
 
@@ -234,7 +266,7 @@ HTTP API：
 | 完整编辑器 + API | `scripts/deploy-server.sh app user@host:/srv/openrailwayschool`：在服务器上编译（服务器需要 cargo 和 C 编译器），以 systemd 运行（`deploy/server/railway.service`），nginx 反向代理（B 段） |
 | GitHub Actions 自动推送 | Variables 设 `DEPLOY_TARGET = user@host:/var/www/openrailwayschool`；Secrets 设 `DEPLOY_SSH_KEY`（私钥）和 `DEPLOY_KNOWN_HOSTS`（`ssh-keyscan host` 的输出）。`site.yml` 每次构建后会 rsync 静态站点过去 |
 
-静态站点是只读的，可以浏览、筛选、查看源文件。需要在线编辑时，用「完整编辑器」方式，systemd 配置里默认带 `--read-only`：访客可以编辑并下载文件去提 PR，服务器上不写入。
+静态站点不能写文件，修改通过「在 GitHub 提交 PR」或下载文件完成。需要直接写入服务器上的数据时，用「完整编辑器」方式；systemd 配置默认带 `--read-only`，这时服务器同样只提供预览、下载和 PR 跳转。
 
 ## 上游数据导入
 

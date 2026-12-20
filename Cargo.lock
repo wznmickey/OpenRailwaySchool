@@ -861,6 +861,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "railway-wasm"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "toml_edit",
+]
+
+[[package]]
 name = "rand"
 version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"

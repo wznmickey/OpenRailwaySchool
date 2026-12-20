@@ -11,6 +11,8 @@ export function h(spec, attrs, ...children) {
   }
   const m = spec.match(/^([a-z0-9]+)?((?:[.#][\w-]+)*)$/i);
   const el = document.createElement(m?.[1] || 'div');
+  // never let a button submit the surrounding <form method="dialog">
+  if (el.tagName === 'BUTTON' && !('type' in attrs)) el.type = 'button';
   for (const part of (m?.[2] || '').match(/[.#][\w-]+/g) || []) {
     if (part[0] === '.') el.classList.add(part.slice(1));
     else el.id = part.slice(1);
@@ -79,9 +81,15 @@ export function modal({ title, body, actions = [{ label: '关闭', value: null }
   dlg.style.width = wide ? 'min(1000px, calc(100vw - 32px))' : '';
   return new Promise((resolve) => {
     let done = false;
+    // `close` is dispatched asynchronously: when one modal opens right after
+    // another, the previous close event arrives while the new one is open.
+    const onClose = () => {
+      if (!dlg.open) finish(null);
+    };
     const finish = (v) => {
       if (done) return;
       done = true;
+      dlg.removeEventListener('close', onClose);
       dlg.close();
       resolve(v);
     };
@@ -96,7 +104,7 @@ export function modal({ title, body, actions = [{ label: '关闭', value: null }
       });
       acts.append(btn);
     }
-    dlg.addEventListener('close', () => finish(null), { once: true });
+    dlg.addEventListener('close', onClose);
     dlg.showModal();
     const first = b.querySelector('input,select,textarea');
     if (first) first.focus();

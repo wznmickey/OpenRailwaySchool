@@ -98,6 +98,9 @@ pub struct Layer {
     pub writable: bool,
     pub default: bool,
     pub name: J,
+    /// `{ repo = "owner/name", branch = "…" }`: where the web editor sends
+    /// people to open a pull request for files of this layer.
+    pub github: J,
 }
 
 #[derive(Debug, Clone)]
@@ -190,6 +193,7 @@ impl Store {
                 writable: write_all || l.get("writable").and_then(J::as_bool).unwrap_or(true),
                 default: l.get("default").and_then(J::as_bool).unwrap_or(false),
                 name: l.get("name").cloned().unwrap_or(J::Null),
+                github: l.get("github").cloned().unwrap_or(J::Null),
                 id,
                 path,
             });
@@ -203,6 +207,7 @@ impl Store {
                 writable: true,
                 default: true,
                 name: J::Null,
+                github: J::Null,
             });
         }
         if !layers.iter().any(|l| l.default) {
@@ -373,24 +378,9 @@ impl Store {
             Err(e) if e.kind() == std::io::ErrorKind::NotFound => None,
             Err(e) => return Err(e).with_context(|| format!("reading {}", path.display())),
         };
-        let new = match &old {
-            Some(text) => {
-                let mut doc: DocumentMut = text
-                    .parse()
-                    .with_context(|| format!("{rel} is not valid TOML; fix it by hand first"))?;
-                tomlmerge::merge_document(&mut doc, data);
-                doc.to_string()
-            }
-            None => tomlmerge::new_document(data, header_for(kind, id, data).as_deref()).to_string(),
-        };
-        // Make sure what we write parses back to exactly what was sent.
-        let reparsed: DocumentMut = new.parse().context("internal error: produced invalid TOML")?;
-        let back = tomlmerge::document_to_json(&reparsed);
-        if !json_equivalent(&back, &J::Object(strip_nulls(data))) {
-            bail!(
-                "internal error: merged TOML does not round-trip; refusing to write.\n--- produced:\n{new}\n--- parsed back:\n{back}"
-            );
-        }
+        let header = header_for(kind, id, data);
+        let new = tomlmerge::merge_text(old.as_deref(), data, header.as_deref())
+            .map_err(|e| anyhow!("{rel}: {e}"))?;
         let changed = old.as_deref() != Some(new.as_str());
         let created = old.is_none();
         let mut written = false;
@@ -475,39 +465,6 @@ fn header_for(kind: &Kind, id: &str, data: &Map<String, J>) -> Option<String> {
         .and_then(J::as_str)
         .unwrap_or(id);
     Some(format!("{} {} · {}", kind.name, id, name))
-}
-
-fn strip_nulls(m: &Map<String, J>) -> Map<String, J> {
-    fn go(v: &J) -> J {
-        match v {
-            J::Object(m) => J::Object(strip_nulls(m)),
-            J::Array(a) => J::Array(a.iter().map(go).collect()),
-            x => x.clone(),
-        }
-    }
-    m.iter()
-        .filter(|(_, v)| !v.is_null())
-        .map(|(k, v)| (k.clone(), go(v)))
-        .collect()
-}
-
-/// Equality that ignores key order and int/float representation.
-pub fn json_equivalent(a: &J, b: &J) -> bool {
-    match (a, b) {
-        (J::Object(x), J::Object(y)) => {
-            x.len() == y.len()
-                && x.iter()
-                    .all(|(k, v)| y.get(k).is_some_and(|w| json_equivalent(v, w)))
-        }
-        (J::Array(x), J::Array(y)) => {
-            x.len() == y.len() && x.iter().zip(y).all(|(v, w)| json_equivalent(v, w))
-        }
-        (J::Number(x), J::Number(y)) => match (x.as_f64(), y.as_f64()) {
-            (Some(p), Some(q)) => (p - q).abs() <= 1e-12 * p.abs().max(1.0),
-            _ => x == y,
-        },
-        _ => a == b,
-    }
 }
 
 #[cfg(test)]

@@ -19,5 +19,13 @@ tower-http = { version = "0.6", features = ["fs"] }
 walkdir = "2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
 
+[workspace]
+members = [".", "wasm"]
+default-members = ["."]
+
 [profile.release]
 strip = true
+
+# Browser build: small over fast.
+[profile.release.package.railway-wasm]
+opt-level = "s"

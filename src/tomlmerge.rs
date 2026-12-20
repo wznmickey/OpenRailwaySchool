@@ -356,7 +356,9 @@ fn scalar_eq(old: &Value, new: &J) -> bool {
 pub fn identity(v: &J) -> Option<String> {
     match v {
         J::String(s) => Some(format!("s:{s}")),
-        J::Number(_) | J::Bool(_) => Some(format!("v:{v}")),
+        // by value: JavaScript sends 122.0 as 122, which must still match
+        J::Number(n) => Some(format!("n:{}", n.as_f64().unwrap_or(f64::NAN))),
+        J::Bool(_) => Some(format!("v:{v}")),
         J::Object(m) => {
             for k in ["id", "station", "target"] {
                 if let Some(x) = m.get(k).filter(|x| !x.is_null()) {
@@ -409,6 +411,65 @@ pub fn table_to_json(t: &Table) -> J {
 
 pub fn document_to_json(doc: &DocumentMut) -> J {
     table_to_json(doc.as_table())
+}
+
+/// Full write path shared by the server and the browser (WebAssembly build):
+/// merge `data` into `old` (or create a new document), then verify that the
+/// text parses back to exactly `data`.
+pub fn merge_text(old: Option<&str>, data: &Map<String, J>, header: Option<&str>) -> Result<String, String> {
+    let new = match old {
+        Some(text) => {
+            let mut doc: DocumentMut = text
+                .parse()
+                .map_err(|e| format!("existing file is not valid TOML; fix it by hand first: {e}"))?;
+            merge_document(&mut doc, data);
+            doc.to_string()
+        }
+        None => new_document(data, header).to_string(),
+    };
+    let reparsed: DocumentMut = new
+        .parse()
+        .map_err(|e| format!("internal error: produced invalid TOML: {e}"))?;
+    let back = document_to_json(&reparsed);
+    if !json_equivalent(&back, &J::Object(strip_nulls(data))) {
+        return Err(format!(
+            "internal error: merged TOML does not round-trip; refusing to write.\n--- produced:\n{new}\n--- parsed back:\n{back}"
+        ));
+    }
+    Ok(new)
+}
+
+pub fn strip_nulls(m: &Map<String, J>) -> Map<String, J> {
+    fn go(v: &J) -> J {
+        match v {
+            J::Object(m) => J::Object(strip_nulls(m)),
+            J::Array(a) => J::Array(a.iter().map(go).collect()),
+            x => x.clone(),
+        }
+    }
+    m.iter()
+        .filter(|(_, v)| !v.is_null())
+        .map(|(k, v)| (k.clone(), go(v)))
+        .collect()
+}
+
+/// Equality that ignores key order and int/float representation.
+pub fn json_equivalent(a: &J, b: &J) -> bool {
+    match (a, b) {
+        (J::Object(x), J::Object(y)) => {
+            x.len() == y.len()
+                && x.iter()
+                    .all(|(k, v)| y.get(k).is_some_and(|w| json_equivalent(v, w)))
+        }
+        (J::Array(x), J::Array(y)) => {
+            x.len() == y.len() && x.iter().zip(y).all(|(v, w)| json_equivalent(v, w))
+        }
+        (J::Number(x), J::Number(y)) => match (x.as_f64(), y.as_f64()) {
+            (Some(p), Some(q)) => (p - q).abs() <= 1e-12 * p.abs().max(1.0),
+            _ => x == y,
+        },
+        _ => a == b,
+    }
 }
 
 #[cfg(test)]
@@ -483,6 +544,14 @@ stops = [
         let src = "location = { lat = 31.0, lon = 121.5 }\n";
         let out = apply(src, json!({"location": {"lat": 31, "lon": 121.25}}));
         assert_eq!(out, "location = { lat = 31.0, lon = 121.25 }\n");
+    }
+
+    #[test]
+    fn float_array_survives_js_number_formatting() {
+        // JSON from a browser: 122.0 arrives as 122
+        let src = "bbox = [30.67, 120.85, 31.88, 122.0]\n";
+        let out = apply(src, json!({"bbox": [30.67, 120.85, 31.88, 122]}));
+        assert_eq!(out, src);
     }
 
     #[test]

@@ -1,6 +1,10 @@
 // Backend adapter. With the Rust server we get the full read/write API; when
-// the page is hosted statically (`railway export-static`) we fall back to the
-// pre-built bundle.json and cached OSM layers, read-only.
+// the page is hosted statically (`railway export-static`: GitHub Pages,
+// Vercel, …) we use the pre-built bundle.json and cached OSM layers, and the
+// WebAssembly copy of the TOML writer for previews and downloads.
+
+import { loadEngine, engineReady, mergeToml, headerFor } from './engine.js';
+import { makeZip } from './zip.js';
 
 async function json(res) {
   const body = await res.json().catch(() => ({}));
@@ -21,6 +25,7 @@ export class Api {
     } catch {
       /* fall through to static */
     }
+    await loadEngine();
     return new Api({ static: true, read_only: true });
   }
 
@@ -28,8 +33,22 @@ export class Api {
     return !this.static && !this.info.read_only;
   }
 
+  /** Can generate file contents (server, or the WebAssembly engine)? */
   get canPreview() {
-    return !this.static;
+    return !this.static || engineReady();
+  }
+
+  /** New file text for an entity, without writing: { path, old, new }. */
+  async preview(kind, id, data, path) {
+    if (!this.static) return this.put(kind, id, data, true);
+    let old = null;
+    try {
+      old = await this.raw(path);
+    } catch {
+      /* new file */
+    }
+    const neu = mergeToml(old, data, old == null ? headerFor(kind, id, data) : '');
+    return { path, old, new: neu, changed: old !== neu, created: old == null };
   }
 
   async bundle() {
@@ -64,6 +83,7 @@ export class Api {
   }
 
   async exportZip(paths = [], overrides = {}) {
+    if (this.static) return makeZip(Object.entries(overrides));
     const res = await fetch('api/export', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },

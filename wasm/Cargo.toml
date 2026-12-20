@@ -1,0 +1,14 @@
+[package]
+name = "railway-wasm"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Browser build of the format-preserving TOML writer (same code as the server)"
+
+[lib]
+crate-type = ["cdylib"]
+path = "lib.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+toml_edit = "0.22"

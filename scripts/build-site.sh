@@ -12,6 +12,9 @@
 #      if Overpass is down the site still works, metro lines are then drawn
 #      straight between stations
 #   4. railway check + railway export-static
+#   5. build the WebAssembly TOML writer (wasm/) so the static site can edit,
+#      preview and hand files to GitHub for a PR — best effort: without it
+#      the site is view-only
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -71,4 +74,17 @@ log "export-static → $OUT"
 rm -rf "$OUT"
 "$BIN" export-static --out "$OUT"
 touch "$OUT/.nojekyll"   # GitHub Pages: serve files as-is
+
+# ---------------------------------------------------------------- 5. wasm
+build_wasm() { cargo build --release --locked --target wasm32-unknown-unknown -p railway-wasm; }
+if ! build_wasm && command -v rustup >/dev/null 2>&1; then
+  rustup target add wasm32-unknown-unknown && build_wasm || true
+fi
+WASM="${CARGO_TARGET_DIR:-target}/wasm32-unknown-unknown/release/railway_wasm.wasm"
+if [ -f "$WASM" ]; then
+  mkdir -p "$OUT/wasm" && cp "$WASM" "$OUT/wasm/railway.wasm"
+  log "wasm editor: $(du -h "$OUT/wasm/railway.wasm" | cut -f1)"
+else
+  echo "warning: wasm32 build failed (NixOS: nix-shell -p lld); the static site will be view-only"
+fi
 log "done: $(find "$OUT" -type f | wc -l) files"

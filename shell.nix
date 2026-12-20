@@ -1,4 +1,4 @@
-# NixOS: `nix-shell` provides the C linker cargo's build scripts need;
-# cargo/rustc come from your profile (or add pkgs.cargo pkgs.rustc here).
+# NixOS dev shell: C linker for cargo build scripts, lld for the wasm32
+# build (web editor engine). cargo/rustc come from your profile.
 { pkgs ? import <nixpkgs> { } }:
-pkgs.mkShell { }
+pkgs.mkShell { packages = [ pkgs.lld ]; }

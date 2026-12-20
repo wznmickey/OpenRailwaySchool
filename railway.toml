@@ -20,3 +20,5 @@ path = "community"
 name = { zh = "社区共创", en = "Community" }
 writable = true
 default = true
+# 网页编辑器「在 GitHub 提交 PR」跳转的目标（本层文件位于该分支根目录）
+github = { repo = "wznmickey/OpenRailwaySchool", branch = "community" }
