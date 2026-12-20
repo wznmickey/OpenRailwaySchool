@@ -1,0 +1,82 @@
+# Live read-only site: build once, deploy to GitHub Pages and/or your server.
+#
+# Enable targets in Settings → Secrets and variables → Actions:
+#   Variables:  PAGES_ENABLED = true        (also: Settings → Pages → Source: "GitHub Actions")
+#               DEPLOY_TARGET = user@host:/var/www/openrailwayschool   (rsync destination)
+#   Secrets:    DEPLOY_SSH_KEY      private key allowed to write DEPLOY_TARGET
+#               DEPLOY_KNOWN_HOSTS  output of `ssh-keyscan host`
+# Vercel needs no workflow: import the repo on vercel.com, vercel.json does the rest.
+#
+# Runs on pushes to main, when the community branch passes its check (that
+# workflow dispatches this one), daily, and on demand. Always uses the newest
+# commit of the `community` branch.
+name: site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 20 * * *"
+concurrency:
+  group: site
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Week number (OSM cache key, refreshes weekly)
+        id: week
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: cache/osm
+          key: osm-${{ steps.week.outputs.week }}
+          restore-keys: osm-
+      - run: COMMUNITY_LATEST=1 scripts/build-site.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: dist
+          include-hidden-files: true
+      - if: vars.PAGES_ENABLED == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  pages:
+    needs: build
+    if: vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  server:
+    needs: build
+    if: vars.DEPLOY_TARGET != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist
+      - name: SSH key
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/id_deploy && chmod 600 ~/.ssh/id_deploy
+          printf '%s\n' "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+      - name: rsync
+        run: rsync -az --delete -e "ssh -i ~/.ssh/id_deploy" dist/ "${{ vars.DEPLOY_TARGET }}/"

@@ -1,16 +1,17 @@
-# 上海高校铁路 · 真实地图
+# OpenRailwaySchool · 上海高校铁路
 
 把 [Minhang University Railway](https://github.com/wznmickey/Minhang_University_Railway) 扩展为覆盖上海高校的虚构铁路「上海高校铁路」（SUR），并画在 OpenStreetMap 真实地图上。真实的上海地铁一并载入，可以和虚构线路一起筛选、绑定。
 
-项目拆成两个仓库：
+项目拆成同一仓库的两个分支：
 
-| 仓库 | 内容 | 谁来改 |
+| 分支 | 内容 | 谁来改 |
 |---|---|---|
-| **railway**（本仓库，主体框架） | Rust 后端、网页编辑器、数据格式与校验；`base/` 层：区域设置 + 真实上海地铁（从 OSM 生成） | 框架维护者 |
-| **railway-community**（挂在 `community/` 的 git submodule） | 学校、虚构线路、车站、车型 | 所有人，提 PR 即可 |
+| **`main`**（主体框架） | Rust 后端、网页编辑器、数据格式与校验；`base/` 层：区域设置 + 真实上海地铁（从 OSM 生成） | 框架维护者 |
+| **`community`**（社区共创，以 git submodule 挂在 `main` 的 `community/`） | 学校、虚构线路、车站、车型 | 所有人，向 `community` 分支提 PR |
 
 ```sh
-git clone --recursive <本仓库>          # 或 clone 后 git submodule update --init
+git clone --recursive https://github.com/wznmickey/OpenRailwaySchool.git   # 或 clone 后 git submodule update --init
+cd OpenRailwaySchool
 nix-shell -p gcc --run "cargo build --release"   # NixOS 需要 C 链接器；其他系统直接 cargo build --release
 ./target/release/railway serve           # http://127.0.0.1:8080
 ./target/release/railway check           # 校验两层数据的引用、编号等（CI 同款）
@@ -27,7 +28,7 @@ base/                        主体框架（只读）
   networks/shmetro.toml      上海地铁
   lines/shmetro/*.toml       21 条线路：1–18 号线、浦江线、磁浮、在建 23 号线（闵行段）
   stations/shmetro/*.toml    417 个车站
-community/                   社区共创（独立仓库，可写，新建内容默认写到这里）
+community/                   社区共创（community 分支，可写，新建内容默认写到这里）
   networks/sur.toml          上海高校铁路：编号格式 U{org}-{n}（如 UJ-1）
   orgs/sjtu.toml (J), orgs/ecnu.toml (H)
   train-types/*.toml
@@ -161,7 +162,7 @@ via = [
    - 写入前会回读校验。
 4. 编辑器保存前展示逐行 diff。新建车站默认用随机后缀 id，多人同时新建也不会撞名。
 5. 导入工具用固定映射（`tools/rmp-map.json`、`tools/shmetro-map.json`），重复导入 0 改动。
-6. git 合并成功不代表引用正确，所以两个仓库的 CI 都会跑 `railway check`。
+6. git 合并成功不代表引用正确，所以 `main` 和 `community` 两个分支的 CI 都会跑 `railway check`。
 
 ## 编辑器操作
 
@@ -199,6 +200,41 @@ HTTP API：
 | `DELETE /api/entity/<kind>/<id>` | 删除实体 |
 | `POST /api/export` | 打包下载 zip |
 | `GET /api/osm/<region>/<metro\|rail>` | OSM 图层 |
+
+## 部署（在线访问）
+
+三种方式共用同一个构建脚本 `scripts/build-site.sh`。它先确保社区数据在位，再编译 `railway`、刷新 OSM 缓存（Overpass 不可用时跳过，真实线路退化为直线），最后执行 `check` 和 `export-static`，生成只读静态站点 `dist/`。
+
+### GitHub Pages
+
+1. 仓库 Settings → Pages → Source 选 **GitHub Actions**。
+2. Settings → Secrets and variables → Actions → Variables 中新增 `PAGES_ENABLED = true`。
+
+之后由 `.github/workflows/site.yml` 自动发布，触发时机有：
+
+- push 到 `main`；
+- `community` 分支通过校验后，由该分支的工作流触发；
+- 每天定时一次；
+- 手动触发。
+
+发布时总是使用 `community` 分支的最新提交。站点地址为 `https://wznmickey.github.io/OpenRailwaySchool/`。
+
+### Vercel
+
+在 vercel.com 导入本仓库即可，`vercel.json` 已配置：
+
+- 构建命令：`scripts/build-site.sh`，会自动安装 Rust，社区数据缺失时自动 clone `community` 分支；
+- 输出目录：`dist`。
+
+### 自己的服务器
+
+| 方式 | 命令 / 配置 |
+|---|---|
+| 静态站点（任何 Web 服务器） | `scripts/deploy-server.sh static user@host:/var/www/openrailwayschool`，nginx 配置见 `deploy/server/nginx.conf` 的 A 段 |
+| 完整编辑器 + API | `scripts/deploy-server.sh app user@host:/srv/openrailwayschool`：在服务器上编译（服务器需要 cargo 和 C 编译器），以 systemd 运行（`deploy/server/railway.service`），nginx 反向代理（B 段） |
+| GitHub Actions 自动推送 | Variables 设 `DEPLOY_TARGET = user@host:/var/www/openrailwayschool`；Secrets 设 `DEPLOY_SSH_KEY`（私钥）和 `DEPLOY_KNOWN_HOSTS`（`ssh-keyscan host` 的输出）。`site.yml` 每次构建后会 rsync 静态站点过去 |
+
+静态站点是只读的，可以浏览、筛选、查看源文件。需要在线编辑时，用「完整编辑器」方式，systemd 配置里默认带 `--read-only`：访客可以编辑并下载文件去提 PR，服务器上不写入。
 
 ## 上游数据导入
 

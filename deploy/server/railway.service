@@ -1,0 +1,26 @@
+# systemd unit for running the full editor/API on your server.
+#   sudo cp deploy/server/railway.service /etc/systemd/system/openrailwayschool.service
+#   sudo useradd --system --home /srv/openrailwayschool railway   # once
+#   sudo systemctl daemon-reload && sudo systemctl enable --now openrailwayschool
+[Unit]
+Description=OpenRailwaySchool map server (railway serve)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=railway
+WorkingDirectory=/srv/openrailwayschool
+# --read-only: visitors can edit in the browser and download the files for a
+# pull request, but nothing is written on the server. Drop it to allow writes
+# (then commit/push community/ from the server yourself).
+ExecStart=/srv/openrailwayschool/target/release/railway serve --addr 127.0.0.1:8080 --read-only
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+# cache/ holds downloaded OpenStreetMap geometry; community/ only matters without --read-only
+ReadWritePaths=/srv/openrailwayschool/cache /srv/openrailwayschool/community
+
+[Install]
+WantedBy=multi-user.target

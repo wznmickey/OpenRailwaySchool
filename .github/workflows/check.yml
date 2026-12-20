@@ -1,7 +1,11 @@
 # Validate cross-file references (dangling station ids, duplicate or
 # malformed line numbers, …) that a clean git merge cannot catch.
 name: check
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 jobs:
   check:
     runs-on: ubuntu-latest

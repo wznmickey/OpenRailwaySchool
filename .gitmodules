@@ -1,3 +1,4 @@
 [submodule "community"]
 	path = community
-	url = ../railway-community
+	url = ../OpenRailwaySchool.git
+	branch = community
