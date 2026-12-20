@@ -23,3 +23,15 @@ jobs:
           workspaces: railway
       - run: cargo run --release -- check
         working-directory: railway
+
+  # Rebuild the live site (main branch workflow) after community changes.
+  redeploy:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run site.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
