@@ -1,0 +1,6 @@
+# station shmetro/loushanguanlu · 娄山关路
+
+name = { zh = "娄山关路", en = "Loushanguan Road" }
+location = { lat = 31.2133704, lon = 121.3967585 }
+location_source = "osm"
+osm = "node/9312201959"

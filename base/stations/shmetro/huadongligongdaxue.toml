@@ -1,0 +1,6 @@
+# station shmetro/huadongligongdaxue · 华东理工大学
+
+name = { zh = "华东理工大学", en = "East China University of Science & Technology" }
+location = { lat = 31.1461157, lon = 121.4241171 }
+location_source = "osm"
+osm = "way/900800811"

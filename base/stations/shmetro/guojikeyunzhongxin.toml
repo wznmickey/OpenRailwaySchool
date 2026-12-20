@@ -1,0 +1,6 @@
+# station shmetro/guojikeyunzhongxin · 国际客运中心
+
+name = { zh = "国际客运中心", en = "International Cruise Terminal" }
+location = { lat = 31.2521438, lon = 121.4939618 }
+location_source = "osm"
+osm = "node/5306464714"

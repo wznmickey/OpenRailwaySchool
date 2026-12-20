@@ -1,0 +1,6 @@
+# station shmetro/sipinglu · 四平路
+
+name = { zh = "四平路", en = "Siping Road" }
+location = { lat = 31.2768609, lon = 121.4971465 }
+location_source = "osm"
+osm = "node/5313859995"

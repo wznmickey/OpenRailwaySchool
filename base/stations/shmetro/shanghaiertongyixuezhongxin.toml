@@ -1,0 +1,6 @@
+# station shmetro/shanghaiertongyixuezhongxin · 上海儿童医学中心
+
+name = { zh = "上海儿童医学中心", en = "Shanghai Children's Medical Center" }
+location = { lat = 31.2061476, lon = 121.5195474 }
+location_source = "osm"
+osm = "node/5306536051"

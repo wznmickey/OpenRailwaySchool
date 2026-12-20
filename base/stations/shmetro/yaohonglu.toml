@@ -1,0 +1,6 @@
+# station shmetro/yaohonglu · 姚虹路
+
+name = { zh = "姚虹路", en = "Yaohong Road" }
+location = { lat = 31.1933467, lon = 121.401447 }
+location_source = "osm"
+osm = "way/900800815"

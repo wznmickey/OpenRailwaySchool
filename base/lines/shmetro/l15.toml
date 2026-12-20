@@ -1,0 +1,54 @@
+# line shmetro/l15 · 15号线
+
+name = { zh = "15号线", en = "Line 15" }
+number = "15"
+color = "#BBA786"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第三运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/zizhugaoxinqu",
+  "shmetro/yongdelu",
+  "shmetro/yuanjianglu",
+  "shmetro/shuangbailu",
+  "shmetro/shujianlu",
+  "shmetro/jingxilu",
+  "shmetro/hongmeinanlu",
+  "shmetro/jinghonglu",
+  "shmetro/zhumeilu",
+  "shmetro/luoxiulu",
+  "shmetro/huadongligongdaxue",
+  "shmetro/shanghainanzhan",
+  "shmetro/guilingongyuan",
+  "shmetro/guilinlu",
+  "shmetro/wuzhonglu",
+  "shmetro/yaohonglu",
+  "shmetro/hongbaoshilu",
+  "shmetro/loushanguanlu",
+  "shmetro/zhangfenggongyuan",
+  "shmetro/daduhelu",
+  "shmetro/meilingbeilu",
+  "shmetro/tongchuanlu",
+  "shmetro/shanghaixizhan",
+  "shmetro/wuweidonglu",
+  "shmetro/gulanglu",
+  "shmetro/qianlu",
+  "shmetro/nandalu",
+  "shmetro/fengxianglu",
+  "shmetro/jinqiulu",
+  "shmetro/gucungongyuan",
+]
+
+[[bindings]]
+target = "osm:relation/12231216"
+name = "15号线：紫竹高新区 -> 顾村公园"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/12231217"
+name = "15号线：顾村公园 -> 紫竹高新区"
+role = "track"

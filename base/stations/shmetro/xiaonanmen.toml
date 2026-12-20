@@ -1,0 +1,6 @@
+# station shmetro/xiaonanmen · 小南门
+
+name = { zh = "小南门", en = "Xiaonanmen" }
+location = { lat = 31.2190076, lon = 121.4940577 }
+location_source = "osm"
+osm = "node/5306402956"

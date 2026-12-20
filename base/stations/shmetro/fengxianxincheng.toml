@@ -1,0 +1,6 @@
+# station shmetro/fengxianxincheng · 奉贤新城
+
+name = { zh = "奉贤新城", en = "Fengxian Xincheng" }
+location = { lat = 30.9163132, lon = 121.4915344 }
+location_source = "osm"
+osm = "way/659508881"

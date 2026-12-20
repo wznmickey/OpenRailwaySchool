@@ -1,0 +1,6 @@
+# station shmetro/dabaishu · 大柏树
+
+name = { zh = "大柏树", en = "Dabaishu" }
+location = { lat = 31.291411, lon = 121.4786881 }
+location_source = "osm"
+osm = "way/97671079"

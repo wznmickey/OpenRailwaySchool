@@ -1,0 +1,6 @@
+# station shmetro/shibodadao · 世博大道
+
+name = { zh = "世博大道", en = "Shibo Avenue" }
+location = { lat = 31.1846372, lon = 121.479838 }
+location_source = "osm"
+osm = "way/594098993"

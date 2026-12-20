@@ -1,0 +1,6 @@
+# station shmetro/fengzhuang · 丰庄
+
+name = { zh = "丰庄", en = "Fengzhuang" }
+location = { lat = 31.2442808, lon = 121.3507104 }
+location_source = "osm"
+osm = "node/5306477807"

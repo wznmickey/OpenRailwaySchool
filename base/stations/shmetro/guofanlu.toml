@@ -1,0 +1,6 @@
+# station shmetro/guofanlu · 国帆路
+
+name = { zh = "国帆路", en = "Guofan Road" }
+location = { lat = 31.3416315, lon = 121.5087823 }
+location_source = "osm"
+osm = "way/765739894"

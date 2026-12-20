@@ -1,0 +1,6 @@
+# station shmetro/shangnanlu · 上南路
+
+name = { zh = "上南路", en = "Shangnan Road" }
+location = { lat = 31.1511939, lon = 121.5019944 }
+location_source = "osm"
+osm = "node/5306536046"

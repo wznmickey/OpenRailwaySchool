@@ -1,0 +1,6 @@
+# station shmetro/shuyuan · 书院
+
+name = { zh = "书院", en = "Shuyuan" }
+location = { lat = 30.9615776, lon = 121.846355 }
+location_source = "osm"
+osm = "way/460584077"

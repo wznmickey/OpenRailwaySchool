@@ -1,0 +1,6 @@
+# station shmetro/lingzhaoxincun · 凌兆新村
+
+name = { zh = "凌兆新村", en = "Lingzhao Xincun" }
+location = { lat = 31.1430265, lon = 121.4848877 }
+location_source = "osm"
+osm = "way/1359266588"

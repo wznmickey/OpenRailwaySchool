@@ -1,0 +1,6 @@
+# station shmetro/kangqiao · 康桥
+
+name = { zh = "康桥", en = "Kangqiao" }
+location = { lat = 31.1365059, lon = 121.5630877 }
+location_source = "osm"
+osm = "way/900814441"

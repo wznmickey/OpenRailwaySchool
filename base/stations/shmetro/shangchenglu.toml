@@ -1,0 +1,6 @@
+# station shmetro/shangchenglu · 商城路
+
+name = { zh = "商城路", en = "Shangcheng Road" }
+location = { lat = 31.2325381, lon = 121.512502 }
+location_source = "osm"
+osm = "way/1359488781"

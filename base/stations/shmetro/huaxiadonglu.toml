@@ -1,0 +1,6 @@
+# station shmetro/huaxiadonglu · 华夏东路
+
+name = { zh = "华夏东路", en = "East Huaxia Road" }
+location = { lat = 31.1988574, lon = 121.6767066 }
+location_source = "osm"
+osm = "node/605037513"

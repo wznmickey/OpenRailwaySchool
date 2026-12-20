@@ -1,0 +1,6 @@
+# station shmetro/zhangjianggaoke · 张江高科
+
+name = { zh = "张江高科", en = "Zhangjiang Hi-Tech Park" }
+location = { lat = 31.2039914, lon = 121.5833523 }
+location_source = "osm"
+osm = "node/470637744"

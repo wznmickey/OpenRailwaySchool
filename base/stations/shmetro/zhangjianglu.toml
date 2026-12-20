@@ -1,0 +1,6 @@
+# station shmetro/zhangjianglu · 张江路
+
+name = { zh = "张江路", en = "Zhangjiang Road" }
+location = { lat = 31.1915332, lon = 121.6269441 }
+location_source = "osm"
+osm = "way/659461025"

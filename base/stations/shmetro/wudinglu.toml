@@ -1,0 +1,6 @@
+# station shmetro/wudinglu · 武定路
+
+name = { zh = "武定路", en = "Wuding Road" }
+location = { lat = 31.2289, lon = 121.4317639 }
+location_source = "osm"
+osm = "node/9381931089"

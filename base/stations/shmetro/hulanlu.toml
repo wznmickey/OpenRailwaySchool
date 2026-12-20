@@ -1,0 +1,6 @@
+# station shmetro/hulanlu · 呼兰路
+
+name = { zh = "呼兰路" }
+location = { lat = 31.3413238, lon = 121.4305562 }
+location_source = "osm"
+osm = "way/1354602381"

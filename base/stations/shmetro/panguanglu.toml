@@ -1,0 +1,6 @@
+# station shmetro/panguanglu · 潘广路
+
+name = { zh = "潘广路", en = "Panguang Road" }
+location = { lat = 31.3660078, lon = 121.3513174 }
+location_source = "osm"
+osm = "way/481982624"

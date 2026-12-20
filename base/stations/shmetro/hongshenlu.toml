@@ -1,0 +1,6 @@
+# station shmetro/hongshenlu · 虹莘路
+
+name = { zh = "虹莘路", en = "Hongxin Road" }
+location = { lat = 31.1395765, lon = 121.3758226 }
+location_source = "osm"
+osm = "node/5306464703"

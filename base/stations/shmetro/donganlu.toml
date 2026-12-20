@@ -1,0 +1,6 @@
+# station shmetro/donganlu · 东安路
+
+name = { zh = "东安路", en = "Dong'an Road" }
+location = { lat = 31.1925179, lon = 121.4499645 }
+location_source = "osm"
+osm = "way/482002482"

@@ -1,0 +1,6 @@
+# station shmetro/fanronglu · 繁荣路
+
+name = { zh = "繁荣路", en = "Fanrong Road" }
+location = { lat = 31.1056269, lon = 121.5661615 }
+location_source = "osm"
+osm = "way/900814443"

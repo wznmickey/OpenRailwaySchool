@@ -1,0 +1,6 @@
+# station shmetro/wuzhonglu · 吴中路
+
+name = { zh = "吴中路", en = "Wuzhong Road" }
+location = { lat = 31.1860595, lon = 121.409253 }
+location_source = "osm"
+osm = "way/900800816"

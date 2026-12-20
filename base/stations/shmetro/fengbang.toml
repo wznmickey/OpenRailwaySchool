@@ -1,0 +1,6 @@
+# station shmetro/fengbang · 封浜
+
+name = { zh = "封浜", en = "Fengbang" }
+location = { lat = 31.269456, lon = 121.2925591 }
+location_source = "osm"
+osm = "node/9381740017"

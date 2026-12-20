@@ -1,0 +1,6 @@
+# station shmetro/nandalu · 南大路
+
+name = { zh = "南大路", en = "Nanda Road" }
+location = { lat = 31.3004988, lon = 121.3755576 }
+location_source = "osm"
+osm = "node/8663954077"

@@ -1,0 +1,6 @@
+# station shmetro/lujiazui · 陆家嘴
+
+name = { zh = "陆家嘴", en = "Lujiazui" }
+location = { lat = 31.2369216, lon = 121.4979194 }
+location_source = "osm"
+osm = "node/9381985702"

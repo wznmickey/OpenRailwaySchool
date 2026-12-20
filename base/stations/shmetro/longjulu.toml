@@ -1,0 +1,6 @@
+# station shmetro/longjulu · 龙居路
+
+name = { zh = "龙居路", en = "Longju Road" }
+location = { lat = 31.2594736, lon = 121.5547025 }
+location_source = "osm"
+osm = "node/9382082818"

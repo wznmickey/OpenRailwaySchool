@@ -1,0 +1,6 @@
+# station shmetro/xinzhuang · 莘庄
+
+name = { zh = "莘庄", en = "Xinzhuang" }
+location = { lat = 31.1131515, lon = 121.3806318 }
+location_source = "osm"
+osm = "node/5313309158"

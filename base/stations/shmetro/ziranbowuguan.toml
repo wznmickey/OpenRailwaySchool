@@ -1,0 +1,6 @@
+# station shmetro/ziranbowuguan · 自然博物馆
+
+name = { zh = "自然博物馆", en = "Shanghai Natural History Museum" }
+location = { lat = 31.2377862, lon = 121.457925 }
+location_source = "osm"
+osm = "node/5306477815"

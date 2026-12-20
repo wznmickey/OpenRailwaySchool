@@ -1,0 +1,6 @@
+# station shmetro/jinshajianglu · 金沙江路
+
+name = { zh = "金沙江路", en = "Jinshajiang Road" }
+location = { lat = 31.2340805, lon = 121.408616 }
+location_source = "osm"
+osm = "way/71799643"

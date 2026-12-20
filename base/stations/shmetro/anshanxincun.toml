@@ -1,0 +1,6 @@
+# station shmetro/anshanxincun · 鞍山新村
+
+name = { zh = "鞍山新村", en = "Anshan Xincun" }
+location = { lat = 31.2752636, lon = 121.5051698 }
+location_source = "osm"
+osm = "node/5306355604"

@@ -1,0 +1,6 @@
+# station shmetro/shanghaisongjiangzhan · 上海松江站
+
+name = { zh = "上海松江站", en = "Shanghai Songjiang Railway Station" }
+location = { lat = 30.9869127, lon = 121.2263732 }
+location_source = "osm"
+osm = "node/8163814265"

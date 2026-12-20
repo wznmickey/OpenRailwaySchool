@@ -1,0 +1,6 @@
+# station shmetro/yidahuizhi-huangpinanlu · 一大会址·黄陂南路
+
+name = { zh = "一大会址·黄陂南路", en = "Site of the First CPC National Congress·South Huangpi Road" }
+location = { lat = 31.2256562, lon = 121.4679564 }
+location_source = "osm"
+osm = "node/9381954260"

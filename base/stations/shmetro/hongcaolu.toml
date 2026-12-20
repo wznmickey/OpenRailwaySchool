@@ -1,0 +1,6 @@
+# station shmetro/hongcaolu · 虹漕路
+
+name = { zh = "虹漕路", en = "Hongcao Road" }
+location = { lat = 31.1662502, lon = 121.4061275 }
+location_source = "osm"
+osm = "node/5306464707"

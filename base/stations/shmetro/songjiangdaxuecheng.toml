@@ -1,0 +1,6 @@
+# station shmetro/songjiangdaxuecheng · 松江大学城
+
+name = { zh = "松江大学城", en = "Songjiang University Town" }
+location = { lat = 31.0561736, lon = 121.2281724 }
+location_source = "osm"
+osm = "way/107039362"

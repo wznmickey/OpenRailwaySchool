@@ -1,0 +1,6 @@
+# station shmetro/pudongzuqiuchang · 浦东足球场
+
+name = { zh = "浦东足球场", en = "Pudong Football Stadium" }
+location = { lat = 31.2437063, lon = 121.6107535 }
+location_source = "osm"
+osm = "node/9382098491"

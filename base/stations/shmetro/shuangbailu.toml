@@ -1,0 +1,6 @@
+# station shmetro/shuangbailu · 双柏路
+
+name = { zh = "双柏路", en = "Shuangbai Road" }
+location = { lat = 31.0851992, lon = 121.4171111 }
+location_source = "osm"
+osm = "way/900800804"

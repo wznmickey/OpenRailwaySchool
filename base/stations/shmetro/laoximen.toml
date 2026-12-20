@@ -1,0 +1,6 @@
+# station shmetro/laoximen · 老西门
+
+name = { zh = "老西门", en = "Laoximen" }
+location = { lat = 31.2208466, lon = 121.4784338 }
+location_source = "osm"
+osm = "node/5306355597"

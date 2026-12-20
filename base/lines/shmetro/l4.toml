@@ -1,0 +1,51 @@
+# line shmetro/l4 · 4号线
+
+name = { zh = "4号线", en = "Line 4" }
+number = "4"
+color = "#5F259F"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第三运营有限公司"
+
+[[routes]]
+id = "main"
+loop = true
+stops = [
+  "shmetro/yishanlu",
+  "shmetro/hongqiaolu",
+  "shmetro/yananxilu",
+  "shmetro/zhongshangongyuan",
+  "shmetro/jinshajianglu",
+  "shmetro/caoyanglu",
+  "shmetro/zhenpinglu",
+  "shmetro/zhongtanlu",
+  "shmetro/shanghaihuochezhan",
+  "shmetro/baoshanlu",
+  "shmetro/hailunlu",
+  "shmetro/linpinglu",
+  "shmetro/dalianlu",
+  "shmetro/yangshupulu",
+  "shmetro/pudongdadao",
+  "shmetro/shijidadao",
+  "shmetro/xiangchenglu",
+  "shmetro/lancunlu",
+  "shmetro/tangqiao",
+  "shmetro/nanpudaqiao",
+  "shmetro/xizangnanlu",
+  "shmetro/lubanlu",
+  "shmetro/damuqiaolu",
+  "shmetro/donganlu",
+  "shmetro/shanghaitiyuchang",
+  "shmetro/shanghaitiyuguan",
+]
+
+[[bindings]]
+target = "osm:relation/196854"
+name = "4号线：内圈"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7448423"
+name = "4号线：外圈"
+role = "track"

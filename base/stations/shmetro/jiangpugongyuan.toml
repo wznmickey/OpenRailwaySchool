@@ -1,0 +1,6 @@
+# station shmetro/jiangpugongyuan · 江浦公园
+
+name = { zh = "江浦公园", en = "Jiangpu Park" }
+location = { lat = 31.2672443, lon = 121.5191022 }
+location_source = "osm"
+osm = "node/9381170073"

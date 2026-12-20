@@ -1,0 +1,6 @@
+# station shmetro/yuyuan · 豫园
+
+name = { zh = "豫园", en = "Yuyuan Garden" }
+location = { lat = 31.2314615, lon = 121.4842395 }
+location_source = "osm"
+osm = "node/9381941590"

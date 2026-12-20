@@ -1,0 +1,6 @@
+# station shmetro/tongnanlu · 通南路
+
+name = { zh = "通南路" }
+location = { lat = 31.3395488, lon = 121.4752177 }
+location_source = "osm"
+osm = "way/1354602378"

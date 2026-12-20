@@ -1,0 +1,6 @@
+# station shmetro/shijidadao · 世纪大道
+
+name = { zh = "世纪大道", en = "Century Avenue" }
+location = { lat = 31.2306936, lon = 121.5229001 }
+location_source = "osm"
+osm = "node/5314277881"

@@ -1,0 +1,6 @@
+# station shmetro/longhuazhonglu · 龙华中路
+
+name = { zh = "龙华中路", en = "Middle Longhua Road" }
+location = { lat = 31.1860139, lon = 121.4526968 }
+location_source = "osm"
+osm = "way/482002481"

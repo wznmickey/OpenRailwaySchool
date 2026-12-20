@@ -1,0 +1,6 @@
+# station shmetro/huaxiazhonglu · 华夏中路
+
+name = { zh = "华夏中路", en = "Middle Huaxia Road" }
+location = { lat = 31.1780284, lon = 121.5789171 }
+location_source = "osm"
+osm = "way/460592049"

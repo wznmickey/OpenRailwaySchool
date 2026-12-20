@@ -1,0 +1,15 @@
+# Validate cross-file references (dangling station ids, duplicate or
+# malformed line numbers, …) that a clean git merge cannot catch.
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo test
+      - run: cargo run --release -- check

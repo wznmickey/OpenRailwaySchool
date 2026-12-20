@@ -1,0 +1,6 @@
+# station shmetro/langaolu · 岚皋路
+
+name = { zh = "岚皋路", en = "Lan'gao Road" }
+location = { lat = 31.2580255, lon = 121.4171405 }
+location_source = "osm"
+osm = "way/481992277"

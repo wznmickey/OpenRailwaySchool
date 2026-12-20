@@ -1,0 +1,6 @@
+# station shmetro/baoshanlu · 宝山路
+
+name = { zh = "宝山路", en = "Baoshan Road" }
+location = { lat = 31.2534974, lon = 121.4717878 }
+location_source = "osm"
+osm = "way/97550426"

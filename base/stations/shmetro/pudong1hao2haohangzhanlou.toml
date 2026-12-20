@@ -1,0 +1,6 @@
+# station shmetro/pudong1hao2haohangzhanlou · 浦东1号2号航站楼
+
+name = { zh = "浦东1号2号航站楼", en = "Pudong Airport Terminal 1&2" }
+location = { lat = 31.1524318, lon = 121.8017669 }
+location_source = "osm"
+osm = "way/230069192"

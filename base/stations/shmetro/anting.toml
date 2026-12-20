@@ -1,0 +1,6 @@
+# station shmetro/anting · 安亭
+
+name = { zh = "安亭", en = "Anting" }
+location = { lat = 31.2903851, lon = 121.1575136 }
+location_source = "osm"
+osm = "way/102774610"

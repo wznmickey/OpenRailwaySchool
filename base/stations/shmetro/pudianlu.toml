@@ -1,0 +1,6 @@
+# station shmetro/pudianlu · 浦电路
+
+name = { zh = "浦电路", en = "Pudian Road" }
+location = { lat = 31.222202, lon = 121.5246396 }
+location_source = "osm"
+osm = "way/513247379"

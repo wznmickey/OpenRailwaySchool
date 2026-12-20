@@ -1,0 +1,6 @@
+# station shmetro/hangtou · 航头
+
+name = { zh = "航头", en = "Hangtou" }
+location = { lat = 31.0393345, lon = 121.5920502 }
+location_source = "osm"
+osm = "way/900814447"

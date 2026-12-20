@@ -1,0 +1,6 @@
+# station shmetro/chenxianggonglu · 陈翔公路
+
+name = { zh = "陈翔公路", en = "Chenxiang Highway" }
+location = { lat = 31.3083445, lon = 121.3023394 }
+location_source = "osm"
+osm = "way/765729128"

@@ -1,0 +1,6 @@
+# station shmetro/shuichanlu · 水产路
+
+name = { zh = "水产路", en = "Shuichan Road" }
+location = { lat = 31.3832818, lon = 121.4836827 }
+location_source = "osm"
+osm = "way/406423632"

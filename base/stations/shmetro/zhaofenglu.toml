@@ -1,0 +1,5 @@
+# station shmetro/zhaofenglu · 兆丰路
+
+name = { zh = "兆丰路" }
+location = { lat = 31.2911068, lon = 121.1449472 }
+location_source = "osm"

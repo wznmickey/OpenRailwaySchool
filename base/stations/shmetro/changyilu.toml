@@ -1,0 +1,6 @@
+# station shmetro/changyilu · 昌邑路
+
+name = { zh = "昌邑路", en = "Changyi Road" }
+location = { lat = 31.2460556, lon = 121.5358083 }
+location_source = "osm"
+osm = "node/9381124226"

@@ -1,0 +1,6 @@
+# station shmetro/hechuanlu · 合川路
+
+name = { zh = "合川路", en = "Hechuan Road" }
+location = { lat = 31.1684275, lon = 121.3801556 }
+location_source = "osm"
+osm = "way/1350825378"

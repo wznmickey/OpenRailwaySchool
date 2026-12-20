@@ -1,0 +1,6 @@
+# station shmetro/yuanshenlu · 源深路
+
+name = { zh = "源深路", en = "Yuanshen Road" }
+location = { lat = 31.2433745, lon = 121.5264996 }
+location_source = "osm"
+osm = "node/9382030652"

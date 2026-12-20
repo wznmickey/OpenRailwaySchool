@@ -1,0 +1,6 @@
+# station shmetro/dongfangtiyuzhongxin · 东方体育中心
+
+name = { zh = "东方体育中心", en = "Oriental Sports Center" }
+location = { lat = 31.155447, lon = 121.4760334 }
+location_source = "osm"
+osm = "node/5313309165"

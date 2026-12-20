@@ -1,0 +1,6 @@
+# station shmetro/jiangyuelu · 江月路
+
+name = { zh = "江月路", en = "Jiangyue Road" }
+location = { lat = 31.0863135, lon = 121.5042158 }
+location_source = "osm"
+osm = "way/169043149"

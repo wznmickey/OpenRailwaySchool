@@ -1,0 +1,6 @@
+# station shmetro/zhenru · 真如
+
+name = { zh = "真如", en = "Zhenru" }
+location = { lat = 31.2524377, lon = 121.4019002 }
+location_source = "osm"
+osm = "node/9381867506"

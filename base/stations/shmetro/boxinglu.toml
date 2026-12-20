@@ -1,0 +1,6 @@
+# station shmetro/boxinglu · 博兴路
+
+name = { zh = "博兴路", en = "Boxing Road" }
+location = { lat = 31.2661406, lon = 121.5826511 }
+location_source = "osm"
+osm = "node/5306536058"

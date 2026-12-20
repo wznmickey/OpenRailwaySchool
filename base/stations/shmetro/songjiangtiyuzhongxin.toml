@@ -1,0 +1,6 @@
+# station shmetro/songjiangtiyuzhongxin · 松江体育中心
+
+name = { zh = "松江体育中心", en = "Songjiang Sports Center" }
+location = { lat = 31.0179937, lon = 121.2262371 }
+location_source = "osm"
+osm = "node/5306402941"

@@ -1,0 +1,6 @@
+# station shmetro/gongkanglu · 共康路
+
+name = { zh = "共康路", en = "Gongkang Road" }
+location = { lat = 31.3217011, lon = 121.4420271 }
+location_source = "osm"
+osm = "node/4559664369"

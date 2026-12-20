@@ -1,0 +1,6 @@
+# station shmetro/dongjinglu · 东靖路
+
+name = { zh = "东靖路", en = "Dongjing Road" }
+location = { lat = 31.2928062, lon = 121.5846216 }
+location_source = "osm"
+osm = "way/146701242"

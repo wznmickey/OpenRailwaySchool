@@ -1,0 +1,6 @@
+# station shmetro/beiqiao · 北桥
+
+name = { zh = "北桥", en = "Beiqiao" }
+location = { lat = 31.0470272, lon = 121.4054132 }
+location_source = "osm"
+osm = "way/424525867"

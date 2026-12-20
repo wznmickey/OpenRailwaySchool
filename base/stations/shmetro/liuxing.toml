@@ -1,0 +1,6 @@
+# station shmetro/liuxing · 刘行
+
+name = { zh = "刘行", en = "Liuhang" }
+location = { lat = 31.3597292, lon = 121.3577657 }
+location_source = "osm"
+osm = "way/481982625"

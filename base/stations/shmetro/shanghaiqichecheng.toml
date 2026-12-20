@@ -1,0 +1,6 @@
+# station shmetro/shanghaiqichecheng · 上海汽车城
+
+name = { zh = "上海汽车城", en = "Shanghai Automobile City" }
+location = { lat = 31.2873157, lon = 121.1762633 }
+location_source = "osm"
+osm = "way/102774617"

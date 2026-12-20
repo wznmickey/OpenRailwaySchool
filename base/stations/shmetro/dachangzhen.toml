@@ -1,0 +1,6 @@
+# station shmetro/dachangzhen · 大场镇
+
+name = { zh = "大场镇", en = "Dachang Town" }
+location = { lat = 31.2951955, lon = 121.4115867 }
+location_source = "osm"
+osm = "way/481992273"

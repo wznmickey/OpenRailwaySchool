@@ -1,0 +1,6 @@
+# station shmetro/beizhonglu · 北中路
+
+name = { zh = "北中路", en = "Beizhong Road" }
+location = { lat = 31.1852344, lon = 121.5571091 }
+location_source = "osm"
+osm = "node/9381124227"

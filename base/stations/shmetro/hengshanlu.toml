@@ -1,0 +1,6 @@
+# station shmetro/hengshanlu · 衡山路
+
+name = { zh = "衡山路", en = "Hengshan Road" }
+location = { lat = 31.2064527, lon = 121.4419408 }
+location_source = "osm"
+osm = "node/471014085"

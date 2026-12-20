@@ -1,0 +1,7 @@
+# station shmetro/huadongshifandaxue · 华东师范大学
+
+name = { zh = "华东师范大学" }
+location = { lat = 31.0292259, lon = 121.4594513 }
+location_source = "osm"
+status = "under-construction"
+osm = "way/1475449230"

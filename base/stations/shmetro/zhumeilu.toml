@@ -1,0 +1,6 @@
+# station shmetro/zhumeilu · 朱梅路
+
+name = { zh = "朱梅路", en = "Zhumei Road" }
+location = { lat = 31.1262981, lon = 121.4333425 }
+location_source = "osm"
+osm = "way/900800809"

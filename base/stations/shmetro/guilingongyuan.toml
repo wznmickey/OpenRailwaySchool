@@ -1,0 +1,6 @@
+# station shmetro/guilingongyuan · 桂林公园
+
+name = { zh = "桂林公园", en = "Guilin Park" }
+location = { lat = 31.1697571, lon = 121.4136458 }
+location_source = "osm"
+osm = "way/900800813"

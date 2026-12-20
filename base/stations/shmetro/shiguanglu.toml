@@ -1,0 +1,6 @@
+# station shmetro/shiguanglu · 市光路
+
+name = { zh = "市光路", en = "Shiguang Road" }
+location = { lat = 31.3247936, lon = 121.5276336 }
+location_source = "osm"
+osm = "node/5306355611"

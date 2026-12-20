@@ -1,0 +1,106 @@
+# line shmetro/l10 · 10号线
+
+name = { zh = "10号线", en = "Line 10" }
+number = "10"
+color = "#C1A7E2"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第一运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/hongqiaohuochezhan",
+  "shmetro/hongqiao2haohangzhanlou",
+  "shmetro/hongqiao1haohangzhanlou",
+  "shmetro/shanghaidongwuyuan",
+  "shmetro/longxilu",
+  "shmetro/shuichenglu",
+  "shmetro/yililu",
+  "shmetro/songyuanlu",
+  "shmetro/hongqiaolu",
+  "shmetro/jiaotongdaxue",
+  "shmetro/shanghaitushuguan",
+  "shmetro/shanxinanlu",
+  "shmetro/yidahuizhi-xintiandi",
+  "shmetro/laoximen",
+  "shmetro/yuyuan",
+  "shmetro/nanjingdonglu",
+  "shmetro/tiantonglu",
+  "shmetro/sichuanbeilu",
+  "shmetro/hailunlu",
+  "shmetro/youdianxincun",
+  "shmetro/sipinglu",
+  "shmetro/tongjidaxue",
+  "shmetro/guoquanlu",
+  "shmetro/wujiaochang",
+  "shmetro/jiangwantiyuchang",
+  "shmetro/sanmenlu",
+  "shmetro/yingaodonglu",
+  "shmetro/xinjiangwancheng",
+  "shmetro/guofanlu",
+  "shmetro/shuangjianglu",
+  "shmetro/gaoqiaoxi",
+  "shmetro/gaoqiao",
+  "shmetro/gangchenglu",
+  "shmetro/jilonglu",
+]
+
+[[routes]]
+id = "branch-1"
+stops = [
+  "shmetro/hangzhonglu",
+  "shmetro/zitenglu",
+  "shmetro/longbaixincun",
+  "shmetro/longxilu",
+  "shmetro/shuichenglu",
+  "shmetro/yililu",
+  "shmetro/songyuanlu",
+  "shmetro/hongqiaolu",
+  "shmetro/jiaotongdaxue",
+  "shmetro/shanghaitushuguan",
+  "shmetro/shanxinanlu",
+  "shmetro/yidahuizhi-xintiandi",
+  "shmetro/laoximen",
+  "shmetro/yuyuan",
+  "shmetro/nanjingdonglu",
+  "shmetro/tiantonglu",
+  "shmetro/sichuanbeilu",
+  "shmetro/hailunlu",
+  "shmetro/youdianxincun",
+  "shmetro/sipinglu",
+  "shmetro/tongjidaxue",
+  "shmetro/guoquanlu",
+  "shmetro/wujiaochang",
+  "shmetro/jiangwantiyuchang",
+  "shmetro/sanmenlu",
+  "shmetro/yingaodonglu",
+  "shmetro/xinjiangwancheng",
+  "shmetro/guofanlu",
+  "shmetro/shuangjianglu",
+  "shmetro/gaoqiaoxi",
+  "shmetro/gaoqiao",
+  "shmetro/gangchenglu",
+  "shmetro/jilonglu",
+]
+
+[[bindings]]
+target = "osm:relation/199189"
+name = "10号线：航中路 -> 基隆路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7452116"
+name = "10号线：基隆路 -> 航中路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7452117"
+name = "10号线：虹桥火车站 -> 基隆路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7452118"
+name = "10号线：基隆路 -> 虹桥火车站"
+role = "track"

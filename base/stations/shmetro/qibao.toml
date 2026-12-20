@@ -1,0 +1,6 @@
+# station shmetro/qibao · 七宝
+
+name = { zh = "七宝", en = "Qibao" }
+location = { lat = 31.1574038, lon = 121.3450601 }
+location_source = "osm"
+osm = "way/1350825380"

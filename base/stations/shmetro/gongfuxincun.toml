@@ -1,0 +1,6 @@
+# station shmetro/gongfuxincun · 共富新村
+
+name = { zh = "共富新村", en = "Gongfu Xincun" }
+location = { lat = 31.3569381, lon = 121.4294324 }
+location_source = "osm"
+osm = "way/460289574"

@@ -1,0 +1,6 @@
+# station shmetro/fengpudadao · 奉浦大道
+
+name = { zh = "奉浦大道", en = "Fengpu Avenue" }
+location = { lat = 30.9441318, lon = 121.4444599 }
+location_source = "osm"
+osm = "way/656581018"

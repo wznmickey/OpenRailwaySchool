@@ -1,0 +1,6 @@
+# station shmetro/huizhenlu · 汇臻路
+
+name = { zh = "汇臻路", en = "Huizhen Road" }
+location = { lat = 31.0274603, lon = 121.5203001 }
+location_source = "osm"
+osm = "way/575156171"

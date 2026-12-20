@@ -1,0 +1,54 @@
+# line shmetro/l8 · 8号线
+
+name = { zh = "8号线", en = "Line 8" }
+number = "8"
+color = "#009FDF"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第四运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/shendugonglu",
+  "shmetro/lianhanglu",
+  "shmetro/jiangyuelu",
+  "shmetro/pujiangzhen",
+  "shmetro/luhenglu",
+  "shmetro/lingzhaoxincun",
+  "shmetro/dongfangtiyuzhongxin",
+  "shmetro/yangsi",
+  "shmetro/chengshanlu",
+  "shmetro/yaohualu",
+  "shmetro/zhonghuayishugong",
+  "shmetro/xizangnanlu",
+  "shmetro/lujiabanglu",
+  "shmetro/laoximen",
+  "shmetro/dashijie",
+  "shmetro/renminguangchang",
+  "shmetro/qufulu",
+  "shmetro/zhongxinglu",
+  "shmetro/xizangbeilu",
+  "shmetro/hongkouzuqiuchang",
+  "shmetro/quyanglu",
+  "shmetro/sipinglu",
+  "shmetro/anshanxincun",
+  "shmetro/jiangpulu",
+  "shmetro/huangxinglu",
+  "shmetro/yanjizhonglu",
+  "shmetro/huangxinggongyuan",
+  "shmetro/xiangyinlu",
+  "shmetro/nenjianglu",
+  "shmetro/shiguanglu",
+]
+
+[[bindings]]
+target = "osm:relation/196737"
+name = "8号线：沈杜公路 -> 市光路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7451832"
+name = "8号线：市光路 -> 沈杜公路"
+role = "track"

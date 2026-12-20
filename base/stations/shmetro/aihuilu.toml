@@ -1,0 +1,6 @@
+# station shmetro/aihuilu · 爱辉路
+
+name = { zh = "爱辉路" }
+location = { lat = 31.34601, lon = 121.4446366 }
+location_source = "osm"
+osm = "way/1354602380"

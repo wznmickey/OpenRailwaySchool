@@ -1,0 +1,6 @@
+# station shmetro/sheshan · 佘山
+
+name = { zh = "佘山", en = "Sheshan" }
+location = { lat = 31.1062374, lon = 121.2253618 }
+location_source = "osm"
+osm = "way/107039368"

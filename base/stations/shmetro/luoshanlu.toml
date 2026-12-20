@@ -1,0 +1,6 @@
+# station shmetro/luoshanlu · 罗山路
+
+name = { zh = "罗山路", en = "Luoshan Road" }
+location = { lat = 31.1555788, lon = 121.5890641 }
+location_source = "osm"
+osm = "way/551899680"

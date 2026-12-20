@@ -1,0 +1,6 @@
+# station shmetro/pudongdadao · 浦东大道
+
+name = { zh = "浦东大道", en = "Pudong Avenue" }
+location = { lat = 31.2424141, lon = 121.5149488 }
+location_source = "osm"
+osm = "node/9382055039"

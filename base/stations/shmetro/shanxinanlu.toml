@@ -1,0 +1,6 @@
+# station shmetro/shanxinanlu · 陕西南路
+
+name = { zh = "陕西南路", en = "South Shaanxi Road" }
+location = { lat = 31.2177863, lon = 121.4546929 }
+location_source = "osm"
+osm = "node/5308432220"

@@ -1,0 +1,6 @@
+# station shmetro/waigaoqiaobaoshuiqubei · 外高桥保税区北
+
+name = { zh = "外高桥保税区北", en = "North Waigaoqiao Free Trade Zone" }
+location = { lat = 31.3499474, lon = 121.5826967 }
+location_source = "osm"
+osm = "way/146701286"

@@ -1,0 +1,6 @@
+# station shmetro/shenjianglu · 申江路
+
+name = { zh = "申江路", en = "Shenjiang Road" }
+location = { lat = 31.2823166, lon = 121.6226106 }
+location_source = "osm"
+osm = "node/5306468325"

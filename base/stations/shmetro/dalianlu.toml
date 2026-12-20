@@ -1,0 +1,6 @@
+# station shmetro/dalianlu · 大连路
+
+name = { zh = "大连路", en = "Dalian Road" }
+location = { lat = 31.259924, lon = 121.5085779 }
+location_source = "osm"
+osm = "way/551396720"

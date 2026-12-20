@@ -1,0 +1,38 @@
+# line shmetro/l17 · 17号线
+
+name = { zh = "17号线", en = "Line 17" }
+number = "17"
+color = "#C09C83"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第二运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/hongqiaohuochezhan",
+  "shmetro/guojiahuizhanzhongxin",
+  "shmetro/panlonglu",
+  "shmetro/xuyinglu",
+  "shmetro/xujingbeicheng",
+  "shmetro/jiasongzhonglu",
+  "shmetro/zhaoxiang",
+  "shmetro/huijinlu",
+  "shmetro/qingpuxincheng",
+  "shmetro/caoyinglu",
+  "shmetro/dianshanhudadao",
+  "shmetro/zhujiajiao",
+  "shmetro/dongfanglvzhou",
+  "shmetro/xicen",
+]
+
+[[bindings]]
+target = "osm:relation/6325787"
+name = "17号线：虹桥火车站 -> 西岑"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7845846"
+name = "17号线：西岑 -> 虹桥火车站"
+role = "track"

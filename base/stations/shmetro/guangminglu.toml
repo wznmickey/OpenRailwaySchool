@@ -1,0 +1,5 @@
+# station shmetro/guangminglu · 光明路
+
+name = { zh = "光明路" }
+location = { lat = 31.2982893, lon = 121.1119096 }
+location_source = "osm"

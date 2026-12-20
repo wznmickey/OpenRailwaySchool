@@ -1,0 +1,6 @@
+# station shmetro/guilinlu · 桂林路
+
+name = { zh = "桂林路", en = "Guilin Road" }
+location = { lat = 31.1771926, lon = 121.411221 }
+location_source = "osm"
+osm = "way/900800814"

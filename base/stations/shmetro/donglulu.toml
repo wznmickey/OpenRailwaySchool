@@ -1,0 +1,6 @@
+# station shmetro/donglulu · 东陆路
+
+name = { zh = "东陆路", en = "Donglu Road" }
+location = { lat = 31.2846873, lon = 121.5746438 }
+location_source = "osm"
+osm = "node/12735998360"

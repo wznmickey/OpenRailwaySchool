@@ -1,0 +1,6 @@
+# station shmetro/dingbianlu · 定边路
+
+name = { zh = "定边路", en = "Dingbian Road" }
+location = { lat = 31.2582645, lon = 121.3577078 }
+location_source = "osm"
+osm = "way/1363229597"

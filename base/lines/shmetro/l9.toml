@@ -1,0 +1,58 @@
+# line shmetro/l9 · 9号线
+
+name = { zh = "9号线", en = "Line 9" }
+number = "9"
+color = "#71C5E8"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第一运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/shanghaisongjiangzhan",
+  "shmetro/zuibaichi",
+  "shmetro/songjiangtiyuzhongxin",
+  "shmetro/songjiangxincheng",
+  "shmetro/songjiangdaxuecheng",
+  "shmetro/dongjing",
+  "shmetro/sheshan",
+  "shmetro/sijing",
+  "shmetro/jiuting",
+  "shmetro/zhongchunlu",
+  "shmetro/qibao",
+  "shmetro/xingzhonglu",
+  "shmetro/hechuanlu",
+  "shmetro/caohejingkaifaqu",
+  "shmetro/guilinlu",
+  "shmetro/yishanlu",
+  "shmetro/xujiahui",
+  "shmetro/zhaojiabanglu",
+  "shmetro/jiashanlu",
+  "shmetro/dapuqiao",
+  "shmetro/madanglu",
+  "shmetro/lujiabanglu",
+  "shmetro/xiaonanmen",
+  "shmetro/shangchenglu",
+  "shmetro/shijidadao",
+  "shmetro/yanggaozhonglu",
+  "shmetro/fangdianlu",
+  "shmetro/lantianlu",
+  "shmetro/taierzhuanglu",
+  "shmetro/jinqiao",
+  "shmetro/jinhailu",
+  "shmetro/gutanglu",
+  "shmetro/minleilu",
+  "shmetro/caolu",
+]
+
+[[bindings]]
+target = "osm:relation/214629"
+name = "9号线：上海松江站 -> 曹路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7451834"
+name = "9号线：曹路 -> 上海松江站"
+role = "track"

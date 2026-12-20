@@ -1,0 +1,57 @@
+# line shmetro/l7 · 7号线
+
+name = { zh = "7号线", en = "Line 7" }
+number = "7"
+color = "#FF6900"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第三运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/meilanhu",
+  "shmetro/luonanxincun",
+  "shmetro/panguanglu",
+  "shmetro/liuxing",
+  "shmetro/gucungongyuan",
+  "shmetro/qihualu",
+  "shmetro/shanghaidaxue",
+  "shmetro/nanchenlu",
+  "shmetro/shangdalu",
+  "shmetro/changzhonglu",
+  "shmetro/dachangzhen",
+  "shmetro/xingzhilu",
+  "shmetro/dahuasanlu",
+  "shmetro/xincunlu",
+  "shmetro/langaolu",
+  "shmetro/zhenpinglu",
+  "shmetro/changshoulu",
+  "shmetro/changpinglu",
+  "shmetro/jingansi",
+  "shmetro/changshulu",
+  "shmetro/zhaojiabanglu",
+  "shmetro/donganlu",
+  "shmetro/longhuazhonglu",
+  "shmetro/houtan",
+  "shmetro/changqinglu",
+  "shmetro/yaohualu",
+  "shmetro/yuntailu",
+  "shmetro/gaokexilu",
+  "shmetro/yanggaonanlu",
+  "shmetro/jinxiulu",
+  "shmetro/fanghualu",
+  "shmetro/longyanglu",
+  "shmetro/huamulu",
+]
+
+[[bindings]]
+target = "osm:relation/6819599"
+name = "7号线：美兰湖 -> 花木路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6819600"
+name = "7号线：花木路 -> 美兰湖"
+role = "track"

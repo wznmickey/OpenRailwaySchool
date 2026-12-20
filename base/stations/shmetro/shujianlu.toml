@@ -1,0 +1,6 @@
+# station shmetro/shujianlu · 曙建路
+
+name = { zh = "曙建路", en = "Shujian Road" }
+location = { lat = 31.0926964, lon = 121.4130342 }
+location_source = "osm"
+osm = "way/900800807"

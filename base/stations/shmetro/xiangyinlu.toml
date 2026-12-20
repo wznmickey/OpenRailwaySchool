@@ -1,0 +1,6 @@
+# station shmetro/xiangyinlu · 翔殷路
+
+name = { zh = "翔殷路", en = "Xiangyin Road" }
+location = { lat = 31.3071133, lon = 121.5275779 }
+location_source = "osm"
+osm = "node/5306355609"

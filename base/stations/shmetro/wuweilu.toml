@@ -1,0 +1,6 @@
+# station shmetro/wuweilu · 武威路
+
+name = { zh = "武威路", en = "Wuwei Road" }
+location = { lat = 31.2783683, lon = 121.3600778 }
+location_source = "osm"
+osm = "node/622196496"

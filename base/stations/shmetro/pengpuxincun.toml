@@ -1,0 +1,6 @@
+# station shmetro/pengpuxincun · 彭浦新村
+
+name = { zh = "彭浦新村", en = "Pengpu Xincun" }
+location = { lat = 31.3074944, lon = 121.4439361 }
+location_source = "osm"
+osm = "node/4559664370"

@@ -1,0 +1,55 @@
+# line shmetro/l18 · 18号线
+
+name = { zh = "18号线", en = "Line 18" }
+number = "18"
+color = "#D6A461"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海磁悬浮交通发展有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/hangtou",
+  "shmetro/xiasha",
+  "shmetro/hetaolu",
+  "shmetro/shenmeilu",
+  "shmetro/fanronglu",
+  "shmetro/zhoupu",
+  "shmetro/kangqiao",
+  "shmetro/yuqiao",
+  "shmetro/lianxilu",
+  "shmetro/beizhonglu",
+  "shmetro/fangxinlu",
+  "shmetro/longyanglu",
+  "shmetro/yingchunlu",
+  "shmetro/yanggaozhonglu",
+  "shmetro/minshenglu",
+  "shmetro/changyilu",
+  "shmetro/danyanglu",
+  "shmetro/pinglianglu",
+  "shmetro/jiangpugongyuan",
+  "shmetro/jiangpulu",
+  "shmetro/fushunlu",
+  "shmetro/guoquanlu",
+  "shmetro/fudandaxue",
+  "shmetro/shanghaicaijingdaxue",
+  "shmetro/yingaolu",
+  "shmetro/changjiangnanlu",
+  "shmetro/tongnanlu",
+  "shmetro/changjiangxilu",
+  "shmetro/aihuilu",
+  "shmetro/hulanlu",
+  "shmetro/kangwenlu",
+]
+
+[[bindings]]
+target = "osm:relation/10095916"
+name = "18号线：航头 -> 康文路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/10095917"
+name = "18号线：康文路 -> 航头"
+role = "track"

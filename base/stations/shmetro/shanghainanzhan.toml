@@ -1,0 +1,6 @@
+# station shmetro/shanghainanzhan · 上海南站
+
+name = { zh = "上海南站", en = "Shanghai South Railway Station" }
+location = { lat = 31.1585178, lon = 121.4260241 }
+location_source = "osm"
+osm = "way/900800812"

@@ -1,0 +1,6 @@
+# station shmetro/chunshenlu · 春申路
+
+name = { zh = "春申路", en = "Chunshen Road" }
+location = { lat = 31.1001363, lon = 121.381151 }
+location_source = "osm"
+osm = "way/424525870"

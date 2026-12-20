@@ -1,0 +1,6 @@
+# station shmetro/longyaolu · 龙耀路
+
+name = { zh = "龙耀路", en = "Longyao Road" }
+location = { lat = 31.1615085, lon = 121.4551734 }
+location_source = "osm"
+osm = "node/2448270617"

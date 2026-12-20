@@ -1,0 +1,6 @@
+# station shmetro/puhanglu · 浦航路
+
+name = { zh = "浦航路", en = "Puhang Road" }
+location = { lat = 31.0431896, lon = 121.5263231 }
+location_source = "osm"
+osm = "way/575156173"

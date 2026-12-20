@@ -1,0 +1,6 @@
+# station shmetro/tielilu · 铁力路
+
+name = { zh = "铁力路", en = "Tieli Road" }
+location = { lat = 31.4099505, lon = 121.4567134 }
+location_source = "osm"
+osm = "way/97566894"

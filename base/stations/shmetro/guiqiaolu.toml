@@ -1,0 +1,6 @@
+# station shmetro/guiqiaolu · 桂桥路
+
+name = { zh = "桂桥路", en = "Guiqiao Road" }
+location = { lat = 31.2526202, lon = 121.6309638 }
+location_source = "osm"
+osm = "node/9382111954"

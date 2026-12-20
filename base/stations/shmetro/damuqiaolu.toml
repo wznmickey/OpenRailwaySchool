@@ -1,0 +1,6 @@
+# station shmetro/damuqiaolu · 大木桥路
+
+name = { zh = "大木桥路", en = "Damuqiao Road" }
+location = { lat = 31.1959981, lon = 121.459003 }
+location_source = "osm"
+osm = "way/513247385"

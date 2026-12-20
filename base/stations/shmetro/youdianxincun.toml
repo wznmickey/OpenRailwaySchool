@@ -1,0 +1,6 @@
+# station shmetro/youdianxincun · 邮电新村
+
+name = { zh = "邮电新村", en = "Youdian Xincun" }
+location = { lat = 31.2704149, lon = 121.4898084 }
+location_source = "osm"
+osm = "node/5306444968"

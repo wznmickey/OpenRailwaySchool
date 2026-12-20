@@ -1,0 +1,6 @@
+# station shmetro/jiayilu · 嘉怡路
+
+name = { zh = "嘉怡路", en = "Jiayi Road" }
+location = { lat = 31.2612945, lon = 121.3407328 }
+location_source = "osm"
+osm = "node/9381799811"

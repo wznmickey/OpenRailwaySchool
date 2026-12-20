@@ -1,0 +1,6 @@
+# station shmetro/yanchanglu · 延长路
+
+name = { zh = "延长路", en = "Yanchang Road" }
+location = { lat = 31.2733596, lon = 121.4506814 }
+location_source = "osm"
+osm = "way/1383725162"

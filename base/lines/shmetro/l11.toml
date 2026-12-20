@@ -1,0 +1,109 @@
+# line shmetro/l11 · 11号线
+
+name = { zh = "11号线", en = "Line 11" }
+number = "11"
+color = "#76232F"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第二运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/dishini",
+  "shmetro/kangxingonglu",
+  "shmetro/xiuyanlu",
+  "shmetro/luoshanlu",
+  "shmetro/yuqiao",
+  "shmetro/kanghenglu",
+  "shmetro/pusanlu",
+  "shmetro/sanlindong",
+  "shmetro/sanlin",
+  "shmetro/dongfangtiyuzhongxin",
+  "shmetro/longyaolu",
+  "shmetro/yunjinlu",
+  "shmetro/longhua",
+  "shmetro/shanghaiyouyongguan",
+  "shmetro/xujiahui",
+  "shmetro/jiaotongdaxue",
+  "shmetro/jiangsulu",
+  "shmetro/longdelu",
+  "shmetro/caoyanglu",
+  "shmetro/fengqiaolu",
+  "shmetro/zhenru",
+  "shmetro/shanghaixizhan",
+  "shmetro/liziyuan",
+  "shmetro/qilianshanlu",
+  "shmetro/wuweilu",
+  "shmetro/taopuxincun",
+  "shmetro/nanxiang",
+  "shmetro/chenxianggonglu",
+  "shmetro/malu",
+  "shmetro/jiadingxincheng",
+  "shmetro/shanghaisaichechang",
+  "shmetro/changjidonglu",
+  "shmetro/shanghaiqichecheng",
+  "shmetro/anting",
+  "shmetro/zhaofenglu",
+  "shmetro/guangminglu",
+  "shmetro/huaqiao",
+]
+
+[[routes]]
+id = "branch-1"
+stops = [
+  "shmetro/dishini",
+  "shmetro/kangxingonglu",
+  "shmetro/xiuyanlu",
+  "shmetro/luoshanlu",
+  "shmetro/yuqiao",
+  "shmetro/kanghenglu",
+  "shmetro/pusanlu",
+  "shmetro/sanlindong",
+  "shmetro/sanlin",
+  "shmetro/dongfangtiyuzhongxin",
+  "shmetro/longyaolu",
+  "shmetro/yunjinlu",
+  "shmetro/longhua",
+  "shmetro/shanghaiyouyongguan",
+  "shmetro/xujiahui",
+  "shmetro/jiaotongdaxue",
+  "shmetro/jiangsulu",
+  "shmetro/longdelu",
+  "shmetro/caoyanglu",
+  "shmetro/fengqiaolu",
+  "shmetro/zhenru",
+  "shmetro/shanghaixizhan",
+  "shmetro/liziyuan",
+  "shmetro/qilianshanlu",
+  "shmetro/wuweilu",
+  "shmetro/taopuxincun",
+  "shmetro/nanxiang",
+  "shmetro/chenxianggonglu",
+  "shmetro/malu",
+  "shmetro/jiadingxincheng",
+  "shmetro/baiyinlu",
+  "shmetro/jiadingxi",
+  "shmetro/jiadingbei",
+]
+
+[[bindings]]
+target = "osm:relation/5611108"
+name = "11号线：迪士尼 -> 嘉定北"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/5611109"
+name = "11号线：嘉定北 -> 迪士尼"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/5611110"
+name = "11号线：迪士尼 -> 花桥"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/5611111"
+name = "11号线：花桥 -> 迪士尼"
+role = "track"

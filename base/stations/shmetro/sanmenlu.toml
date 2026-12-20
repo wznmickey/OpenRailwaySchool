@@ -1,0 +1,6 @@
+# station shmetro/sanmenlu · 三门路
+
+name = { zh = "三门路", en = "Sanmen Road" }
+location = { lat = 31.3152515, lon = 121.5038915 }
+location_source = "osm"
+osm = "way/1383725132"

@@ -1,0 +1,6 @@
+# station shmetro/hanzhonglu · 汉中路
+
+name = { zh = "汉中路", en = "Hanzhong Road" }
+location = { lat = 31.2425517, lon = 121.4543465 }
+location_source = "osm"
+osm = "way/551376257"

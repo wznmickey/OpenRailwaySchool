@@ -1,0 +1,6 @@
+# station shmetro/dongfanglvzhou · 东方绿舟
+
+name = { zh = "东方绿舟", en = "Oriental Land" }
+location = { lat = 31.1005043, lon = 121.0148951 }
+location_source = "osm"
+osm = "node/5308115519"

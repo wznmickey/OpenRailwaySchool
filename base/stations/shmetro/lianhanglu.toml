@@ -1,0 +1,6 @@
+# station shmetro/lianhanglu · 联航路
+
+name = { zh = "联航路", en = "Lianhang Road" }
+location = { lat = 31.0756303, lon = 121.5062085 }
+location_source = "osm"
+osm = "way/169043150"

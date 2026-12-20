@@ -1,0 +1,6 @@
+# station shmetro/hongbaoshilu · 红宝石路
+
+name = { zh = "红宝石路", en = "Hongbaoshi Road" }
+location = { lat = 31.2005785, lon = 121.3935935 }
+location_source = "osm"
+osm = "way/900800817"

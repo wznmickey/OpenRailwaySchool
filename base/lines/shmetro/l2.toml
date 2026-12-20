@@ -1,0 +1,55 @@
+# line shmetro/l2 · 2号线
+
+name = { zh = "2号线", en = "Line 2" }
+number = "2"
+color = "#97D700"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第二运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/pudong1hao2haohangzhanlou",
+  "shmetro/haitiansanlu",
+  "shmetro/yuandongdadao",
+  "shmetro/lingkonglu",
+  "shmetro/chuansha",
+  "shmetro/huaxiadonglu",
+  "shmetro/chuangxinzhonglu",
+  "shmetro/tangzhen",
+  "shmetro/guanglanlu",
+  "shmetro/jinkelu",
+  "shmetro/zhangjianggaoke",
+  "shmetro/longyanglu",
+  "shmetro/shijigongyuan",
+  "shmetro/shanghaikejiguan",
+  "shmetro/shijidadao",
+  "shmetro/pudongnanlu",
+  "shmetro/lujiazui",
+  "shmetro/nanjingdonglu",
+  "shmetro/renminguangchang",
+  "shmetro/nanjingxilu",
+  "shmetro/jingansi",
+  "shmetro/jiangsulu",
+  "shmetro/zhongshangongyuan",
+  "shmetro/loushanguanlu",
+  "shmetro/weininglu",
+  "shmetro/beixinjing",
+  "shmetro/songhonglu",
+  "shmetro/hongqiao2haohangzhanlou",
+  "shmetro/hongqiaohuochezhan",
+  "shmetro/guojiahuizhanzhongxin",
+  "shmetro/panxianglu-guojiakuaijixueyuan",
+]
+
+[[bindings]]
+target = "osm:relation/5611325"
+name = "2号线：浦东1号2号航站楼 → 蟠祥路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/5611326"
+name = "2号线：蟠祥路 → 浦东1号2号航站楼"
+role = "track"

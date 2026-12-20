@@ -1,0 +1,6 @@
+# station shmetro/caobaolu · 漕宝路
+
+name = { zh = "漕宝路", en = "Caobao Road" }
+location = { lat = 31.1704329, lon = 121.4291103 }
+location_source = "osm"
+osm = "node/5312024931"

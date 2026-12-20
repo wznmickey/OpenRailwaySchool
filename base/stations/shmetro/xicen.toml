@@ -1,0 +1,6 @@
+# station shmetro/xicen · 西岑
+
+name = { zh = "西岑", en = "Xicen" }
+location = { lat = 31.0726117, lon = 120.9598944 }
+location_source = "osm"
+osm = "node/12241806356"

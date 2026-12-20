@@ -1,0 +1,6 @@
+# station shmetro/jinhailu · 金海路
+
+name = { zh = "金海路", en = "Jinhai Road" }
+location = { lat = 31.2661403, lon = 121.6351423 }
+location_source = "osm"
+osm = "node/5313859994"

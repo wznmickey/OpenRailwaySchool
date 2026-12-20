@@ -1,0 +1,6 @@
+# station shmetro/heshahangcheng · 鹤沙航城
+
+name = { zh = "鹤沙航城", en = "Heshahangcheng" }
+location = { lat = 31.0800591, lon = 121.6070663 }
+location_source = "osm"
+osm = "way/460592061"

@@ -1,0 +1,6 @@
+# station shmetro/panxianglu-guojiakuaijixueyuan · 蟠祥路・国家会计学院
+
+name = { zh = "蟠祥路・国家会计学院", en = "Panxiang Road·Shanghai National Accounting Institute" }
+location = { lat = 31.1834815, lon = 121.2817657 }
+location_source = "osm"
+osm = "node/13206611315"

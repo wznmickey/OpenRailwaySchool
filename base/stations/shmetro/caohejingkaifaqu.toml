@@ -1,0 +1,6 @@
+# station shmetro/caohejingkaifaqu · 漕河泾开发区
+
+name = { zh = "漕河泾开发区", en = "Caohejing Hi-Tech Park" }
+location = { lat = 31.1724448, lon = 121.3930551 }
+location_source = "osm"
+osm = "way/1350825377"

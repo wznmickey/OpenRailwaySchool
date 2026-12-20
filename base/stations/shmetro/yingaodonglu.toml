@@ -1,0 +1,6 @@
+# station shmetro/yingaodonglu · 殷高东路
+
+name = { zh = "殷高东路", en = "East Yingao Road" }
+location = { lat = 31.3238015, lon = 121.5024309 }
+location_source = "osm"
+osm = "node/5306444974"

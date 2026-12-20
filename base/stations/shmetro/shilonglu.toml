@@ -1,0 +1,6 @@
+# station shmetro/shilonglu · 石龙路
+
+name = { zh = "石龙路", en = "Shilong Road" }
+location = { lat = 31.1598584, lon = 121.4386219 }
+location_source = "osm"
+osm = "way/95222724"

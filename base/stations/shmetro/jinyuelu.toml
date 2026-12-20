@@ -1,0 +1,6 @@
+# station shmetro/jinyuelu · 金粤路
+
+name = { zh = "金粤路", en = "Jinyue Road" }
+location = { lat = 31.2443209, lon = 121.6247466 }
+location_source = "osm"
+osm = "node/9382102244"

@@ -1,0 +1,6 @@
+# station shmetro/zhenxinxincun · 真新新村
+
+name = { zh = "真新新村", en = "Zhenxin Xincun" }
+location = { lat = 31.2572465, lon = 121.3674467 }
+location_source = "osm"
+osm = "node/9381805998"

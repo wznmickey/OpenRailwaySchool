@@ -1,0 +1,6 @@
+# station shmetro/yililu · 伊犁路
+
+name = { zh = "伊犁路", en = "Yili Road" }
+location = { lat = 31.2011073, lon = 121.3980259 }
+location_source = "osm"
+osm = "node/5306444956"

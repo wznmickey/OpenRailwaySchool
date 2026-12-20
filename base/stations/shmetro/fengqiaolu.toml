@@ -1,0 +1,6 @@
+# station shmetro/fengqiaolu · 枫桥路
+
+name = { zh = "枫桥路", en = "Fengqiao Road" }
+location = { lat = 31.2443442, lon = 121.4057154 }
+location_source = "osm"
+osm = "node/622194147"

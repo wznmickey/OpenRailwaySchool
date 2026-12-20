@@ -1,0 +1,6 @@
+# station shmetro/dashijie · 大世界
+
+name = { zh = "大世界", en = "Dashijie" }
+location = { lat = 31.2286365, lon = 121.4751877 }
+location_source = "osm"
+osm = "node/9381954263"

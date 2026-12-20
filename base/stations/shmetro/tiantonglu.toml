@@ -1,0 +1,6 @@
+# station shmetro/tiantonglu · 天潼路
+
+name = { zh = "天潼路", en = "Tiantong Road" }
+location = { lat = 31.2457831, lon = 121.4779624 }
+location_source = "osm"
+osm = "node/11201862443"

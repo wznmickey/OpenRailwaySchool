@@ -1,0 +1,6 @@
+# station shmetro/tongchuanlu · 铜川路
+
+name = { zh = "铜川路", en = "Tongchuan Road" }
+location = { lat = 31.2525788, lon = 121.3922945 }
+location_source = "osm"
+osm = "node/9381801902"

@@ -1,0 +1,6 @@
+# station shmetro/haitiansanlu · 海天三路
+
+name = { zh = "海天三路", en = "Haitiansan Road" }
+location = { lat = 31.170532, lon = 121.7926207 }
+location_source = "osm"
+osm = "way/108731268"

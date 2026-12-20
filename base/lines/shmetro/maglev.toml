@@ -1,0 +1,26 @@
+# line shmetro/maglev · 上海磁浮示范运营线
+
+name = { zh = "上海磁浮示范运营线", en = "Shanghai Maglev Line" }
+number = "磁浮"
+color = "#009090"
+text_color = "#FFFFFF"
+mode = "maglev"
+status = "operating"
+operator = "Shanghai Maglev Transportation"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/longyanglu",
+  "shmetro/pudong1hao2haohangzhanlou",
+]
+
+[[bindings]]
+target = "osm:relation/443258"
+name = "磁浮线：龙阳路 -> 浦东1号2号航站楼"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/9786758"
+name = "磁浮线：浦东1号2号航站楼 -> 龙阳路"
+role = "track"

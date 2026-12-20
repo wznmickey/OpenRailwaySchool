@@ -1,0 +1,6 @@
+# station shmetro/beixinjing · 北新泾
+
+name = { zh = "北新泾", en = "Beixinjing" }
+location = { lat = 31.2183955, lon = 121.3690974 }
+location_source = "osm"
+osm = "node/471091952"

@@ -1,0 +1,6 @@
+# station shmetro/baoyanglu · 宝杨路
+
+name = { zh = "宝杨路", en = "Baoyang Road" }
+location = { lat = 31.397224, lon = 121.4750613 }
+location_source = "osm"
+osm = "way/97653687"

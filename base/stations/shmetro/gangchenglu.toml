@@ -1,0 +1,6 @@
+# station shmetro/gangchenglu · 港城路
+
+name = { zh = "港城路", en = "Gangcheng Road" }
+location = { lat = 31.3552417, lon = 121.5707186 }
+location_source = "osm"
+osm = "way/136084475"

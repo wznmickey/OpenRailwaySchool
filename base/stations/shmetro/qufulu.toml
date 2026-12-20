@@ -1,0 +1,6 @@
+# station shmetro/qufulu · 曲阜路
+
+name = { zh = "曲阜路", en = "Qufu Road" }
+location = { lat = 31.244194, lon = 121.4669569 }
+location_source = "osm"
+osm = "node/5306355599"

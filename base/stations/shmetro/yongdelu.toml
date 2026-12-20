@@ -1,0 +1,6 @@
+# station shmetro/yongdelu · 永德路
+
+name = { zh = "永德路", en = "Yongde Road" }
+location = { lat = 31.041227, lon = 121.4385487 }
+location_source = "osm"
+osm = "way/900800802"

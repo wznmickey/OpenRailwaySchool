@@ -1,0 +1,6 @@
+# station shmetro/lexiulu · 乐秀路
+
+name = { zh = "乐秀路", en = "Lexiu Road" }
+location = { lat = 31.2672762, lon = 121.3092454 }
+location_source = "osm"
+osm = "node/9381681214"

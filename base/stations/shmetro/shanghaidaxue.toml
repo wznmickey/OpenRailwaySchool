@@ -1,0 +1,6 @@
+# station shmetro/shanghaidaxue · 上海大学
+
+name = { zh = "上海大学", en = "Shanghai University" }
+location = { lat = 31.3223633, lon = 121.3839347 }
+location_source = "osm"
+osm = "node/12303959813"

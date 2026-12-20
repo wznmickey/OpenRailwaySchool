@@ -1,0 +1,6 @@
+# station shmetro/daduhelu · 大渡河路
+
+name = { zh = "大渡河路", en = "Daduhe Road" }
+location = { lat = 31.2346971, lon = 121.3913029 }
+location_source = "osm"
+osm = "way/900800820"

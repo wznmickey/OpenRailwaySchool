@@ -1,0 +1,6 @@
+# station shmetro/fangdianlu · 芳甸路
+
+name = { zh = "芳甸路", en = "Fangdian Road" }
+location = { lat = 31.2343994, lon = 121.5544198 }
+location_source = "osm"
+osm = "node/5308162429"

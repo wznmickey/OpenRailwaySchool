@@ -1,0 +1,6 @@
+# station shmetro/huijinlu · 汇金路
+
+name = { zh = "汇金路", en = "Huijin Road" }
+location = { lat = 31.1631754, lon = 121.1474612 }
+location_source = "osm"
+osm = "node/5308116324"

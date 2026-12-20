@@ -1,0 +1,6 @@
+# station shmetro/qingpuxincheng · 青浦新城
+
+name = { zh = "青浦新城", en = "Qingpu Xincheng" }
+location = { lat = 31.1607843, lon = 121.1210999 }
+location_source = "osm"
+osm = "node/5308116323"

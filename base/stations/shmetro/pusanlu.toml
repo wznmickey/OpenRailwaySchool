@@ -1,0 +1,6 @@
+# station shmetro/pusanlu · 浦三路
+
+name = { zh = "浦三路", en = "Pusan Road" }
+location = { lat = 31.1531902, lon = 121.5350543 }
+location_source = "osm"
+osm = "node/2448270625"

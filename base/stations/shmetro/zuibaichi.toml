@@ -1,0 +1,6 @@
+# station shmetro/zuibaichi · 醉白池
+
+name = { zh = "醉白池", en = "Zuibaichi Park" }
+location = { lat = 31.0028512, lon = 121.2244749 }
+location_source = "osm"
+osm = "node/5306402940"

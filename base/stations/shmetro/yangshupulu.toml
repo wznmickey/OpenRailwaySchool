@@ -1,0 +1,6 @@
+# station shmetro/yangshupulu · 杨树浦路
+
+name = { zh = "杨树浦路", en = "Yangshupu Road" }
+location = { lat = 31.2541829, lon = 121.5125161 }
+location_source = "osm"
+osm = "way/513237663"

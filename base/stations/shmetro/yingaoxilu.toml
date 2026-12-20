@@ -1,0 +1,6 @@
+# station shmetro/yingaoxilu · 殷高西路
+
+name = { zh = "殷高西路", en = "West Yin'gao Road" }
+location = { lat = 31.3219502, lon = 121.4804318 }
+location_source = "osm"
+osm = "way/97666199"

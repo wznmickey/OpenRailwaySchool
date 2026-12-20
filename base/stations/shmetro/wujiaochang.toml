@@ -1,0 +1,6 @@
+# station shmetro/wujiaochang · 五角场
+
+name = { zh = "五角场", en = "Wujiaochang" }
+location = { lat = 31.2997402, lon = 121.5100685 }
+location_source = "osm"
+osm = "node/5306444971"

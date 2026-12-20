@@ -1,0 +1,6 @@
+# station shmetro/wenshuilu · 汶水路
+
+name = { zh = "汶水路", en = "Wenshui Road" }
+location = { lat = 31.2945322, lon = 121.4455881 }
+location_source = "osm"
+osm = "node/4559664371"

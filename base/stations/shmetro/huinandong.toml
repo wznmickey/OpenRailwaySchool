@@ -1,0 +1,6 @@
+# station shmetro/huinandong · 惠南东
+
+name = { zh = "惠南东", en = "East Huinan" }
+location = { lat = 31.0286244, lon = 121.7895151 }
+location_source = "osm"
+osm = "way/460584075"

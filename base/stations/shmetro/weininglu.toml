@@ -1,0 +1,6 @@
+# station shmetro/weininglu · 威宁路
+
+name = { zh = "威宁路", en = "Weining Road" }
+location = { lat = 31.2167836, lon = 121.3826767 }
+location_source = "osm"
+osm = "node/4520492882"

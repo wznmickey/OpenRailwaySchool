@@ -1,0 +1,6 @@
+# station shmetro/yuanjianglu · 元江路
+
+name = { zh = "元江路", en = "Yuanjiang Road" }
+location = { lat = 31.0647763, lon = 121.427266 }
+location_source = "osm"
+osm = "way/900800803"

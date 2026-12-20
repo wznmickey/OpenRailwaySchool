@@ -1,0 +1,6 @@
+# station shmetro/zhujiajiao · 朱家角
+
+name = { zh = "朱家角", en = "Zhujiajiao" }
+location = { lat = 31.1024894, lon = 121.0444783 }
+location_source = "osm"
+osm = "node/5308115520"

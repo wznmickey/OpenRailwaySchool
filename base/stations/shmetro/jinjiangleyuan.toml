@@ -1,0 +1,6 @@
+# station shmetro/jinjiangleyuan · 锦江乐园
+
+name = { zh = "锦江乐园", en = "Jinjiang Park" }
+location = { lat = 31.1440689, lon = 121.4095153 }
+location_source = "osm"
+osm = "node/4559664184"

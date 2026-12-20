@@ -1,0 +1,6 @@
+# station shmetro/zhenpinglu · 镇坪路
+
+name = { zh = "镇坪路", en = "Zhenping Road" }
+location = { lat = 31.2485315, lon = 121.4270796 }
+location_source = "osm"
+osm = "way/481992278"

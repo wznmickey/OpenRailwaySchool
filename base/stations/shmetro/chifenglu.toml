@@ -1,0 +1,6 @@
+# station shmetro/chifenglu · 赤峰路
+
+name = { zh = "赤峰路", en = "Chifeng Road" }
+location = { lat = 31.2831792, lon = 121.4779161 }
+location_source = "osm"
+osm = "way/97671076"

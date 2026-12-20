@@ -1,0 +1,6 @@
+# station shmetro/huangyanglu · 黄杨路
+
+name = { zh = "黄杨路", en = "Huangyang Road" }
+location = { lat = 31.2359808, lon = 121.5862834 }
+location_source = "osm"
+osm = "node/9382067085"

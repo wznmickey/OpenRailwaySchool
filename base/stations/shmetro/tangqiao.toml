@@ -1,0 +1,6 @@
+# station shmetro/tangqiao · 塘桥
+
+name = { zh = "塘桥", en = "Tangqiao" }
+location = { lat = 31.2118426, lon = 121.514395 }
+location_source = "osm"
+osm = "way/513247381"

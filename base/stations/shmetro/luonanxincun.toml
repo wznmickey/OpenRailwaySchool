@@ -1,0 +1,6 @@
+# station shmetro/luonanxincun · 罗南新村
+
+name = { zh = "罗南新村", en = "Luonan Xincun" }
+location = { lat = 31.3905792, lon = 121.3527972 }
+location_source = "osm"
+osm = "way/106060199"

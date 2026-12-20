@@ -1,0 +1,6 @@
+# station shmetro/gucungongyuan · 顾村公园
+
+name = { zh = "顾村公园", en = "Gucun Park" }
+location = { lat = 31.3451773, lon = 121.3698399 }
+location_source = "osm"
+osm = "node/8663954080"

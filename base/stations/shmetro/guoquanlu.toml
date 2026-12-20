@@ -1,0 +1,6 @@
+# station shmetro/guoquanlu · 国权路
+
+name = { zh = "国权路", en = "Guoquan Road" }
+location = { lat = 31.2912405, lon = 121.5068632 }
+location_source = "osm"
+osm = "node/9381616131"

@@ -1,0 +1,6 @@
+# station shmetro/songfalu · 淞发路
+
+name = { zh = "淞发路", en = "Songfa Road" }
+location = { lat = 31.3471701, lon = 121.4959577 }
+location_source = "osm"
+osm = "way/406423633"

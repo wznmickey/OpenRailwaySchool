@@ -1,0 +1,6 @@
+# station shmetro/shanghaitushuguan · 上海图书馆
+
+name = { zh = "上海图书馆", en = "Shanghai Library" }
+location = { lat = 31.2100122, lon = 121.4396546 }
+location_source = "osm"
+osm = "node/5306444960"

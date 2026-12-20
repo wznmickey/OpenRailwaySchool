@@ -1,0 +1,6 @@
+# station shmetro/hongmeilu · 虹梅路
+
+name = { zh = "虹梅路", en = "Hongmei Road" }
+location = { lat = 31.1622429, lon = 121.3926923 }
+location_source = "osm"
+osm = "node/5306464706"

@@ -1,0 +1,6 @@
+# station shmetro/jiadingxincheng · 嘉定新城
+
+name = { zh = "嘉定新城", en = "Jiading Xincheng" }
+location = { lat = 31.3320802, lon = 121.2498245 }
+location_source = "osm"
+osm = "way/101892341"

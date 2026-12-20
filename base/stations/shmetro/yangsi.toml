@@ -1,0 +1,6 @@
+# station shmetro/yangsi · 杨思
+
+name = { zh = "杨思", en = "Yangsi" }
+location = { lat = 31.1630199, lon = 121.4890118 }
+location_source = "osm"
+osm = "node/5306355593"

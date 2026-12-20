@@ -1,0 +1,6 @@
+# station shmetro/hongqiaohuochezhan · 虹桥火车站
+
+name = { zh = "虹桥火车站", en = "Hongqiao Railway Station" }
+location = { lat = 31.1961358, lon = 121.3137463 }
+location_source = "osm"
+osm = "node/5313309145"

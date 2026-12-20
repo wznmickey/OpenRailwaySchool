@@ -1,0 +1,6 @@
+# station shmetro/caolu · 曹路
+
+name = { zh = "曹路", en = "Caolu" }
+location = { lat = 31.273409, lon = 121.6784911 }
+location_source = "osm"
+osm = "node/5308162422"

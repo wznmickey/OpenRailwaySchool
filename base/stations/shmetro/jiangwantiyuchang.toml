@@ -1,0 +1,6 @@
+# station shmetro/jiangwantiyuchang · 江湾体育场
+
+name = { zh = "江湾体育场", en = "Jiangwan Stadium" }
+location = { lat = 31.3050228, lon = 121.5099408 }
+location_source = "osm"
+osm = "node/5306444972"

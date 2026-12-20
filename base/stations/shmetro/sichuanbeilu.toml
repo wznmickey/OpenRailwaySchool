@@ -1,0 +1,6 @@
+# station shmetro/sichuanbeilu · 四川北路
+
+name = { zh = "四川北路", en = "North Sichuan Road" }
+location = { lat = 31.2537236, lon = 121.4794725 }
+location_source = "osm"
+osm = "node/5306444967"

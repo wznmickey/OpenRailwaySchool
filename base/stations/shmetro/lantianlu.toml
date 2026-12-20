@@ -1,0 +1,6 @@
+# station shmetro/lantianlu · 蓝天路
+
+name = { zh = "蓝天路", en = "Lantian Road" }
+location = { lat = 31.2429529, lon = 121.5738977 }
+location_source = "osm"
+osm = "node/9382079661"

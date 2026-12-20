@@ -1,0 +1,6 @@
+# station shmetro/shanghaisaichechang · 上海赛车场
+
+name = { zh = "上海赛车场", en = "Shanghai Circuit" }
+location = { lat = 31.3338544, lon = 121.2216603 }
+location_source = "osm"
+osm = "node/14251151025"

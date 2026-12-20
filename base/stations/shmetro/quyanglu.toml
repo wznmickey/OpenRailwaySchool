@@ -1,0 +1,6 @@
+# station shmetro/quyanglu · 曲阳路
+
+name = { zh = "曲阳路", en = "Quyang Road" }
+location = { lat = 31.278536, lon = 121.4857918 }
+location_source = "osm"
+osm = "node/5306355602"

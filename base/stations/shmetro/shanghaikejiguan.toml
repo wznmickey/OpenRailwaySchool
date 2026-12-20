@@ -1,0 +1,6 @@
+# station shmetro/shanghaikejiguan · 上海科技馆
+
+name = { zh = "上海科技馆", en = "Shanghai Science & Technology Museum" }
+location = { lat = 31.2218914, lon = 121.5386617 }
+location_source = "osm"
+osm = "node/471016943"

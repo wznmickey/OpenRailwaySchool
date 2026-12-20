@@ -1,0 +1,6 @@
+# station shmetro/xincunlu · 新村路
+
+name = { zh = "新村路", en = "Xincun Road" }
+location = { lat = 31.2652861, lon = 121.4182 }
+location_source = "osm"
+osm = "way/481992276"

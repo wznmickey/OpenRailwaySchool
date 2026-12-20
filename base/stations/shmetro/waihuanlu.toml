@@ -1,0 +1,6 @@
+# station shmetro/waihuanlu · 外环路
+
+name = { zh = "外环路", en = "Waihuanlu" }
+location = { lat = 31.1228126, lon = 121.3883624 }
+location_source = "osm"
+osm = "node/12913835981"

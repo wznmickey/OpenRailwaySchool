@@ -1,0 +1,6 @@
+# station shmetro/jinhaihu · 金海湖
+
+name = { zh = "金海湖", en = "Jinhai Lake" }
+location = { lat = 30.9310921, lon = 121.4877239 }
+location_source = "osm"
+osm = "node/13599793952"

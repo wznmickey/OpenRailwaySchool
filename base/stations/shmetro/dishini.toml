@@ -1,0 +1,6 @@
+# station shmetro/dishini · 迪士尼
+
+name = { zh = "迪士尼", en = "Disney Resort" }
+location = { lat = 31.1434348, lon = 121.6637253 }
+location_source = "osm"
+osm = "way/328426738"

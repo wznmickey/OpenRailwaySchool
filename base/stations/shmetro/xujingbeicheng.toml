@@ -1,0 +1,6 @@
+# station shmetro/xujingbeicheng · 徐泾北城
+
+name = { zh = "徐泾北城", en = "Xujingbeicheng" }
+location = { lat = 31.1774592, lon = 121.2373249 }
+location_source = "osm"
+osm = "way/1356628705"

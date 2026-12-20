@@ -1,0 +1,6 @@
+# station shmetro/caoyanglu · 曹杨路
+
+name = { zh = "曹杨路", en = "Caoyang Road" }
+location = { lat = 31.2416559, lon = 121.4170297 }
+location_source = "osm"
+osm = "node/9381885716"

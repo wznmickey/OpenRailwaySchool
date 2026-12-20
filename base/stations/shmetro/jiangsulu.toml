@@ -1,0 +1,6 @@
+# station shmetro/jiangsulu · 江苏路
+
+name = { zh = "江苏路", en = "Jiangsu Road" }
+location = { lat = 31.2214433, lon = 121.427011 }
+location_source = "osm"
+osm = "node/11216978072"

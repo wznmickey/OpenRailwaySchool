@@ -1,0 +1,6 @@
+# station shmetro/jinjinglu · 金京路
+
+name = { zh = "金京路", en = "Jinjing Road" }
+location = { lat = 31.2818724, lon = 121.6107908 }
+location_source = "osm"
+osm = "node/5306468324"

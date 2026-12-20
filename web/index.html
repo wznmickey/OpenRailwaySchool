@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>上海高校铁路 · 真实地图</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header id="topbar">
+    <button id="toggle-sidebar" class="icon-btn" title="侧栏">☰</button>
+    <h1 id="title">上海高校铁路</h1>
+    <div class="spacer"></div>
+    <div id="mode-switch" class="seg" role="group" aria-label="模式">
+      <button data-mode="view" class="active">浏览</button>
+      <button data-mode="edit">编辑</button>
+    </div>
+    <button id="btn-diagnostics" class="btn" title="数据校验结果">校验 <span id="diag-count" class="badge">0</span></button>
+    <button id="btn-changes" class="btn" title="未保存/已保存的修改">修改 <span id="dirty-count" class="badge">0</span></button>
+    <button id="btn-download" class="btn" title="下载配置文件">下载</button>
+  </header>
+
+  <div id="layout">
+    <aside id="sidebar">
+      <nav class="tabs" role="tablist">
+        <button data-tab="lines" class="active">线路</button>
+        <button data-tab="stations">车站</button>
+        <button data-tab="real">真实线网</button>
+      </nav>
+
+      <section data-pane="lines" class="pane active">
+        <div class="row">
+          <input id="line-search" type="search" placeholder="筛选线路…">
+        </div>
+        <div class="row chips" id="status-filter"></div>
+        <div class="row chips" id="org-filter"></div>
+        <div class="row small">
+          <button class="link" id="lines-all">全选</button> ·
+          <button class="link" id="lines-none">全不选</button> ·
+          <label><input type="checkbox" id="show-transfers" checked> 虚拟换乘</label> ·
+          <label><input type="checkbox" id="show-labels" checked> 站名</label>
+        </div>
+        <div id="line-list" class="list"></div>
+        <div class="row edit-only">
+          <button class="btn primary" id="new-line">＋ 新建线路</button>
+        </div>
+      </section>
+
+      <section data-pane="stations" class="pane">
+        <div class="row">
+          <input id="station-search" type="search" placeholder="搜索车站（中文/拼音 id）…">
+        </div>
+        <div id="station-list" class="list"></div>
+        <div class="row edit-only">
+          <button class="btn primary" id="new-station">＋ 在地图上新建车站</button>
+        </div>
+      </section>
+
+      <section data-pane="real" class="pane">
+        <p class="hint">上海地铁已作为「主体框架」线路载入（线路页可筛选）。这里是 OpenStreetMap 原始数据图层，用于对照和绑定；首次加载需联网，之后由后端缓存。</p>
+        <div class="row">
+          <label><input type="checkbox" id="real-metro"> OSM 原始地铁图层（对照；含在建、有轨电车、机场捷运）</label>
+        </div>
+        <div class="row">
+          <label><input type="checkbox" id="real-rail"> 国家铁路</label>
+        </div>
+        <div class="row">
+          <label><input type="checkbox" id="real-orm"> OpenRailwayMap 瓦片叠加</label>
+        </div>
+        <div class="row small">
+          <button class="link" id="real-refresh">重新从 OSM 下载</button>
+          <span id="real-status" class="muted"></span>
+        </div>
+        <div id="real-line-list" class="list"></div>
+      </section>
+    </aside>
+
+    <main id="map"></main>
+
+    <aside id="inspector" hidden>
+      <div class="inspector-head">
+        <div id="insp-title"></div>
+        <button class="icon-btn" id="insp-close" title="关闭">✕</button>
+      </div>
+      <div id="insp-body"></div>
+    </aside>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="mode-banner" hidden></div>
+
+  <dialog id="modal">
+    <form method="dialog" id="modal-form">
+      <h2 id="modal-title"></h2>
+      <div id="modal-body"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </form>
+  </dialog>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

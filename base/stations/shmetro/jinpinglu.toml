@@ -1,0 +1,6 @@
+# station shmetro/jinpinglu · 金平路
+
+name = { zh = "金平路", en = "Jinping Road" }
+location = { lat = 31.0132016, lon = 121.4054914 }
+location_source = "osm"
+osm = "way/424525871"

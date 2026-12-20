@@ -1,0 +1,6 @@
+# station shmetro/taopuxincun · 桃浦新村
+
+name = { zh = "桃浦新村", en = "Taopu Xincun" }
+location = { lat = 31.2834828, lon = 121.3450707 }
+location_source = "osm"
+osm = "node/622580357"

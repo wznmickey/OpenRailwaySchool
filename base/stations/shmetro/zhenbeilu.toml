@@ -1,0 +1,6 @@
+# station shmetro/zhenbeilu · 真北路
+
+name = { zh = "真北路", en = "Zhenbei Road" }
+location = { lat = 31.2340365, lon = 121.3775593 }
+location_source = "osm"
+osm = "node/5306477809"

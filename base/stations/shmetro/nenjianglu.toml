@@ -1,0 +1,6 @@
+# station shmetro/nenjianglu · 嫩江路
+
+name = { zh = "嫩江路", en = "Nenjiang Road" }
+location = { lat = 31.316777, lon = 121.5274809 }
+location_source = "osm"
+osm = "way/1383725119"

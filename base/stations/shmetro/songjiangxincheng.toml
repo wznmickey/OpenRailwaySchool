@@ -1,0 +1,6 @@
+# station shmetro/songjiangxincheng · 松江新城
+
+name = { zh = "松江新城", en = "Songjiang Xincheng" }
+location = { lat = 31.0322111, lon = 121.2262586 }
+location_source = "osm"
+osm = "node/5306402942"

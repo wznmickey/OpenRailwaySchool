@@ -1,0 +1,6 @@
+# station shmetro/guanglanlu · 广兰路
+
+name = { zh = "广兰路", en = "Guanglan Road" }
+location = { lat = 31.2131129, lon = 121.616873 }
+location_source = "osm"
+osm = "node/605025081"

@@ -1,0 +1,6 @@
+# station shmetro/zhongshangongyuan · 中山公园
+
+name = { zh = "中山公园", en = "Zhongshan Park" }
+location = { lat = 31.2200642, lon = 121.4115608 }
+location_source = "osm"
+osm = "node/4520492425"

@@ -1,0 +1,6 @@
+# station shmetro/jiashanlu · 嘉善路
+
+name = { zh = "嘉善路", en = "Jiashan Road" }
+location = { lat = 31.2046319, lon = 121.456367 }
+location_source = "osm"
+osm = "node/5306402951"

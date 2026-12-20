@@ -1,0 +1,56 @@
+# line shmetro/l12 · 12号线
+
+name = { zh = "12号线", en = "Line 12" }
+number = "12"
+color = "#007B5F"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第四运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/qishenlu",
+  "shmetro/hongshenlu",
+  "shmetro/gudailu",
+  "shmetro/donglanlu",
+  "shmetro/hongmeilu",
+  "shmetro/hongcaolu",
+  "shmetro/guilingongyuan",
+  "shmetro/caobaolu",
+  "shmetro/longcaolu",
+  "shmetro/longhua",
+  "shmetro/longhuazhonglu",
+  "shmetro/damuqiaolu",
+  "shmetro/jiashanlu",
+  "shmetro/shanxinanlu",
+  "shmetro/nanjingxilu",
+  "shmetro/hanzhonglu",
+  "shmetro/qufulu",
+  "shmetro/tiantonglu",
+  "shmetro/guojikeyunzhongxin",
+  "shmetro/tilanqiao",
+  "shmetro/dalianlu",
+  "shmetro/jiangpugongyuan",
+  "shmetro/ningguolu",
+  "shmetro/longchanglu",
+  "shmetro/aiguolu",
+  "shmetro/fuxingdao",
+  "shmetro/donglulu",
+  "shmetro/jufenglu",
+  "shmetro/yanggaobeilu",
+  "shmetro/jinjinglu",
+  "shmetro/shenjianglu",
+  "shmetro/jinhailu",
+]
+
+[[bindings]]
+target = "osm:relation/5498699"
+name = "12号线：七莘路 → 金海路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7451886"
+name = "12号线：金海路 → 七莘路"
+role = "track"

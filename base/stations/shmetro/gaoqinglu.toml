@@ -1,0 +1,6 @@
+# station shmetro/gaoqinglu · 高青路
+
+name = { zh = "高青路", en = "Gaoqing Road" }
+location = { lat = 31.1614947, lon = 121.5113016 }
+location_source = "osm"
+osm = "node/5306536048"

@@ -1,0 +1,6 @@
+# station shmetro/minleilu · 民雷路
+
+name = { zh = "民雷路", en = "Minlei Road" }
+location = { lat = 31.2704573, lon = 121.663802 }
+location_source = "osm"
+osm = "node/5308162423"

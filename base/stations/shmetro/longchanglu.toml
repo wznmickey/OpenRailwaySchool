@@ -1,0 +1,6 @@
+# station shmetro/longchanglu · 隆昌路
+
+name = { zh = "隆昌路", en = "Longchang Road" }
+location = { lat = 31.2776265, lon = 121.5407047 }
+location_source = "osm"
+osm = "node/5306464718"

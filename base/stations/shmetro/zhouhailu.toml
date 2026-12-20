@@ -1,0 +1,6 @@
+# station shmetro/zhouhailu · 洲海路
+
+name = { zh = "洲海路", en = "Zhouhai Road" }
+location = { lat = 31.3143994, lon = 121.585197 }
+location_source = "osm"
+osm = "way/146701289"

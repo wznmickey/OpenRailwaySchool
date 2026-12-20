@@ -1,0 +1,6 @@
+# station shmetro/lingangdadao · 临港大道
+
+name = { zh = "临港大道", en = "Lingang Avenue" }
+location = { lat = 30.925954, lon = 121.9065641 }
+location_source = "osm"
+osm = "node/4562133847"

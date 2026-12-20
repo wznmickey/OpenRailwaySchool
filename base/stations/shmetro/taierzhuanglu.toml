@@ -1,0 +1,6 @@
+# station shmetro/taierzhuanglu · 台儿庄路
+
+name = { zh = "台儿庄路", en = "Taierzhuang Road" }
+location = { lat = 31.2544453, lon = 121.5931398 }
+location_source = "osm"
+osm = "node/5308162427"

@@ -1,0 +1,6 @@
+# station shmetro/changjiangxilu · 长江西路
+
+name = { zh = "长江西路" }
+location = { lat = 31.3481133, lon = 121.4705382 }
+location_source = "osm"
+osm = "way/1354602377"

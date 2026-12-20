@@ -1,0 +1,6 @@
+# station shmetro/baiyinlu · 白银路
+
+name = { zh = "白银路", en = "Baiyin Road" }
+location = { lat = 31.3472801, lon = 121.240882 }
+location_source = "osm"
+osm = "way/101892338"

@@ -1,0 +1,6 @@
+# station shmetro/xiaotang · 萧塘
+
+name = { zh = "萧塘", en = "Xiaotang" }
+location = { lat = 30.9678558, lon = 121.4374021 }
+location_source = "osm"
+osm = "way/659499711"

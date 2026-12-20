@@ -1,0 +1,6 @@
+# station shmetro/xingzhonglu · 星中路
+
+name = { zh = "星中路", en = "Xingzhong Road" }
+location = { lat = 31.1599995, lon = 121.3640688 }
+location_source = "osm"
+osm = "way/1350825379"

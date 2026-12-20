@@ -1,0 +1,6 @@
+# station shmetro/dapuqiao · 打浦桥
+
+name = { zh = "打浦桥", en = "Dapuqiao" }
+location = { lat = 31.2082336, lon = 121.4640097 }
+location_source = "osm"
+osm = "node/5306402952"

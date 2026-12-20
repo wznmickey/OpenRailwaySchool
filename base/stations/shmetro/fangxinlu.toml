@@ -1,0 +1,6 @@
+# station shmetro/fangxinlu · 芳芯路
+
+name = { zh = "芳芯路", en = "Fangxin Road" }
+location = { lat = 31.193162, lon = 121.5550397 }
+location_source = "osm"
+osm = "node/9381124228"

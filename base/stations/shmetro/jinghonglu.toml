@@ -1,0 +1,6 @@
+# station shmetro/jinghonglu · 景洪路
+
+name = { zh = "景洪路", en = "Jinghong Road" }
+location = { lat = 31.113756, lon = 121.4359807 }
+location_source = "osm"
+osm = "way/900800808"

@@ -1,0 +1,6 @@
+# station shmetro/qihualu · 祁华路
+
+name = { zh = "祁华路", en = "Qihua Road" }
+location = { lat = 31.3241778, lon = 121.3688336 }
+location_source = "osm"
+osm = "way/481982627"

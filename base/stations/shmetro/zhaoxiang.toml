@@ -1,0 +1,6 @@
+# station shmetro/zhaoxiang · 赵巷
+
+name = { zh = "赵巷", en = "Zhaoxiang" }
+location = { lat = 31.1630876, lon = 121.1877018 }
+location_source = "osm"
+osm = "node/5308116325"

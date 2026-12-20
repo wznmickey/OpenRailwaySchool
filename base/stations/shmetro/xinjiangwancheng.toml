@@ -1,0 +1,6 @@
+# station shmetro/xinjiangwancheng · 新江湾城
+
+name = { zh = "新江湾城", en = "Xinjiangwancheng" }
+location = { lat = 31.3307804, lon = 121.5023484 }
+location_source = "osm"
+osm = "node/5306444975"

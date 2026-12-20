@@ -1,0 +1,6 @@
+# station shmetro/nanxiang · 南翔
+
+name = { zh = "南翔", en = "Nanxiang" }
+location = { lat = 31.2988523, lon = 121.3185965 }
+location_source = "osm"
+osm = "way/101892349"

@@ -1,0 +1,6 @@
+# station shmetro/changjidonglu · 昌吉东路
+
+name = { zh = "昌吉东路", en = "East Changji Road" }
+location = { lat = 31.2955477, lon = 121.1958929 }
+location_source = "osm"
+osm = "way/102774611"

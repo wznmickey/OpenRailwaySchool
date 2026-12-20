@@ -1,0 +1,6 @@
+# station shmetro/zhongtanlu · 中潭路
+
+name = { zh = "中潭路", en = "Zhongtan Road" }
+location = { lat = 31.2564321, lon = 121.436407 }
+location_source = "osm"
+osm = "way/97533050"

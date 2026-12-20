@@ -1,0 +1,6 @@
+# station shmetro/huapenglu · 华鹏路
+
+name = { zh = "华鹏路", en = "Huapeng Road" }
+location = { lat = 31.1784416, lon = 121.5222605 }
+location_source = "osm"
+osm = "way/659455440"

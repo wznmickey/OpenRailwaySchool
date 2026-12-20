@@ -1,0 +1,6 @@
+# station shmetro/hailunlu · 海伦路
+
+name = { zh = "海伦路" }
+location = { lat = 31.2609723, lon = 121.4853312 }
+location_source = "osm"
+osm = "node/13444650645"

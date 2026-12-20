@@ -1,0 +1,55 @@
+# line shmetro/l13 · 13号线
+
+name = { zh = "13号线", en = "Line 13" }
+number = "13"
+color = "#EF95CF"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第二运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/zhangjianglu",
+  "shmetro/xuelinlu",
+  "shmetro/zhongkelu",
+  "shmetro/huaxiazhonglu",
+  "shmetro/lianxilu",
+  "shmetro/chenchunlu",
+  "shmetro/beicai",
+  "shmetro/xiananlu",
+  "shmetro/huapenglu",
+  "shmetro/dongminglu",
+  "shmetro/chengshanlu",
+  "shmetro/changqinglu",
+  "shmetro/shibodadao",
+  "shmetro/shibohuibowuguan",
+  "shmetro/madanglu",
+  "shmetro/yidahuizhi-xintiandi",
+  "shmetro/huaihaizhonglu",
+  "shmetro/nanjingxilu",
+  "shmetro/ziranbowuguan",
+  "shmetro/hanzhonglu",
+  "shmetro/jiangninglu",
+  "shmetro/changshoulu",
+  "shmetro/wuninglu",
+  "shmetro/longdelu",
+  "shmetro/jinshajianglu",
+  "shmetro/daduhelu",
+  "shmetro/zhenbeilu",
+  "shmetro/qilianshannanlu",
+  "shmetro/fengzhuang",
+  "shmetro/jinshajiangxilu",
+  "shmetro/jinyunlu",
+]
+
+[[bindings]]
+target = "osm:relation/214631"
+name = "13号线：张江路 -> 金运路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/7451888"
+name = "13号线：金运路 -> 张江路"
+role = "track"

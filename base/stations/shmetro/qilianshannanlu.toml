@@ -1,0 +1,6 @@
+# station shmetro/qilianshannanlu · 祁连山南路
+
+name = { zh = "祁连山南路", en = "South Qilianshan Road" }
+location = { lat = 31.2394924, lon = 121.3626932 }
+location_source = "osm"
+osm = "node/5306477808"

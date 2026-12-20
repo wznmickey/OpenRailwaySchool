@@ -1,0 +1,22 @@
+# line shmetro/l23 · 23号线
+
+name = { zh = "23号线", en = "Line 23" }
+number = "23"
+color = "#8A8F98"
+text_color = "#000000"
+mode = "metro"
+status = "under-construction"
+note = "在建，仅收录闵行段（华宁路—吴泾）；颜色待官方公布"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/huaninglu",
+  "shmetro/jinpinglu",
+  "shmetro/dongchuanlu",
+  "shmetro/jiaodazizhulu",
+  "shmetro/zizhugaoxinqu",
+  "shmetro/huadongshifandaxue",
+  "shmetro/zilonglu",
+  "shmetro/wujing",
+]

@@ -1,0 +1,57 @@
+# line shmetro/l16 · 16号线
+
+name = { zh = "16号线", en = "Line 16" }
+number = "16"
+color = "#2CD5C4"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海磁浮交通发展有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/dishuihu",
+  "shmetro/lingangdadao",
+  "shmetro/shuyuan",
+  "shmetro/huinandong",
+  "shmetro/huinan",
+  "shmetro/yeshengdongwuyuan",
+  "shmetro/xinchang",
+  "shmetro/hangtoudong",
+  "shmetro/heshahangcheng",
+  "shmetro/zhoupudong",
+  "shmetro/luoshanlu",
+  "shmetro/huaxiazhonglu",
+  "shmetro/longyanglu",
+]
+
+[[bindings]]
+target = "osm:relation/5178631"
+name = "16号线普通车：滴水湖 -> 龙阳路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6803856"
+name = "16号线普通车：龙阳路 -> 滴水湖"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/10241348"
+name = "16号线大站车：滴水湖 -> 龙阳路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/10241349"
+name = "16号线大站车：龙阳路 -> 滴水湖"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/13618691"
+name = "16号线直达车：龙阳路 -> 滴水湖"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/13618692"
+name = "16号线直达车：滴水湖 -> 龙阳路"
+role = "track"

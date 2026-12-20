@@ -1,0 +1,6 @@
+# station shmetro/gaokexilu · 高科西路
+
+name = { zh = "高科西路", en = "West Gaoke Road" }
+location = { lat = 31.187926, lon = 121.5056683 }
+location_source = "osm"
+osm = "way/551897548"

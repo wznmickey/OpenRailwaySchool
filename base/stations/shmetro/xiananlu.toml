@@ -1,0 +1,6 @@
+# station shmetro/xiananlu · 下南路
+
+name = { zh = "下南路", en = "Xianan Road" }
+location = { lat = 31.1814746, lon = 121.5362495 }
+location_source = "osm"
+osm = "way/659455439"

@@ -1,0 +1,6 @@
+# station shmetro/huinan · 惠南
+
+name = { zh = "惠南", en = "Huinan" }
+location = { lat = 31.056003, lon = 121.7573174 }
+location_source = "osm"
+osm = "node/4562133829"

@@ -1,0 +1,6 @@
+# station shmetro/longhua · 龙华
+
+name = { zh = "龙华", en = "Longhua" }
+location = { lat = 31.1748452, lon = 121.4486885 }
+location_source = "osm"
+osm = "node/2448270613"

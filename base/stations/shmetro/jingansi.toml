@@ -1,0 +1,6 @@
+# station shmetro/jingansi · 静安寺
+
+name = { zh = "静安寺", en = "Jing'an Temple" }
+location = { lat = 31.2237595, lon = 121.4407549 }
+location_source = "osm"
+osm = "node/9381946298"

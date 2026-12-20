@@ -1,0 +1,6 @@
+# station shmetro/songyuanlu · 宋园路
+
+name = { zh = "宋园路", en = "Songyuan Road" }
+location = { lat = 31.1983438, lon = 121.4079018 }
+location_source = "osm"
+osm = "node/5306444957"

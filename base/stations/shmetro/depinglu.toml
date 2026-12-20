@@ -1,0 +1,6 @@
+# station shmetro/depinglu · 德平路
+
+name = { zh = "德平路", en = "Deping Road" }
+location = { lat = 31.2476236, lon = 121.5600894 }
+location_source = "osm"
+osm = "node/5306536055"

@@ -1,0 +1,6 @@
+# station shmetro/qianlu · 祁安路
+
+name = { zh = "祁安路", en = "Qi'an Road" }
+location = { lat = 31.2934242, lon = 121.3802641 }
+location_source = "osm"
+osm = "node/8663954081"

@@ -1,0 +1,6 @@
+# station shmetro/yaohualu · 耀华路
+
+name = { zh = "耀华路", en = "Yaohua Road" }
+location = { lat = 31.1805254, lon = 121.4903049 }
+location_source = "osm"
+osm = "way/481992286"

@@ -1,0 +1,6 @@
+# station shmetro/gudailu · 顾戴路
+
+name = { zh = "顾戴路", en = "Gudai Road" }
+location = { lat = 31.1432364, lon = 121.3874729 }
+location_source = "osm"
+osm = "node/5306464704"

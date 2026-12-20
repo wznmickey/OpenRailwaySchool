@@ -1,0 +1,6 @@
+# station shmetro/minruilu · 闵瑞路
+
+name = { zh = "闵瑞路", en = "Minrui road" }
+location = { lat = 31.0502003, lon = 121.5260673 }
+location_source = "osm"
+osm = "way/575156174"

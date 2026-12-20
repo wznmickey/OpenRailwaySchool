@@ -1,0 +1,6 @@
+# station shmetro/huangxinggongyuan · 黄兴公园
+
+name = { zh = "黄兴公园", en = "Huangxing Park" }
+location = { lat = 31.2978586, lon = 121.5288185 }
+location_source = "osm"
+osm = "node/5306355608"

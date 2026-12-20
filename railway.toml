@@ -1,0 +1,22 @@
+# Project manifest: the data is split into layers with the same layout
+# (regions/ orgs/ networks/ train-types/ stations/ lines/).
+schema = 2
+title = { zh = "上海高校铁路", en = "Shanghai University Railway" }
+default_region = "shanghai"
+upstream = "https://github.com/wznmickey/Minhang_University_Railway"
+
+# 主体框架：区域设置与真实上海地铁（由 tools/import_shmetro.py 从 OSM 生成）。
+# 默认只读；维护者用 `railway --write-all …` 修改。
+[[layers]]
+id = "base"
+path = "base"
+name = { zh = "主体框架", en = "Framework" }
+writable = false
+
+# 社区共创：学校、虚构线路与车站。独立 git 仓库，以 submodule 挂载。
+[[layers]]
+id = "community"
+path = "community"
+name = { zh = "社区共创", en = "Community" }
+writable = true
+default = true

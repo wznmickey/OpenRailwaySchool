@@ -1,0 +1,65 @@
+# line shmetro/l5 · 5号线
+
+name = { zh = "5号线", en = "Line 5" }
+number = "5"
+color = "#AC4FC6"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第一运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/fengxianxincheng",
+  "shmetro/jinhaihu",
+  "shmetro/wangyuanlu",
+  "shmetro/huanchengdonglu",
+  "shmetro/fengpudadao",
+  "shmetro/xiaotang",
+  "shmetro/xidu",
+  "shmetro/jiangchuanlu",
+  "shmetro/dongchuanlu",
+  "shmetro/jianchuanlu",
+  "shmetro/beiqiao",
+  "shmetro/zhuanqiao",
+  "shmetro/yindoulu",
+  "shmetro/chunshenlu",
+  "shmetro/xinzhuang",
+]
+
+[[routes]]
+id = "branch-1"
+stops = [
+  "shmetro/minhangkaifaqu",
+  "shmetro/wenjinglu",
+  "shmetro/huaninglu",
+  "shmetro/jinpinglu",
+  "shmetro/dongchuanlu",
+  "shmetro/jianchuanlu",
+  "shmetro/beiqiao",
+  "shmetro/zhuanqiao",
+  "shmetro/yindoulu",
+  "shmetro/chunshenlu",
+  "shmetro/xinzhuang",
+]
+
+[[bindings]]
+target = "osm:relation/214779"
+name = "5号线：闵行开发区 -> 莘庄"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6806163"
+name = "5号线：莘庄 -> 闵行开发区"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/9170631"
+name = "5号线：奉贤新城 -> 莘庄"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/9170632"
+name = "5号线：莘庄 -> 奉贤新城"
+role = "track"

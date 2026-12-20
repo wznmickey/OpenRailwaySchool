@@ -1,0 +1,6 @@
+# station shmetro/jiangwanzhen · 江湾镇
+
+name = { zh = "江湾镇", en = "Jiangwan Town" }
+location = { lat = 31.3074899, lon = 121.4805955 }
+location_source = "osm"
+osm = "node/9836022368"

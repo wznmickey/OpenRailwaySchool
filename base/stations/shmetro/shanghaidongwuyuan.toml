@@ -1,0 +1,6 @@
+# station shmetro/shanghaidongwuyuan · 上海动物园
+
+name = { zh = "上海动物园", en = "Shanghai Zoo" }
+location = { lat = 31.1920985, lon = 121.3634133 }
+location_source = "osm"
+osm = "node/5306444953"

@@ -1,0 +1,6 @@
+# station shmetro/kanghenglu · 康恒路
+
+name = { zh = "康恒路", en = "Kangheng Road" }
+location = { lat = 31.1564411, lon = 121.5492931 }
+location_source = "osm"
+osm = "node/12210717559"

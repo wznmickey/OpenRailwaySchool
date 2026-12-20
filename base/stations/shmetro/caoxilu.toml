@@ -1,0 +1,6 @@
+# station shmetro/caoxilu · 漕溪路
+
+name = { zh = "漕溪路", en = "Caoxi Road" }
+location = { lat = 31.1786074, lon = 121.4338149 }
+location_source = "osm"
+osm = "way/71799647"

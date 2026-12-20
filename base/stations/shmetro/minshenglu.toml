@@ -1,0 +1,6 @@
+# station shmetro/minshenglu · 民生路
+
+name = { zh = "民生路", en = "Minsheng Road" }
+location = { lat = 31.2370638, lon = 121.5405786 }
+location_source = "osm"
+osm = "node/9381124230"

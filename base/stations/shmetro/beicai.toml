@@ -1,0 +1,6 @@
+# station shmetro/beicai · 北蔡
+
+name = { zh = "北蔡", en = "Beicai" }
+location = { lat = 31.182163, lon = 121.5478098 }
+location_source = "osm"
+osm = "way/659455438"

@@ -1,0 +1,6 @@
+# station shmetro/jufenglu · 巨峰路
+
+name = { zh = "巨峰路", en = "Jufeng Road" }
+location = { lat = 31.2828069, lon = 121.5842349 }
+location_source = "osm"
+osm = "way/146701288"

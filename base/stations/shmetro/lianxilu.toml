@@ -1,0 +1,6 @@
+# station shmetro/lianxilu · 莲溪路
+
+name = { zh = "莲溪路", en = "Lianxi Road" }
+location = { lat = 31.1717968, lon = 121.5620774 }
+location_source = "osm"
+osm = "relation/19631195"

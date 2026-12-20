@@ -1,0 +1,6 @@
+# station shmetro/lianhualu · 莲花路
+
+name = { zh = "莲花路", en = "Lianhua Road" }
+location = { lat = 31.1328603, lon = 121.3982663 }
+location_source = "osm"
+osm = "node/4559664170"

@@ -1,0 +1,6 @@
+# station shmetro/changqinglu · 长清路
+
+name = { zh = "长清路", en = "Changqing Road" }
+location = { lat = 31.1766451, lon = 121.4817087 }
+location_source = "osm"
+osm = "way/478643154"

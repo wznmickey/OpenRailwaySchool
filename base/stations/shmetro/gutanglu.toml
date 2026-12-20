@@ -1,0 +1,6 @@
+# station shmetro/gutanglu · 顾唐路
+
+name = { zh = "顾唐路", en = "Gutang Road" }
+location = { lat = 31.2682621, lon = 121.6522724 }
+location_source = "osm"
+osm = "node/5312291904"

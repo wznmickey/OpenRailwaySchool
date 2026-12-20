@@ -1,0 +1,6 @@
+# station shmetro/wuninglu · 武宁路
+
+name = { zh = "武宁路", en = "Wuning Road" }
+location = { lat = 31.2347687, lon = 121.4264922 }
+location_source = "osm"
+osm = "node/9381916526"

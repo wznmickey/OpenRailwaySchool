@@ -1,0 +1,6 @@
+# station shmetro/dahuasanlu · 大华三路
+
+name = { zh = "大华三路", en = "Dahuasan Road" }
+location = { lat = 31.2756155, lon = 121.4185025 }
+location_source = "osm"
+osm = "way/481992275"

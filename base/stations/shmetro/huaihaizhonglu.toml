@@ -1,0 +1,6 @@
+# station shmetro/huaihaizhonglu · 淮海中路
+
+name = { zh = "淮海中路", en = "Middle Huaihai Road" }
+location = { lat = 31.2218467, lon = 121.4598334 }
+location_source = "osm"
+osm = "node/5306477816"

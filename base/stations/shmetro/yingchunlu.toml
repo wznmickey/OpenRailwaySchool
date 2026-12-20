@@ -1,0 +1,6 @@
+# station shmetro/yingchunlu · 迎春路
+
+name = { zh = "迎春路", en = "Yingchun Road" }
+location = { lat = 31.2232213, lon = 121.5467582 }
+location_source = "osm"
+osm = "node/9381124229"

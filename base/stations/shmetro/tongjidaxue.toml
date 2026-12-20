@@ -1,0 +1,6 @@
+# station shmetro/tongjidaxue · 同济大学
+
+name = { zh = "同济大学", en = "Tongji University" }
+location = { lat = 31.2844191, lon = 121.5020648 }
+location_source = "osm"
+osm = "node/5306444969"

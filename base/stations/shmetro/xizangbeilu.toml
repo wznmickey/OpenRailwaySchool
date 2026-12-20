@@ -1,0 +1,6 @@
+# station shmetro/xizangbeilu · 西藏北路
+
+name = { zh = "西藏北路", en = "North Xizang Road" }
+location = { lat = 31.265566, lon = 121.4645728 }
+location_source = "osm"
+osm = "node/5306355601"

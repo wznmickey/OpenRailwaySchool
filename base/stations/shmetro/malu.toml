@@ -1,0 +1,6 @@
+# station shmetro/malu · 马陆
+
+name = { zh = "马陆", en = "Malu" }
+location = { lat = 31.3215952, lon = 121.2723972 }
+location_source = "osm"
+osm = "way/101892359"

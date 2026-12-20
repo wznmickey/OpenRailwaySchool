@@ -1,0 +1,6 @@
+# station shmetro/huaninglu · 华宁路
+
+name = { zh = "华宁路", en = "Huaning Road" }
+location = { lat = 31.0094092, lon = 121.3905802 }
+location_source = "osm"
+osm = "way/424525868"

@@ -1,0 +1,6 @@
+# station shmetro/jinyunlu · 金运路
+
+name = { zh = "金运路", en = "Jinyun Road" }
+location = { lat = 31.2427956, lon = 121.3148634 }
+location_source = "osm"
+osm = "way/1355136293"

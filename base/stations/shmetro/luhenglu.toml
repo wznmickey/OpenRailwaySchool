@@ -1,0 +1,6 @@
+# station shmetro/luhenglu · 芦恒路
+
+name = { zh = "芦恒路", en = "Luheng Road" }
+location = { lat = 31.1202135, lon = 121.4938183 }
+location_source = "osm"
+osm = "node/5306355590"

@@ -1,0 +1,6 @@
+# station shmetro/dongbaoxinglu · 东宝兴路
+
+name = { zh = "东宝兴路", en = "Dongbaoxing Road" }
+location = { lat = 31.2618273, lon = 121.475705 }
+location_source = "osm"
+osm = "way/144554239"

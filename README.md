@@ -1,0 +1,218 @@
+# 上海高校铁路 · 真实地图
+
+把 [Minhang University Railway](https://github.com/wznmickey/Minhang_University_Railway) 扩展为覆盖上海高校的虚构铁路「上海高校铁路」（SUR），并画在 OpenStreetMap 真实地图上。真实的上海地铁一并载入，可以和虚构线路一起筛选、绑定。
+
+项目拆成两个仓库：
+
+| 仓库 | 内容 | 谁来改 |
+|---|---|---|
+| **railway**（本仓库，主体框架） | Rust 后端、网页编辑器、数据格式与校验；`base/` 层：区域设置 + 真实上海地铁（从 OSM 生成） | 框架维护者 |
+| **railway-community**（挂在 `community/` 的 git submodule） | 学校、虚构线路、车站、车型 | 所有人，提 PR 即可 |
+
+```sh
+git clone --recursive <本仓库>          # 或 clone 后 git submodule update --init
+nix-shell -p gcc --run "cargo build --release"   # NixOS 需要 C 链接器；其他系统直接 cargo build --release
+./target/release/railway serve           # http://127.0.0.1:8080
+./target/release/railway check           # 校验两层数据的引用、编号等（CI 同款）
+```
+
+## 数据分层
+
+`railway.toml` 列出数据层。每层目录结构相同，加载时合并；同一个 id 只能出现在一层：
+
+```text
+railway.toml                 项目清单（标题、默认区域、数据层）
+base/                        主体框架（只读）
+  regions/shanghai.toml      地图中心、bbox、OSM 数据来源
+  networks/shmetro.toml      上海地铁
+  lines/shmetro/*.toml       21 条线路：1–18 号线、浦江线、磁浮、在建 23 号线（闵行段）
+  stations/shmetro/*.toml    417 个车站
+community/                   社区共创（独立仓库，可写，新建内容默认写到这里）
+  networks/sur.toml          上海高校铁路：编号格式 U{n}{org}
+  orgs/sjtu.toml (J), orgs/ecnu.toml (H)
+  train-types/*.toml
+  stations/<目录>/<标识>.toml  例如 sjtu-minhang/xiayuan，minhang/dongchuanlu
+  lines/sur/<标识>.toml       例如 u1j
+```
+
+- 编辑器里，主体框架的实体是只读的：保存会被后端拒绝，预览照常可用。社区成员可以「在此新建虚拟站台」，绑定到真实车站。
+- 维护者修改 base 时使用 `railway --write-all serve`。
+- 只想做只读展示时用 `serve --read-only`。这种模式下访问者仍可编辑，并下载生成好的文件去提 PR。
+
+## 线路编号
+
+`community/networks/sur.toml` 规定 `number_format = "U{n}{org}"`：
+
+- `U`：固定前缀。
+- `{org}`：学校代码，在 `orgs/*.toml` 的 `code` 里定义（交大 `J`，华师大 `H`；新学校自行申请一个未被占用的大写字母）。
+- `{n}`：序号。同一学校内按线路规模（站数）从大到小分配，导入时 U1J 是交大最大的线路。之后新建的线路取该校下一个未用序号，编辑器会自动填写。已分配的编号不会因为线路变长变短而改变，避免大范围改名。
+
+`railway check` 会检查编号是否符合格式、学校代码是否对得上、同一网络内是否重复。
+
+现有编号与上游原图的对应关系写在每个线路文件的 `note` 里，例如 `U3J` 对应「上游原图：1号线（上海配色 sh1）」。
+
+## 真实上海地铁与虚拟站台
+
+- `tools/import_shmetro.py` 从 OSM（Overpass）读取地铁线路关系：
+  - 合并上下行，把站序生成 `[[routes]]`；
+  - 分支保留为 `branch-*`；
+  - 大站车、直达车这类站点子集的交路会被去掉；
+  - 每条线带 `[[bindings]] role = "track"` 指向 OSM 关系，网页据此画出真实走向。
+- 23 号线在 OSM 中还没有线路关系，按在建车站手工给出闵行段（华宁路—吴泾），状态为 `under-construction`。
+- **虚拟站台**：社区车站可以绑定真实车站实体：
+
+  ```toml
+  [[bindings]]
+  target = "station:shmetro/dongchuanlu"
+  name = "东川路"
+  role = "platform"   # platform = 共站（虚拟站台）| transfer = 站外换乘
+  ```
+
+  地图上，虚拟站台画成真实车站中间的小圆点；真实车站的详情里会列出它的虚拟站台和经过的虚构线路。
+
+- 「真实线网」页还能叠加 OSM 原始图层作对照（含有轨电车、机场捷运、在建线路）、国铁线路和 OpenRailwayMap 瓦片。数据 © OpenStreetMap contributors，ODbL。
+
+重新生成真实地铁数据：
+
+```sh
+python3 tools/import_shmetro.py --out /tmp/shmetro.json      # 需要 pypinyin（仅新车站取拼音 id 时）
+./target/release/railway --write-all import --layer base /tmp/shmetro.json
+./target/release/railway osm-fetch                           # 刷新地图用的 OSM 几何缓存 cache/osm/
+```
+
+`tools/shmetro-map.json` 固定了「站名 → id」的映射，重新导入不会改动文件名。
+
+## 数据格式
+
+坐标一律为 **WGS-84**，与 OSM 一致；不是高德/百度使用的 GCJ-02/BD-09。
+
+### 车站
+
+```toml
+name = { zh = "陈瑞球楼", en = "Chen Ruiqiu Building" }
+org = "sjtu"                 # orgs/sjtu.toml
+campus = "minhang"           # 该 org 的 [[campuses]].id
+location = { lat = 31.0266449, lon = 121.4337809 }
+location_source = "osm"      # osm | osm-approx | estimated | manual
+
+[[platforms]]                # 站台（可选，字段可扩展）
+id = "1"
+length_m = 120
+tracks = 2
+
+[[transfers]]                # 与其他车站的换乘（写在任一方即可）
+to = "sjtu-minhang/dongxiayuan"
+kind = "virtual"             # virtual | in-station | walk
+
+[[bindings]]                 # station:<id> 或 osm:node|way|relation/<id>
+target = "station:shmetro/dongchuanlu"
+role = "platform"
+```
+
+### 线路
+
+```toml
+name = { zh = "U10J线", en = "Line U10J" }
+number = "U10J"
+org = "sjtu"                 # 所属学校，决定编号里的学校代码
+color = "#461D84"
+mode = "metro"               # metro | light-rail | tram | monorail | maglev | suburban | intercity | …
+status = "concept"           # concept | planned | under-construction | operating | suspended | closed
+style = "dual"               # 可选：dashed | rail（国铁黑白）| dual（配合 secondary_color）
+train_type = "mur-a6"
+
+[[routes]]                   # 交路/支线，可多个
+id = "main"
+loop = true
+stops = [                    # 每站一行；插入一站 = diff 里多一行
+  "sjtu-minhang/lizhengdaotushuguan",
+  { station = "sjtu-minhang/sancan", code = "U10J-03" },   # 需要时写显式站码
+]
+
+[[segments]]                 # 区间走向（可选）：真实地图上的途经点
+from = "sjtu-minhang/lizhengdaotushuguan"
+to = "sjtu-minhang/xiquxueshengsushe"
+via = [
+  { lat = 31.0276, lon = 121.4291 },
+]
+```
+
+站码：没写 `code` 时按网络的 `code_format` 现场计算，不写进文件，所以插站不会导致整条线的站码 diff。
+
+### 扩展
+
+- **未知字段原样保留**：编辑器只改它认识的字段。也可以在页面「高级：直接编辑 JSON」里添加。
+- 已经预留的方向：
+  - 车型：`train-types/`；
+  - 站台：`[[platforms]]`；
+  - 运营时间：如 `service = { first = "06:00", last = "23:30", headway_min = 5 }`。
+- 新的实体种类（如车次 `trains/`）在 `src/store.rs` 的 `KINDS` 里加一行即可。
+- **新学校**：加 `orgs/<学校>.toml`（含 `code`）和对应的车站目录。
+- **新城市**：加 `regions/<城市>.toml`（`bbox` + `[osm] area`），代码里没有写死上海。
+
+## 为什么容易合并
+
+1. 一个实体一个文件，文件路径就是 id。不同学校写不同目录，只有创建同一个文件才会冲突。
+2. 列表元素一行一个（`stops`、`via`、`[[bindings]]` 块），git 能自动合并同一条线不同位置的插站。
+3. 后端用 `toml_edit` **原地合并**（`src/tomlmerge.rs`）：
+   - 没改的值逐字节保留，包括注释、数字写法和键顺序；
+   - 数组元素按身份（`id` / `station` / `target` / `from+to`）匹配，不按下标匹配；
+   - 不排序、不重排；
+   - 写入前会回读校验。
+4. 编辑器保存前展示逐行 diff。新建车站默认用随机后缀 id，多人同时新建也不会撞名。
+5. 导入工具用固定映射（`tools/rmp-map.json`、`tools/shmetro-map.json`），重复导入 0 改动。
+6. git 合并成功不代表引用正确，所以两个仓库的 CI 都会跑 `railway check`。
+
+## 编辑器操作
+
+| 操作 | 方法 |
+|---|---|
+| 移动车站 | 编辑模式选中车站，拖动蓝色手柄 |
+| 新建车站 | 车站页「＋ 在地图上新建车站」→ 点地图。目录和学校默认取最近车站的 |
+| 虚拟站台 | 选中真实车站 →「＋ 在此新建虚拟站台」；或在社区车站上「＋ 点选真实车站」 |
+| 线路加站 | 选中线路 →「＋ 点选车站添加」→ 依次点击车站（▸ 设定插入位置，Esc 结束） |
+| 区间走向 | 选中线路后点它的某个区间，再点加途经点；拖动调整；右键或双击删除 |
+| 新建线路 | 「＋ 新建线路」，选学校后自动给出下一个 `U{n}{代码}` |
+| 保存/下载 | 「预览并保存…」先看 diff；「下载」得到按仓库路径组织的 zip（`community/...`） |
+
+浏览器控制台里可以用 `railway.S.ents` 访问全部数据，方便写脚本。
+
+## 命令
+
+| 命令 | 说明 |
+|---|---|
+| `railway serve [--addr] [--read-only]` | 网页 + API |
+| `railway check [--strict]` | 校验，有错误时以非零状态退出 |
+| `railway import [--layer L] [--dry-run] FILE.json` | 用编辑器同款写入器批量写入 `{kind: {id: 实体}}` |
+| `railway osm-fetch [--layer metro\|rail]` | 下载 OSM 几何到 `cache/` |
+| `railway export-static --out dist` | 只读静态站点（GitHub Pages） |
+| 全局参数 | `--project railway.toml`、`--cache cache`、`--write-all` |
+
+HTTP API：
+
+| 方法与路径 | 说明 |
+|---|---|
+| `GET /api/bundle` | 全部数据 |
+| `GET /api/check` | 校验结果 |
+| `GET /api/raw/<路径>` | 原始 TOML |
+| `PUT /api/entity/<kind>/<id>[?dry_run=true]` | 写入实体 |
+| `DELETE /api/entity/<kind>/<id>` | 删除实体 |
+| `POST /api/export` | 打包下载 zip |
+| `GET /api/osm/<region>/<metro\|rail>` | OSM 图层 |
+
+## 上游数据导入
+
+`tools/import_rmp.py` 把上游 Rail Map Painter 导出的示意图转为社区数据：
+
+1. 车站坐标来自 OSM 名称匹配，结果记在每个车站的 `location_source` 里：
+   - `osm` 112 个；
+   - `osm-approx` 25 个；
+   - `estimated` 40 个，主要在医学院、瑞金医院、长宁校区，欢迎在编辑器里拖到正确位置。
+2. 线路由 RMP 的边按颜色还原：
+   - 拆出主线、支线和环线；
+   - 虚拟换乘边变成 `[[transfers]]`。
+3. 上游以虚线画的真实线路（5/15/3/9/13 号线区段，以及与 OSM 在建 23 号线一致的华宁路—吴泾虚线）由 base 层的真实地铁表示，不作为虚构线路导入。
+
+## 许可
+
+代码为 MIT。社区数据源自上游仓库（原作者 wznmickey，华师大部分由水源用户 shipship 设计）。上游 README 声明 CC BY-NC-SA 4.0，LICENSE 文件为 MIT。OSM 数据 © OpenStreetMap contributors，ODbL。

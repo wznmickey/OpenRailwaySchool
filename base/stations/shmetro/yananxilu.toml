@@ -1,0 +1,6 @@
+# station shmetro/yananxilu · 延安西路
+
+name = { zh = "延安西路", en = "West Yan'an Road" }
+location = { lat = 31.21142, lon = 121.4124439 }
+location_source = "osm"
+osm = "way/71799655"

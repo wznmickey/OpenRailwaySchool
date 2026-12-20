@@ -1,0 +1,6 @@
+# station shmetro/jiangninglu · 江宁路
+
+name = { zh = "江宁路", en = "Jiangning Road" }
+location = { lat = 31.2461078, lon = 121.4398643 }
+location_source = "osm"
+osm = "node/5306477814"

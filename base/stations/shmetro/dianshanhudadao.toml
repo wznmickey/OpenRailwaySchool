@@ -1,0 +1,6 @@
+# station shmetro/dianshanhudadao · 淀山湖大道
+
+name = { zh = "淀山湖大道", en = "Dianshanhu Avenue" }
+location = { lat = 31.1361923, lon = 121.0774053 }
+location_source = "osm"
+osm = "node/5308116321"

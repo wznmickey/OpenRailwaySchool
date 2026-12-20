@@ -1,0 +1,6 @@
+# station shmetro/chengshanlu · 成山路
+
+name = { zh = "成山路", en = "Chengshan Road" }
+location = { lat = 31.1727623, lon = 121.4917772 }
+location_source = "osm"
+osm = "node/5306355594"

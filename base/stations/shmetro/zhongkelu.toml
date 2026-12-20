@@ -1,0 +1,6 @@
+# station shmetro/zhongkelu · 中科路
+
+name = { zh = "中科路", en = "Zhongke Road" }
+location = { lat = 31.1810277, lon = 121.5975394 }
+location_source = "osm"
+osm = "way/659461032"

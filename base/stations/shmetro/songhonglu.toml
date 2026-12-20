@@ -1,0 +1,6 @@
+# station shmetro/songhonglu · 淞虹路
+
+name = { zh = "淞虹路", en = "Songhong Road" }
+location = { lat = 31.2199749, lon = 121.3558076 }
+location_source = "osm"
+osm = "node/471092256"

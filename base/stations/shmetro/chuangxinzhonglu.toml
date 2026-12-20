@@ -1,0 +1,6 @@
+# station shmetro/chuangxinzhonglu · 创新中路
+
+name = { zh = "创新中路", en = "Middle Chuangxin Road" }
+location = { lat = 31.2155336, lon = 121.6698203 }
+location_source = "osm"
+osm = "node/605027658"

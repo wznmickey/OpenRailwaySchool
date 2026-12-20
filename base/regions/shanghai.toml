@@ -1,0 +1,14 @@
+# Region: map defaults and where real-world rail data is fetched from.
+name = { zh = "上海", en = "Shanghai" }
+center = { lat = 31.0900000, lon = 121.4500000 }
+zoom = 12
+# [south, west, north, east] — used for sanity checks and as a fallback OSM selector
+bbox = [30.67, 120.85, 31.88, 122.0]
+
+[osm]
+# OSM administrative boundary of 上海市
+area = "relation/913067"
+overpass = [
+  "https://overpass-api.de/api/interpreter",
+  "https://overpass.private.coffee/api/interpreter",
+]

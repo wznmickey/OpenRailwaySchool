@@ -1,0 +1,6 @@
+# station shmetro/lingkonglu · 凌空路
+
+name = { zh = "凌空路", en = "Lingkong Road" }
+location = { lat = 31.194826, lon = 121.7195131 }
+location_source = "osm"
+osm = "node/605037023"

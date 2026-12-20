@@ -1,0 +1,6 @@
+# station shmetro/beiyangjinglu · 北洋泾路
+
+name = { zh = "北洋泾路", en = "Beiyangjing Road" }
+location = { lat = 31.2411683, lon = 121.5477984 }
+location_source = "osm"
+osm = "node/5306536054"

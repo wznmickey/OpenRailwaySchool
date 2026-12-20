@@ -1,0 +1,6 @@
+# station shmetro/dishuihu · 滴水湖
+
+name = { zh = "滴水湖", en = "Dishui Lake" }
+location = { lat = 30.9093062, lon = 121.9257641 }
+location_source = "osm"
+osm = "way/610744619"

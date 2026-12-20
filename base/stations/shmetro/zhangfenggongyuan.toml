@@ -1,0 +1,6 @@
+# station shmetro/zhangfenggongyuan · 长风公园
+
+name = { zh = "长风公园", en = "Changfeng Park" }
+location = { lat = 31.2271864, lon = 121.3913599 }
+location_source = "osm"
+osm = "way/900800819"

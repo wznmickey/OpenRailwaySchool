@@ -1,0 +1,6 @@
+# station shmetro/aiguolu · 爱国路
+
+name = { zh = "爱国路", en = "Aiguo Road" }
+location = { lat = 31.2819802, lon = 121.5482806 }
+location_source = "osm"
+osm = "node/5306464719"

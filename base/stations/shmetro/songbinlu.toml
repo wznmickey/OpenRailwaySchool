@@ -1,0 +1,6 @@
+# station shmetro/songbinlu · 淞滨路
+
+name = { zh = "淞滨路", en = "Songbin Road" }
+location = { lat = 31.3730074, lon = 121.4882612 }
+location_source = "osm"
+osm = "way/168481748"

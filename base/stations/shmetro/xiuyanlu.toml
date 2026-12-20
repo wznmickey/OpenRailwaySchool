@@ -1,0 +1,6 @@
+# station shmetro/xiuyanlu · 秀沿路
+
+name = { zh = "秀沿路", en = "Xiuyan Road" }
+location = { lat = 31.1403484, lon = 121.5942175 }
+location_source = "osm"
+osm = "node/2914198802"

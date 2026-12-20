@@ -1,0 +1,6 @@
+# station shmetro/guojiahuizhanzhongxin · 国家会展中心
+
+name = { zh = "国家会展中心", en = "National Exhibition and Convention Center" }
+location = { lat = 31.1911622, lon = 121.2965478 }
+location_source = "osm"
+osm = "node/13208864391"

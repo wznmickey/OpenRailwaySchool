@@ -1,0 +1,6 @@
+# network shmetro · 上海地铁
+
+name = { zh = "上海地铁", en = "Shanghai Metro", short = "SHM" }
+region = "shanghai"
+fictional = false
+source = "OpenStreetMap contributors (ODbL), tools/import_shmetro.py"

@@ -1,0 +1,6 @@
+# station shmetro/dongminglu · 东明路
+
+name = { zh = "东明路", en = "Dongming Road" }
+location = { lat = 31.1747979, lon = 121.5065829 }
+location_source = "osm"
+osm = "node/5306536049"

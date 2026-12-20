@@ -1,0 +1,6 @@
+# station shmetro/lujiabanglu · 陆家浜路
+
+name = { zh = "陆家浜路", en = "Lujiabang Road" }
+location = { lat = 31.2138544, lon = 121.4814802 }
+location_source = "osm"
+osm = "node/5306355596"

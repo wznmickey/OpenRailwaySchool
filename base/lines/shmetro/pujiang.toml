@@ -1,0 +1,30 @@
+# line shmetro/pujiang · 浦江线
+
+name = { zh = "浦江线", en = "Pujiang Line" }
+number = "浦江"
+color = "#999999"
+text_color = "#FFFFFF"
+mode = "light-rail"
+status = "operating"
+operator = "上海申凯公共交通运营管理有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/huizhenlu",
+  "shmetro/dongchengyilu",
+  "shmetro/puhanglu",
+  "shmetro/minruilu",
+  "shmetro/sanlugonglu",
+  "shmetro/shendugonglu",
+]
+
+[[bindings]]
+target = "osm:relation/8167020"
+name = "浦江线：汇臻路 -> 沈杜公路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/8167021"
+name = "浦江线：沈杜公路 -> 汇臻路"
+role = "track"

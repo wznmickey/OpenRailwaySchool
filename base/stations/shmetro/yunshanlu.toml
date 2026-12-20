@@ -1,0 +1,6 @@
+# station shmetro/yunshanlu · 云山路
+
+name = { zh = "云山路", en = "Yunshan Road" }
+location = { lat = 31.2532335, lon = 121.5669032 }
+location_source = "osm"
+osm = "node/9382082435"

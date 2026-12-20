@@ -1,0 +1,6 @@
+# station shmetro/zhongshanbeilu · 中山北路
+
+name = { zh = "中山北路", en = "North Zhongshan Road" }
+location = { lat = 31.2614891, lon = 121.45447 }
+location_source = "osm"
+osm = "node/469788001"

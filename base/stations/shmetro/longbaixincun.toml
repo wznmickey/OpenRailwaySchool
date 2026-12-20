@@ -1,0 +1,6 @@
+# station shmetro/longbaixincun · 龙柏新村
+
+name = { zh = "龙柏新村", en = "Longbai Xincun" }
+location = { lat = 31.1792624, lon = 121.3659379 }
+location_source = "osm"
+osm = "node/5306444950"

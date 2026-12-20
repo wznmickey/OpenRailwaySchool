@@ -1,0 +1,6 @@
+# station shmetro/pujiangzhen · 浦江镇
+
+name = { zh = "浦江镇", en = "Pujiang Town" }
+location = { lat = 31.0986267, lon = 121.5018729 }
+location_source = "osm"
+osm = "way/169044394"

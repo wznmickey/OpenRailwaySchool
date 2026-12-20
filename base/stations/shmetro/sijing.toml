@@ -1,0 +1,6 @@
+# station shmetro/sijing · 泗泾
+
+name = { zh = "泗泾", en = "Sijing" }
+location = { lat = 31.1204097, lon = 121.2558797 }
+location_source = "osm"
+osm = "way/107039359"

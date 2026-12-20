@@ -1,0 +1,6 @@
+# station shmetro/xidu · 西渡
+
+name = { zh = "西渡" }
+location = { lat = 30.9914152, lon = 121.4274618 }
+location_source = "osm"
+osm = "node/7550669926"

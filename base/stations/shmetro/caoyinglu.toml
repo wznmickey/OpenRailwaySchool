@@ -1,0 +1,6 @@
+# station shmetro/caoyinglu · 漕盈路
+
+name = { zh = "漕盈路", en = "Caoying Road" }
+location = { lat = 31.162321, lon = 121.0919563 }
+location_source = "osm"
+osm = "node/5308116322"

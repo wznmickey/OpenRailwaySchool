@@ -1,0 +1,6 @@
+# station shmetro/hongkouzuqiuchang · 虹口足球场
+
+name = { zh = "虹口足球场", en = "Hongkou Football Stadium" }
+location = { lat = 31.2732251, lon = 121.4747472 }
+location_source = "osm"
+osm = "way/144554242"

@@ -1,0 +1,6 @@
+# station shmetro/renminguangchang · 人民广场
+
+name = { zh = "人民广场", en = "People's Square" }
+location = { lat = 31.2349581, lon = 121.4683006 }
+location_source = "osm"
+osm = "way/551373969"

@@ -1,0 +1,6 @@
+# station shmetro/fudandaxue · 复旦大学
+
+name = { zh = "复旦大学", en = "Fudan University" }
+location = { lat = 31.2982596, lon = 121.4953727 }
+location_source = "osm"
+osm = "node/9381675519"

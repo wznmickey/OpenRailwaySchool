@@ -1,0 +1,6 @@
+# station shmetro/qishenlu · 七莘路
+
+name = { zh = "七莘路", en = "Qixin Road" }
+location = { lat = 31.1329965, lon = 121.3572069 }
+location_source = "osm"
+osm = "way/1354660046"

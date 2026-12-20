@@ -1,0 +1,6 @@
+# station shmetro/fanghualu · 芳华路
+
+name = { zh = "芳华路", en = "Fanghua Road" }
+location = { lat = 31.1953299, lon = 121.5457808 }
+location_source = "osm"
+osm = "way/461892472"

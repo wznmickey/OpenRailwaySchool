@@ -1,0 +1,6 @@
+# station shmetro/jiasongzhonglu · 嘉松中路
+
+name = { zh = "嘉松中路", en = "Middle Jiasong Road" }
+location = { lat = 31.1660537, lon = 121.2196941 }
+location_source = "osm"
+osm = "node/5308116326"

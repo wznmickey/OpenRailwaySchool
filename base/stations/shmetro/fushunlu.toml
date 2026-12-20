@@ -1,0 +1,6 @@
+# station shmetro/fushunlu · 抚顺路
+
+name = { zh = "抚顺路", en = "Fushun Road" }
+location = { lat = 31.2860526, lon = 121.5113331 }
+location_source = "osm"
+osm = "node/9381199385"

@@ -1,0 +1,6 @@
+# station shmetro/jilonglu · 基隆路
+
+name = { zh = "基隆路", en = "Jilong Road" }
+location = { lat = 31.3535319, lon = 121.5861815 }
+location_source = "osm"
+osm = "way/765739888"

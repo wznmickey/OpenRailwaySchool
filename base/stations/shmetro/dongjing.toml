@@ -1,0 +1,6 @@
+# station shmetro/dongjing · 洞泾
+
+name = { zh = "洞泾", en = "Dongjing" }
+location = { lat = 31.0865443, lon = 121.2260333 }
+location_source = "osm"
+osm = "way/107039361"

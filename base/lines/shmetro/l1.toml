@@ -1,0 +1,62 @@
+# line shmetro/l1 · 1号线
+
+name = { zh = "1号线", en = "Line 1" }
+number = "1"
+color = "#E4002B"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第一运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/fujinlu",
+  "shmetro/youyixilu",
+  "shmetro/baoangonglu",
+  "shmetro/gongfuxincun",
+  "shmetro/hulanlu",
+  "shmetro/tonghexincun",
+  "shmetro/gongkanglu",
+  "shmetro/pengpuxincun",
+  "shmetro/wenshuilu",
+  "shmetro/shanghaimaxicheng",
+  "shmetro/yanchanglu",
+  "shmetro/zhongshanbeilu",
+  "shmetro/shanghaihuochezhan",
+  "shmetro/hanzhonglu",
+  "shmetro/xinzhalu",
+  "shmetro/renminguangchang",
+  "shmetro/yidahuizhi-huangpinanlu",
+  "shmetro/shanxinanlu",
+  "shmetro/changshulu",
+  "shmetro/hengshanlu",
+  "shmetro/xujiahui",
+  "shmetro/shanghaitiyuguan",
+  "shmetro/caobaolu",
+  "shmetro/shanghainanzhan",
+  "shmetro/jinjiangleyuan",
+  "shmetro/lianhualu",
+  "shmetro/waihuanlu",
+  "shmetro/xinzhuang",
+]
+
+[[bindings]]
+target = "osm:relation/199200"
+name = "1号线：富锦路 -> 莘庄"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6800210"
+name = "1号线：莘庄 -> 富锦路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/14974356"
+name = "1号线：上海火车站 -> 莘庄"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/14974357"
+name = "1号线：莘庄 -> 上海火车站"
+role = "track"

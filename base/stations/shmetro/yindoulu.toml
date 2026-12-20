@@ -1,0 +1,6 @@
+# station shmetro/yindoulu · 银都路
+
+name = { zh = "银都路", en = "Yindu Road" }
+location = { lat = 31.0912508, lon = 121.3856299 }
+location_source = "osm"
+osm = "way/424525877"

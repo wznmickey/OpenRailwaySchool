@@ -1,0 +1,6 @@
+# station shmetro/panlonglu · 蟠龙路
+
+name = { zh = "蟠龙路", en = "Panlong Road" }
+location = { lat = 31.1884239, lon = 121.2742138 }
+location_source = "osm"
+osm = "node/5308116329"

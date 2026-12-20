@@ -1,0 +1,6 @@
+# station shmetro/meilingbeilu · 梅岭北路
+
+name = { zh = "梅岭北路", en = "North Meiling Road" }
+location = { lat = 31.2457461, lon = 121.3921022 }
+location_source = "osm"
+osm = "way/900800821"

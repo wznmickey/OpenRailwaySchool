@@ -1,0 +1,6 @@
+# station shmetro/yunjinlu · 云锦路
+
+name = { zh = "云锦路", en = "Yunjin Road" }
+location = { lat = 31.1695006, lon = 121.4538663 }
+location_source = "osm"
+osm = "node/2448270639"

@@ -1,0 +1,6 @@
+# station shmetro/shibohuibowuguan · 世博会博物馆
+
+name = { zh = "世博会博物馆", en = "World Expo Museum" }
+location = { lat = 31.1992369, lon = 121.4770974 }
+location_source = "osm"
+osm = "node/5306477817"

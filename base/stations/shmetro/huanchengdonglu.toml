@@ -1,0 +1,6 @@
+# station shmetro/huanchengdonglu · 环城东路
+
+name = { zh = "环城东路", en = "Huanchengdong Road" }
+location = { lat = 30.9330926, lon = 121.4588819 }
+location_source = "osm"
+osm = "way/659506262"

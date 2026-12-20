@@ -1,0 +1,6 @@
+# station shmetro/sanlugonglu · 三鲁公路
+
+name = { zh = "三鲁公路", en = "Sanlu Highway" }
+location = { lat = 31.058293, lon = 121.5230413 }
+location_source = "osm"
+osm = "way/575156175"

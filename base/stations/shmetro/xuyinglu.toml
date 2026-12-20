@@ -1,0 +1,6 @@
+# station shmetro/xuyinglu · 徐盈路
+
+name = { zh = "徐盈路", en = "Xuying Road" }
+location = { lat = 31.1800368, lon = 121.2495035 }
+location_source = "osm"
+osm = "node/5308116328"

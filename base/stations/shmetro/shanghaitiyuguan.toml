@@ -1,0 +1,6 @@
+# station shmetro/shanghaitiyuguan · 上海体育馆
+
+name = { zh = "上海体育馆", en = "Shanghai Indoor Stadium" }
+location = { lat = 31.1846638, lon = 121.4325263 }
+location_source = "osm"
+osm = "way/551397819"

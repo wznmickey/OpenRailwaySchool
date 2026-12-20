@@ -1,0 +1,6 @@
+# station shmetro/kangxingonglu · 康新公路
+
+name = { zh = "康新公路", en = "Kangxin Highway" }
+location = { lat = 31.1326897, lon = 121.6131827 }
+location_source = "osm"
+osm = "node/4269627924"

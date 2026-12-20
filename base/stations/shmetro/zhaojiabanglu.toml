@@ -1,0 +1,6 @@
+# station shmetro/zhaojiabanglu · 肇嘉浜路
+
+name = { zh = "肇嘉浜路", en = "Zhaojiabang Road" }
+location = { lat = 31.2012875, lon = 121.4458283 }
+location_source = "osm"
+osm = "way/482002483"

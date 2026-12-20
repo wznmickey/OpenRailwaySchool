@@ -1,0 +1,6 @@
+# station shmetro/zhanghuabang · 张华浜
+
+name = { zh = "张华浜", en = "Zhanghuabang" }
+location = { lat = 31.3600102, lon = 121.4942142 }
+location_source = "osm"
+osm = "way/406423634"

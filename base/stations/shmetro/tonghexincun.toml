@@ -1,0 +1,6 @@
+# station shmetro/tonghexincun · 通河新村
+
+name = { zh = "通河新村", en = "Tonghe Xincun" }
+location = { lat = 31.3329517, lon = 121.4369064 }
+location_source = "osm"
+osm = "node/4559664358"

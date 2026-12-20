@@ -1,0 +1,6 @@
+# station shmetro/nanjingdonglu · 南京东路
+
+name = { zh = "南京东路", en = "East Nanjing Road" }
+location = { lat = 31.2391239, lon = 121.4792291 }
+location_source = "osm"
+osm = "node/468916502"

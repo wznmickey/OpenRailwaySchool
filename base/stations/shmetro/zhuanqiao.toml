@@ -1,0 +1,6 @@
+# station shmetro/zhuanqiao · 颛桥
+
+name = { zh = "颛桥", en = "Zhuanqiao" }
+location = { lat = 31.068916, lon = 121.397231 }
+location_source = "osm"
+osm = "way/424525879"

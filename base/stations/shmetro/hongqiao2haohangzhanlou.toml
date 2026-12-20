@@ -1,0 +1,6 @@
+# station shmetro/hongqiao2haohangzhanlou · 虹桥2号航站楼
+
+name = { zh = "虹桥2号航站楼", en = "Hongqiao Airport Terminal 2" }
+location = { lat = 31.1964723, lon = 121.3216102 }
+location_source = "osm"
+osm = "node/605019372"

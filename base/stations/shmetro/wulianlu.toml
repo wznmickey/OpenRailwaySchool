@@ -1,0 +1,6 @@
+# station shmetro/wulianlu · 五莲路
+
+name = { zh = "五莲路", en = "Wulian Road" }
+location = { lat = 31.274151, lon = 121.5837533 }
+location_source = "osm"
+osm = "way/146701244"

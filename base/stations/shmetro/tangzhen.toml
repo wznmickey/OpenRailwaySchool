@@ -1,0 +1,6 @@
+# station shmetro/tangzhen · 唐镇
+
+name = { zh = "唐镇", en = "Tangzhen" }
+location = { lat = 31.2163796, lon = 121.6518673 }
+location_source = "osm"
+osm = "node/605027433"

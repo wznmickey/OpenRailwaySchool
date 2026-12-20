@@ -1,0 +1,6 @@
+# station shmetro/wenjinglu · 文井路
+
+name = { zh = "文井路", en = "Wenjing Road" }
+location = { lat = 31.0055537, lon = 121.3761175 }
+location_source = "osm"
+osm = "way/424525869"

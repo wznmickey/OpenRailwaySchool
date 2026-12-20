@@ -1,0 +1,6 @@
+# station shmetro/yuntailu · 云台路
+
+name = { zh = "云台路", en = "Yuntai Road" }
+location = { lat = 31.1842127, lon = 121.4959095 }
+location_source = "osm"
+osm = "way/481992285"

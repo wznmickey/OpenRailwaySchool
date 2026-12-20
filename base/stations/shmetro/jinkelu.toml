@@ -1,0 +1,6 @@
+# station shmetro/jinkelu · 金科路
+
+name = { zh = "金科路", en = "Jinke Road" }
+location = { lat = 31.2064028, lon = 121.597836 }
+location_source = "osm"
+osm = "node/605024325"

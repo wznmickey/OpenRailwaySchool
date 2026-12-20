@@ -1,0 +1,6 @@
+# station shmetro/zitenglu · 紫藤路
+
+name = { zh = "紫藤路", en = "Ziteng Road" }
+location = { lat = 31.1717823, lon = 121.3609817 }
+location_source = "osm"
+osm = "node/5306444951"

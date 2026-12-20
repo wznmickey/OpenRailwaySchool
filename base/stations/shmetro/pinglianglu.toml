@@ -1,0 +1,6 @@
+# station shmetro/pinglianglu · 平凉路
+
+name = { zh = "平凉路", en = "Pingliang Road" }
+location = { lat = 31.2610517, lon = 121.52253 }
+location_source = "osm"
+osm = "node/9381158917"

@@ -1,0 +1,6 @@
+# station shmetro/changshoulu · 长寿路
+
+name = { zh = "长寿路", en = "Changshou Road" }
+location = { lat = 31.2417358, lon = 121.4337709 }
+location_source = "osm"
+osm = "way/551872941"

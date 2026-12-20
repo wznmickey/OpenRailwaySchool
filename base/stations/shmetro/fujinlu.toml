@@ -1,0 +1,6 @@
+# station shmetro/fujinlu · 富锦路
+
+name = { zh = "富锦路", en = "Fujin Road" }
+location = { lat = 31.3941146, lon = 121.4199194 }
+location_source = "osm"
+osm = "way/376655900"

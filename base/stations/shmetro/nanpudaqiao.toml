@@ -1,0 +1,6 @@
+# station shmetro/nanpudaqiao · 南浦大桥
+
+name = { zh = "南浦大桥", en = "Nanpu Bridge" }
+location = { lat = 31.2104023, lon = 121.4950192 }
+location_source = "osm"
+osm = "way/513247382"

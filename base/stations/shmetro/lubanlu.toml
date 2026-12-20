@@ -1,0 +1,6 @@
+# station shmetro/lubanlu · 鲁班路
+
+name = { zh = "鲁班路", en = "Luban Road" }
+location = { lat = 31.2010784, lon = 121.4705633 }
+location_source = "osm"
+osm = "way/513247383"

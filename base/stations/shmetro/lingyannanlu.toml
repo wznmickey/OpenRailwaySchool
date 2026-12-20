@@ -1,0 +1,6 @@
+# station shmetro/lingyannanlu · 灵岩南路
+
+name = { zh = "灵岩南路", en = "South Lingyan Road" }
+location = { lat = 31.1507738, lon = 121.4908095 }
+location_source = "osm"
+osm = "node/5306536045"

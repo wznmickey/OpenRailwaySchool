@@ -1,0 +1,6 @@
+# station shmetro/sanlindong · 三林东
+
+name = { zh = "三林东", en = "East Sanlin" }
+location = { lat = 31.1486404, lon = 121.5188767 }
+location_source = "osm"
+osm = "node/2448270609"

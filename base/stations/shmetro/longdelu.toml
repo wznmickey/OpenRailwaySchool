@@ -1,0 +1,6 @@
+# station shmetro/longdelu · 隆德路
+
+name = { zh = "隆德路", en = "Longde Road" }
+location = { lat = 31.2324037, lon = 121.4189633 }
+location_source = "osm"
+osm = "node/5306477812"

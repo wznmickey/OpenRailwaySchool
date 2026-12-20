@@ -1,0 +1,6 @@
+# station shmetro/minhangkaifaqu · 闵行开发区
+
+name = { zh = "闵行开发区", en = "Minhang Development Zone" }
+location = { lat = 31.0025914, lon = 121.3650334 }
+location_source = "osm"
+osm = "way/424525878"

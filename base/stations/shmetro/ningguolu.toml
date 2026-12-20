@@ -1,0 +1,6 @@
+# station shmetro/ningguolu · 宁国路
+
+name = { zh = "宁国路", en = "Ningguo Road" }
+location = { lat = 31.2706832, lon = 121.5283015 }
+location_source = "osm"
+osm = "node/5306464717"

@@ -1,0 +1,6 @@
+# station shmetro/youyilu · 友谊路
+
+name = { zh = "友谊路", en = "Youyi Road" }
+location = { lat = 31.4059296, lon = 121.4713824 }
+location_source = "osm"
+osm = "way/97653686"

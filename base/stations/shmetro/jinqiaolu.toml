@@ -1,0 +1,6 @@
+# station shmetro/jinqiaolu · 金桥路
+
+name = { zh = "金桥路", en = "Jinqiao Road" }
+location = { lat = 31.2593229, lon = 121.5775913 }
+location_source = "osm"
+osm = "node/5306536057"

@@ -1,0 +1,6 @@
+# station shmetro/xinzhalu · 新闸路
+
+name = { zh = "新闸路", en = "Xinzha Road" }
+location = { lat = 31.2405472, lon = 121.4636467 }
+location_source = "osm"
+osm = "node/469787970"

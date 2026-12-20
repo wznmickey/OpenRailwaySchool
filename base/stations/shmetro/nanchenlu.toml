@@ -1,0 +1,6 @@
+# station shmetro/nanchenlu · 南陈路
+
+name = { zh = "南陈路", en = "Nanchen Road" }
+location = { lat = 31.3235583, lon = 121.3936629 }
+location_source = "osm"
+osm = "way/481982629"

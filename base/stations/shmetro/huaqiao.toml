@@ -1,0 +1,5 @@
+# station shmetro/huaqiao · 花桥
+
+name = { zh = "花桥" }
+location = { lat = 31.3006751, lon = 121.0989437 }
+location_source = "osm"

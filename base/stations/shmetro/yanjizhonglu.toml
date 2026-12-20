@@ -1,0 +1,6 @@
+# station shmetro/yanjizhonglu · 延吉中路
+
+name = { zh = "延吉中路", en = "Middle Yanji Road" }
+location = { lat = 31.2907317, lon = 121.5306115 }
+location_source = "osm"
+osm = "node/5306355607"

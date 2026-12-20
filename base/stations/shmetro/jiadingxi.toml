@@ -1,0 +1,6 @@
+# station shmetro/jiadingxi · 嘉定西
+
+name = { zh = "嘉定西", en = "West Jiading" }
+location = { lat = 31.3790494, lon = 121.223391 }
+location_source = "osm"
+osm = "way/102787029"

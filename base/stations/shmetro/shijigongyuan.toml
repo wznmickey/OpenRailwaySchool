@@ -1,0 +1,6 @@
+# station shmetro/shijigongyuan · 世纪公园
+
+name = { zh = "世纪公园", en = "Century Park" }
+location = { lat = 31.2114184, lon = 121.5466162 }
+location_source = "osm"
+osm = "way/619428333"

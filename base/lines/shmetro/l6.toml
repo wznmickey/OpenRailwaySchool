@@ -1,0 +1,52 @@
+# line shmetro/l6 · 6号线
+
+name = { zh = "6号线", en = "Line 6" }
+number = "6"
+color = "#D9017A"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第四运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/dongfangtiyuzhongxin",
+  "shmetro/lingyannanlu",
+  "shmetro/shangnanlu",
+  "shmetro/huaxiaxilu",
+  "shmetro/gaoqinglu",
+  "shmetro/dongminglu",
+  "shmetro/gaokexilu",
+  "shmetro/linyixincun",
+  "shmetro/shanghaiertongyixuezhongxin",
+  "shmetro/lancunlu",
+  "shmetro/pudianlu",
+  "shmetro/shijidadao",
+  "shmetro/yuanshentiyuzhongxin",
+  "shmetro/minshenglu",
+  "shmetro/beiyangjinglu",
+  "shmetro/depinglu",
+  "shmetro/yunshanlu",
+  "shmetro/jinqiaolu",
+  "shmetro/boxinglu",
+  "shmetro/wulianlu",
+  "shmetro/jufenglu",
+  "shmetro/dongjinglu",
+  "shmetro/wuzhoudadao",
+  "shmetro/zhouhailu",
+  "shmetro/waigaoqiaobaoshuiqunan",
+  "shmetro/hangjinlu",
+  "shmetro/waigaoqiaobaoshuiqubei",
+  "shmetro/gangchenglu",
+]
+
+[[bindings]]
+target = "osm:relation/214736"
+name = "6号线：东方体育中心 -> 港城路"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6840915"
+name = "6号线：港城路 -> 东方体育中心"
+role = "track"

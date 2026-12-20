@@ -1,0 +1,6 @@
+# station shmetro/zhonghuayishugong · 中华艺术宫
+
+name = { zh = "中华艺术宫", en = "China Art Museum" }
+location = { lat = 31.1872227, lon = 121.4893244 }
+location_source = "osm"
+osm = "way/593786640"

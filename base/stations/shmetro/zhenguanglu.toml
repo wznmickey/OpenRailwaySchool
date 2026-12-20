@@ -1,0 +1,6 @@
+# station shmetro/zhenguanglu · 真光路
+
+name = { zh = "真光路", en = "Zhenguang Road" }
+location = { lat = 31.2550635, lon = 121.3797034 }
+location_source = "osm"
+osm = "node/9381749213"

@@ -1,0 +1,6 @@
+# station shmetro/meilanhu · 美兰湖
+
+name = { zh = "美兰湖", en = "Meilan Lake" }
+location = { lat = 31.4036756, lon = 121.3452915 }
+location_source = "osm"
+osm = "way/106060174"

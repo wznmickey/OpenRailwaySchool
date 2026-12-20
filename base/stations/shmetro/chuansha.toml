@@ -1,0 +1,6 @@
+# station shmetro/chuansha · 川沙
+
+name = { zh = "川沙", en = "Chuansha" }
+location = { lat = 31.1887574, lon = 121.6936866 }
+location_source = "osm"
+osm = "node/605032163"

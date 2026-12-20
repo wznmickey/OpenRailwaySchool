@@ -1,0 +1,6 @@
+# station shmetro/shuichenglu · 水城路
+
+name = { zh = "水城路", en = "Shuicheng Road" }
+location = { lat = 31.2012461, lon = 121.3876028 }
+location_source = "osm"
+osm = "node/5306444955"

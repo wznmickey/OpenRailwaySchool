@@ -1,0 +1,6 @@
+# station shmetro/lancunlu · 蓝村路
+
+name = { zh = "蓝村路", en = "Lancun Road" }
+location = { lat = 31.2137024, lon = 121.5234237 }
+location_source = "osm"
+osm = "way/551889906"

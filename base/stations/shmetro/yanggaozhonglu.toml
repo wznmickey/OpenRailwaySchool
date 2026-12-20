@@ -1,0 +1,6 @@
+# station shmetro/yanggaozhonglu · 杨高中路
+
+name = { zh = "杨高中路", en = "Middle Yanggao Road" }
+location = { lat = 31.228476, lon = 121.5448889 }
+location_source = "osm"
+osm = "way/1017067922"

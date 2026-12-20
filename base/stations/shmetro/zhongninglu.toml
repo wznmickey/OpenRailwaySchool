@@ -1,0 +1,6 @@
+# station shmetro/zhongninglu · 中宁路
+
+name = { zh = "中宁路", en = "Zhongning Road" }
+location = { lat = 31.2469107, lon = 121.4100155 }
+location_source = "osm"
+osm = "node/9381856640"

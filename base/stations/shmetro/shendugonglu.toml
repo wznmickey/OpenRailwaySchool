@@ -1,0 +1,6 @@
+# station shmetro/shendugonglu · 沈杜公路
+
+name = { zh = "沈杜公路", en = "Shendu Highway" }
+location = { lat = 31.0634917, lon = 121.5079105 }
+location_source = "osm"
+osm = "way/169039066"

@@ -1,0 +1,6 @@
+# station shmetro/lintaolu · 临洮路
+
+name = { zh = "临洮路", en = "Lintao Road" }
+location = { lat = 31.2650033, lon = 121.3263327 }
+location_source = "osm"
+osm = "node/9381817045"

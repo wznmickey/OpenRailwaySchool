@@ -1,0 +1,6 @@
+# station shmetro/yeshengdongwuyuan · 野生动物园
+
+name = { zh = "野生动物园", en = "Wild Animal Park" }
+location = { lat = 31.0524277, lon = 121.6948475 }
+location_source = "osm"
+osm = "way/460584064"

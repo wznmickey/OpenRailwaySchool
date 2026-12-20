@@ -1,0 +1,6 @@
+# station shmetro/yuanshentiyuzhongxin · 源深体育中心
+
+name = { zh = "源深体育中心", en = "Yuanshen Sports Centre" }
+location = { lat = 31.2350364, lon = 121.5298954 }
+location_source = "osm"
+osm = "node/5306536052"

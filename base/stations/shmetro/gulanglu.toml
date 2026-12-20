@@ -1,0 +1,6 @@
+# station shmetro/gulanglu · 古浪路
+
+name = { zh = "古浪路", en = "Gulang Road" }
+location = { lat = 31.2852358, lon = 121.3875166 }
+location_source = "osm"
+osm = "way/900800825"

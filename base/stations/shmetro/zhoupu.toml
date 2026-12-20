@@ -1,0 +1,6 @@
+# station shmetro/zhoupu · 周浦
+
+name = { zh = "周浦", en = "Zhoupu" }
+location = { lat = 31.1167416, lon = 121.563431 }
+location_source = "osm"
+osm = "way/900814442"

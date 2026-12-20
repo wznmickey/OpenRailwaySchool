@@ -1,0 +1,6 @@
+# station shmetro/zhongchunlu · 中春路
+
+name = { zh = "中春路", en = "Zhongchun Road" }
+location = { lat = 31.1512636, lon = 121.3329917 }
+location_source = "osm"
+osm = "way/1350825381"

@@ -1,0 +1,6 @@
+# station shmetro/baoangonglu · 宝安公路
+
+name = { zh = "宝安公路", en = "Bao'an Highway" }
+location = { lat = 31.3714055, lon = 121.426259 }
+location_source = "osm"
+osm = "way/376655899"

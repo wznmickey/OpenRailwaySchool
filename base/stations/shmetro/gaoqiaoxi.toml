@@ -1,0 +1,6 @@
+# station shmetro/gaoqiaoxi · 高桥西
+
+name = { zh = "高桥西", en = "West Gaoqiao" }
+location = { lat = 31.3536141, lon = 121.5450534 }
+location_source = "osm"
+osm = "way/765739891"

@@ -1,0 +1,6 @@
+# station shmetro/luoxiulu · 罗秀路
+
+name = { zh = "罗秀路", en = "Luoxiu Road" }
+location = { lat = 31.1337004, lon = 121.4311874 }
+location_source = "osm"
+osm = "way/900800810"

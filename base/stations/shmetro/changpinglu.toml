@@ -1,0 +1,6 @@
+# station shmetro/changpinglu · 昌平路
+
+name = { zh = "昌平路", en = "Changping Road" }
+location = { lat = 31.2354606, lon = 121.4381473 }
+location_source = "osm"
+osm = "way/482002489"

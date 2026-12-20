@@ -1,0 +1,6 @@
+# station shmetro/xiangchenglu · 向城路
+
+name = { zh = "向城路", en = "Xiangcheng Road" }
+location = { lat = 31.2246257, lon = 121.5277708 }
+location_source = "osm"
+osm = "way/513247378"

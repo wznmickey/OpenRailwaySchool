@@ -1,0 +1,6 @@
+# station shmetro/wangyuanlu · 望园路
+
+name = { zh = "望园路", en = "Wangyuan Road" }
+location = { lat = 30.9345961, lon = 121.4797541 }
+location_source = "osm"
+osm = "way/659506261"

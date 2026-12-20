@@ -1,0 +1,54 @@
+# line shmetro/l14 · 14号线
+
+name = { zh = "14号线", en = "Line 14" }
+number = "14"
+color = "#827A04"
+text_color = "#FFFFFF"
+mode = "metro"
+status = "operating"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/guiqiaolu",
+  "shmetro/jinyuelu",
+  "shmetro/pudongzuqiuchang",
+  "shmetro/yunshunlu",
+  "shmetro/huangyanglu",
+  "shmetro/lantianlu",
+  "shmetro/yunshanlu",
+  "shmetro/longjulu",
+  "shmetro/xiepulu",
+  "shmetro/changyilu",
+  "shmetro/yuanshenlu",
+  "shmetro/pudongdadao",
+  "shmetro/pudongnanlu",
+  "shmetro/lujiazui",
+  "shmetro/yuyuan",
+  "shmetro/dashijie",
+  "shmetro/yidahuizhi-huangpinanlu",
+  "shmetro/jingansi",
+  "shmetro/wudinglu",
+  "shmetro/wuninglu",
+  "shmetro/caoyanglu",
+  "shmetro/zhongninglu",
+  "shmetro/zhenru",
+  "shmetro/tongchuanlu",
+  "shmetro/zhenguanglu",
+  "shmetro/zhenxinxincun",
+  "shmetro/dingbianlu",
+  "shmetro/jiayilu",
+  "shmetro/lintaolu",
+  "shmetro/lexiulu",
+  "shmetro/fengbang",
+]
+
+[[bindings]]
+target = "osm:relation/10557250"
+name = "14号线：桂桥路 → 封浜"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/10557251"
+name = "14号线：封浜 → 桂桥路"
+role = "track"

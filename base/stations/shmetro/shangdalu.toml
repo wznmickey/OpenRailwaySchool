@@ -1,0 +1,6 @@
+# station shmetro/shangdalu · 上大路
+
+name = { zh = "上大路", en = "Shangda Road" }
+location = { lat = 31.3169815, lon = 121.4038689 }
+location_source = "osm"
+osm = "way/481982631"

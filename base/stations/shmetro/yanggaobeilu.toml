@@ -1,0 +1,6 @@
+# station shmetro/yanggaobeilu · 杨高北路
+
+name = { zh = "杨高北路", en = "North Yanggao Road" }
+location = { lat = 31.2822892, lon = 121.598584 }
+location_source = "osm"
+osm = "way/1394177941"

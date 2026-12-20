@@ -1,0 +1,53 @@
+# line shmetro/l3 · 3号线
+
+name = { zh = "3号线", en = "Line 3" }
+number = "3"
+color = "#FFD100"
+text_color = "#000000"
+mode = "metro"
+status = "operating"
+operator = "上海地铁第三运营有限公司"
+
+[[routes]]
+id = "main"
+stops = [
+  "shmetro/jiangyangbeilu",
+  "shmetro/tielilu",
+  "shmetro/youyilu",
+  "shmetro/baoyanglu",
+  "shmetro/shuichanlu",
+  "shmetro/songbinlu",
+  "shmetro/zhanghuabang",
+  "shmetro/songfalu",
+  "shmetro/changjiangnanlu",
+  "shmetro/yingaoxilu",
+  "shmetro/jiangwanzhen",
+  "shmetro/dabaishu",
+  "shmetro/chifenglu",
+  "shmetro/hongkouzuqiuchang",
+  "shmetro/dongbaoxinglu",
+  "shmetro/baoshanlu",
+  "shmetro/shanghaihuochezhan",
+  "shmetro/zhongtanlu",
+  "shmetro/zhenpinglu",
+  "shmetro/caoyanglu",
+  "shmetro/jinshajianglu",
+  "shmetro/zhongshangongyuan",
+  "shmetro/yananxilu",
+  "shmetro/hongqiaolu",
+  "shmetro/yishanlu",
+  "shmetro/caoxilu",
+  "shmetro/longcaolu",
+  "shmetro/shilonglu",
+  "shmetro/shanghainanzhan",
+]
+
+[[bindings]]
+target = "osm:relation/196738"
+name = "3号线：江杨北路 -> 上海南站"
+role = "track"
+
+[[bindings]]
+target = "osm:relation/6817178"
+name = "3号线：上海南站 -> 江杨北路"
+role = "track"

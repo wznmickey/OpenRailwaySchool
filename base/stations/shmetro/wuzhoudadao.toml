@@ -1,0 +1,6 @@
+# station shmetro/wuzhoudadao · 五洲大道
+
+name = { zh = "五洲大道", en = "Wuzhou Avenue" }
+location = { lat = 31.3046922, lon = 121.5851041 }
+location_source = "osm"
+osm = "way/146701243"

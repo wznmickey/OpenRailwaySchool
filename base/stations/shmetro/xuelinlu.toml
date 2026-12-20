@@ -1,0 +1,6 @@
+# station shmetro/xuelinlu · 学林路
+
+name = { zh = "学林路", en = "Xuelin Road" }
+location = { lat = 31.1855843, lon = 121.6100719 }
+location_source = "osm"
+osm = "way/659461028"

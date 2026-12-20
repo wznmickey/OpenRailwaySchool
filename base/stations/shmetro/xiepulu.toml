@@ -1,0 +1,6 @@
+# station shmetro/xiepulu · 歇浦路
+
+name = { zh = "歇浦路", en = "Xiepu Road" }
+location = { lat = 31.2526656, lon = 121.547042 }
+location_source = "osm"
+osm = "node/9382076276"

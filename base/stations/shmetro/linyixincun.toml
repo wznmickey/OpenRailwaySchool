@@ -1,0 +1,6 @@
+# station shmetro/linyixincun · 临沂新村
+
+name = { zh = "临沂新村", en = "Linyi Xincun" }
+location = { lat = 31.1958017, lon = 121.5131584 }
+location_source = "osm"
+osm = "node/5306536050"

@@ -1,0 +1,6 @@
+# station shmetro/danyanglu · 丹阳路
+
+name = { zh = "丹阳路", en = "Danyang Road" }
+location = { lat = 31.2569051, lon = 121.5260504 }
+location_source = "osm"
+osm = "node/9381127893"

@@ -1,0 +1,6 @@
+# station shmetro/tilanqiao · 提篮桥
+
+name = { zh = "提篮桥", en = "Tilanqiao" }
+location = { lat = 31.2554264, lon = 121.5023557 }
+location_source = "osm"
+osm = "way/1359591070"

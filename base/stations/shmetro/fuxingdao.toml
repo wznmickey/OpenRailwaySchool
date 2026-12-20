@@ -1,0 +1,6 @@
+# station shmetro/fuxingdao · 复兴岛
+
+name = { zh = "复兴岛", en = "Fuxing Island" }
+location = { lat = 31.2830231, lon = 121.5569642 }
+location_source = "osm"
+osm = "node/5306464720"

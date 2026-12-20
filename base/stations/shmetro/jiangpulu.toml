@@ -1,0 +1,6 @@
+# station shmetro/jiangpulu · 江浦路
+
+name = { zh = "江浦路", en = "Jiangpu Road" }
+location = { lat = 31.2760613, lon = 121.5145022 }
+location_source = "osm"
+osm = "node/9381173343"
