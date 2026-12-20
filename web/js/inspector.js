@@ -17,7 +17,7 @@ const STATUSES = ['concept', 'planned', 'under-construction', 'operating', 'susp
 const ROLES = { platform: '共站（虚拟站台）', transfer: '站外换乘', nearby: '邻近', track: '共线' };
 const TRANSFER_KINDS = { virtual: '虚拟换乘', 'in-station': '站内换乘', walk: '步行' };
 const KNOWN_STATION_KEYS = new Set(['name', 'org', 'campus', 'location', 'location_source', 'platforms', 'transfers', 'bindings', 'note', 'osm', 'status']);
-const KNOWN_LINE_KEYS = new Set(['name', 'number', 'color', 'text_color', 'mode', 'status', 'style', 'train_type', 'routes', 'segments', 'bindings', 'note', 'secondary_color', 'org', 'operator']);
+const KNOWN_LINE_KEYS = new Set(['name', 'number', 'color', 'text_color', 'mode', 'status', 'style', 'train_type', 'routes', 'segments', 'bindings', 'note', 'secondary_color', 'org', 'operator', 'smooth']);
 
 let wasHidden = true;
 
@@ -435,7 +435,15 @@ function linePanel(id, title, body, edit) {
   body.append(field('文字颜色', textIn(l, 'text_color', { placeholder: '#FFFFFF' })));
   body.append(field('类型', selectIn(l, 'mode', MODES, { empty: '—' })));
   body.append(field('状态', selectIn(l, 'status', Object.fromEntries(STATUSES.map((x) => [x, ctl.STATUS_ZH[x] || x])), { empty: '—' })));
-  body.append(field('线型', selectIn(l, 'style', { dashed: '虚线' }, { empty: '实线' })));
+  body.append(field('线型', selectIn(l, 'style', { dashed: '虚线', rail: '国铁（黑白）', dual: '双色（配合 secondary_color）' }, { empty: '实线' })));
+  const smooth = h('input', { type: 'checkbox', checked: l.smooth !== false });
+  smooth.addEventListener('change', () => {
+    // default is smooth: only write `smooth = false` when turned off
+    if (smooth.checked) delete l.smooth;
+    else l.smooth = false;
+    changed();
+  });
+  body.append(field('走向', h('label.small', smooth, ' 平滑曲线（取消则各站之间画直线）')));
   body.append(field('车型', selectIn(l, 'train_type', Object.fromEntries(Object.entries(S.ents['train-type'] || {}).map(([k, t]) => [k, zh(t.name, k)])), { empty: '—' })));
   body.append(field('备注', textIn(l, 'note')));
 

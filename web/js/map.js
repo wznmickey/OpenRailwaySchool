@@ -5,6 +5,7 @@ import { S, stationLines, linePairs, segmentLatLngs, lineVisible, stopId, findSe
 
 const writable = (sid) => (isWritable('station', sid) ? 1 : 0);
 import { h, round7, zh, throttleFrame, distM } from './util.js';
+import { lineCurves, isSmooth } from './curve.js';
 
 /* global L */
 
@@ -158,10 +159,11 @@ export function renderMur({ handles = true } = {}) {
   const W = 5;
   for (const [id, l, pairs] of perLine) {
     const faded = selLine && selLine !== id;
+    const curves = isSmooth(l) ? lineCurves(l) : null;
     for (const p of pairs) {
       // draw from the lexicographically smaller station so offsets agree
       const [a, b] = p.a < p.b ? [p.a, p.b] : [p.b, p.a];
-      const pts = segmentLatLngs(l, a, b);
+      const pts = curves?.get(p.key) || segmentLatLngs(l, a, b);
       if (!pts) continue;
       const ids = corridor.get(p.key);
       const k = ids.indexOf(id);
@@ -178,6 +180,7 @@ export function renderMur({ handles = true } = {}) {
         offset,
         dashArray: dashed ? '8 6' : null,
         lineCap: 'butt',
+        lineJoin: 'round',
         interactive: true,
       });
       // Overlays: national-rail style (white ties) and two-colour lines.

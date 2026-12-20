@@ -22,6 +22,7 @@ export const S = {
   statusFilter: new Set(),
   orgFilter: new Set(),
   showTransfers: true,
+  smooth: true, // draw lines as curves (per line: `smooth = false` keeps straight segments)
   showLabels: true,
   pick: null, // { what: 'map'|'station'|'real-station'|'real-line', prompt, cb }
   segEdit: null, // { line, a, b }

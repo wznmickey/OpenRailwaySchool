@@ -507,6 +507,10 @@ function wireUi() {
     M.renderMur();
   });
   $('#show-labels').addEventListener('change', (e) => M.setLabels(e.target.checked));
+  $('#smooth-lines').addEventListener('change', (e) => {
+    S.smooth = e.target.checked;
+    M.renderMur();
+  });
   for (const layer of ['metro', 'rail']) {
     $(`#real-${layer}`).addEventListener('change', (e) => {
       S.osmOn[layer] = e.target.checked;
